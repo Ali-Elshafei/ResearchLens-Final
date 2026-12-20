@@ -1,0 +1,310 @@
+{
+  "answer": "phrase table [E1]",
+  "answer_body": "phrase table",
+  "answer_type": "Generated answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "1805.09960:c0000",
+      "paper_id": "1805.09960",
+      "paper_title": "Phrase Table as Recommendation Memory for Neural Machine Translation",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1805.09960:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1805.09960:s0:p0": "Neural Machine Translation (NMT) has drawn much attention due to its promising translation performance recently. However, several studies indicate that NMT often generates fluent but unfaithful translations. In this paper, we propose a method to alleviate this problem by using a phrase table as recommendation memory. The main idea is to add bonus to words worthy of recommendation, so that NMT can make correct predictions. Specifically, we first derive a prefix tree to accommodate all the candidate target phrases by searching the phrase translation table according to the source sentence. Then, we construct a recommendation word set by matching between candidate target phrases and previously translated target words by NMT. After that, we determine the specific bonus value for each recommendable word by using the attention vector and phrase translation probability. Finally, we integrate this bonus value into NMT to improve the translation results. The extensive experiments demonstrate that the proposed methods obtain remarkable improvements over the strong attentionbased NMT."
+      },
+      "page_number": null,
+      "token_count": 190,
+      "text": "In this paper, we propose a method to alleviate this problem by using a phrase table as recommendation memory.",
+      "score": 0.02854251012145749,
+      "dense_score": 0.37308013439178467,
+      "bm25_score": 4.157515654560095,
+      "method": "hybrid",
+      "quotes": [
+        "In this paper, we propose a method to alleviate this problem by using a phrase table as recommendation memory."
+      ]
+    }
+  },
+  "raw_answer": "phrase table [E1]",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Generated answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "1805.09960:c0022",
+      "paper_id": "1805.09960",
+      "paper_title": "Phrase Table as Recommendation Memory for Neural Machine Translation",
+      "section": "Translation Methods",
+      "paragraph_ids": [
+        "1805.09960:s11:p0",
+        "1805.09960:s11:p1",
+        "1805.09960:s11:p2",
+        "1805.09960:s11:p3"
+      ],
+      "paragraph_texts": {
+        "1805.09960:s11:p0": "We compare our method with other relevant methods as follows:",
+        "1805.09960:s11:p1": "1) Moses: It is a widely used phrasal SMT system BIBREF22 .",
+        "1805.09960:s11:p2": "2) Baseline: It is the baseline attention-based NMT system BIBREF23 , BIBREF24 .",
+        "1805.09960:s11:p3": "3) Arthur: It is the state-of-the-art method which incorporates discrete translation lexicons into NMT model BIBREF6 . We choose automatically learned lexicons and bias method. We implement the method on the base of the baseline attention-based NMT system. Hyper parameter INLINEFORM0 is 0.001, the same as that reported in their work."
+      },
+      "page_number": null,
+      "token_count": 133,
+      "text": "We compare our method with other relevant methods as follows:\n\n1) Moses: It is a widely used phrasal SMT system BIBREF22 .\n\n2) Baseline: It is the baseline attention-based NMT system BIBREF23 , BIBREF24 .\n\n3) Arthur: It is the state-of-the-art method which incorporates discrete translation lexicons into NMT model BIBREF6 . We choose automatically learned lexicons and bias method. We implement the method on the base of the baseline attention-based NMT system. Hyper parameter INLINEFORM0 is 0.001, the same as that reported in their work.",
+      "score": 0.032266458495966696,
+      "dense_score": 0.610947847366333,
+      "bm25_score": 7.7515318062097505,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1805.09960:c0006",
+      "paper_id": "1805.09960",
+      "paper_title": "Phrase Table as Recommendation Memory for Neural Machine Translation",
+      "section": "Neural Machine Translation",
+      "paragraph_ids": [
+        "1805.09960:s2:p0",
+        "1805.09960:s2:p1",
+        "1805.09960:s2:p2",
+        "1805.09960:s2:p3",
+        "1805.09960:s2:p4",
+        "1805.09960:s2:p5"
+      ],
+      "paragraph_texts": {
+        "1805.09960:s2:p0": "NMT contains two parts, encoder and decoder, where encoder transforms the source sentence INLINEFORM0 into context vectors INLINEFORM1 . This context set is constructed by INLINEFORM2 stacked Long Short Term Memory (LSTM) BIBREF20 layers. INLINEFORM3 can be calculated as follows: DISPLAYFORM0",
+        "1805.09960:s2:p1": "The decoder generates one target word at a time by computing the probability of INLINEFORM0 as follows: DISPLAYFORM0",
+        "1805.09960:s2:p2": "where INLINEFORM0 is the score produced by NMT: DISPLAYFORM0",
+        "1805.09960:s2:p3": "and INLINEFORM0 is the attention output: DISPLAYFORM0",
+        "1805.09960:s2:p4": "the attention model calculates INLINEFORM0 as the weighted sum of the source-side context vectors: DISPLAYFORM0 DISPLAYFORM1",
+        "1805.09960:s2:p5": "INLINEFORM0 is computed using the following formula: DISPLAYFORM0"
+      },
+      "page_number": null,
+      "token_count": 158,
+      "text": "NMT contains two parts, encoder and decoder, where encoder transforms the source sentence INLINEFORM0 into context vectors INLINEFORM1 . This context set is constructed by INLINEFORM2 stacked Long Short Term Memory (LSTM) BIBREF20 layers. INLINEFORM3 can be calculated as follows: DISPLAYFORM0\n\nThe decoder generates one target word at a time by computing the probability of INLINEFORM0 as follows: DISPLAYFORM0\n\nwhere INLINEFORM0 is the score produced by NMT: DISPLAYFORM0\n\nand INLINEFORM0 is the attention output: DISPLAYFORM0\n\nthe attention model calculates INLINEFORM0 as the weighted sum of the source-side context vectors: DISPLAYFORM0 DISPLAYFORM1\n\nINLINEFORM0 is computed using the following formula: DISPLAYFORM0",
+      "score": 0.03128054740957967,
+      "dense_score": 0.614310622215271,
+      "bm25_score": 3.795380115762651,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1805.09960:c0032",
+      "paper_id": "1805.09960",
+      "paper_title": "Phrase Table as Recommendation Memory for Neural Machine Translation",
+      "section": "Related Work",
+      "paragraph_ids": [
+        "1805.09960:s17:p0",
+        "1805.09960:s17:p1",
+        "1805.09960:s17:p2",
+        "1805.09960:s17:p3",
+        "1805.09960:s17:p4"
+      ],
+      "paragraph_texts": {
+        "1805.09960:s17:p0": "In this work, we focus on integrating the phrase translation table of SMT into NMT. And there have been several effective works to combine SMT and NMT.",
+        "1805.09960:s17:p1": "Using coverage mechanism. BIBREF9 and BIBREF10 improved the over-translation and under-translation problems in NMT inspired by the coverage mechanism in SMT.",
+        "1805.09960:s17:p2": "Extending beam search. BIBREF25 extended the beam search method with SMT hypotheses. BIBREF13 improved the beam search by using the SMT lattices.",
+        "1805.09960:s17:p3": "Combining SMT features and results. BIBREF12 presented a log-linear model to integrate SMT features (translation model and the language model) into NMT. BIBREF26 and BIBREF27 proposed a supervised attention model for NMT to minimize the alignment disagreement between NMT and SMT. BIBREF11 proposed a method that incorporates the translations of SMT into NMT with an auxiliary classifier and a gating function. BIBREF28 proposed a neural combination model to fuse the NMT translation results and SMT translation results.",
+        "1805.09960:s17:p4": "Incorporating translation lexicons. BIBREF6 , BIBREF17 attempted to integrate NMT with the probabilistic translation lexicons. BIBREF16 moved forward further by incorporating a bilingual dictionaries in NMT."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "In this work, we focus on integrating the phrase translation table of SMT into NMT. And there have been several effective works to combine SMT and NMT.\n\nUsing coverage mechanism. BIBREF9 and BIBREF10 improved the over-translation and under-translation problems in NMT inspired by the coverage mechanism in SMT.\n\nExtending beam search. BIBREF25 extended the beam search method with SMT hypotheses. BIBREF13 improved the beam search by using the SMT lattices.\n\nCombining SMT features and results. BIBREF12 presented a log-linear model to integrate SMT features (translation model and the language model) into NMT. BIBREF26 and BIBREF27 proposed a supervised attention model for NMT to minimize the alignment disagreement between NMT and SMT. BIBREF11 proposed a method that incorporates the translations of SMT into NMT with an auxiliary classifier and a gating function. BIBREF28 proposed a neural combination model to fuse the NMT translation results and SMT translation results.\n\nIncorporating",
+      "score": 0.03128054740957967,
+      "dense_score": 0.49236971139907837,
+      "bm25_score": 4.69754204691102,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1805.09960:c0004",
+      "paper_id": "1805.09960",
+      "paper_title": "Phrase Table as Recommendation Memory for Neural Machine Translation",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1805.09960:s1:p3",
+        "1805.09960:s1:p4",
+        "1805.09960:s1:p5"
+      ],
+      "paragraph_texts": {
+        "1805.09960:s1:p3": "In this paper, we propose an effective method to incorporate a phrase table as recommendation memory into the NMT system. To achieve this, we add bonuses to the words in recommendation set to help NMT make better predictions. Generally, our method contains three steps. 1) In order to find out which words are worthy to recommend, we first derive a candidate target phrase set by searching the phrase table according to the input sentence. After that, we construct a recommendation word set at each decoding step by matching between candidate target phrases and previously translated target words by NMT. 2) We then determine the specific bonus value for each recommendable word by using the attention vector produced by NMT and phrase translation probability extracted from phrase table. 3) Finally we integrate the word bonus value into the NMT system to improve the final results.",
+        "1805.09960:s1:p4": "In this paper, we make the following contributions:",
+        "1805.09960:s1:p5": "1) We propose a method to incorporate the phrase table as recommendation memory into NMT system. We design a novel approach to find from the phrase table the target words worthy of recommendation, calculate their recommendation scores and use them to promote NMT to make better predictions."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "method to incorporate a phrase table as recommendation memory into the NMT system. To achieve this, we add bonuses to the words in recommendation set to help NMT make better predictions. Generally, our method contains three steps. 1) In order to find out which words are worthy to recommend, we first derive a candidate target phrase set by searching the phrase table according to the input sentence. After that, we construct a recommendation word set at each decoding step by matching between candidate target phrases and previously translated target words by NMT. 2) We then determine the specific bonus value for each recommendable word by using the attention vector produced by NMT and phrase translation probability extracted from phrase table. 3) Finally we integrate the word bonus value into the NMT system to improve the final results.\n\nIn this paper, we make the following contributions:\n\n1) We propose a method to incorporate the phrase table as recommendation memory into NMT system. We design a novel approach to find from the phrase table the target words worthy of recommendation, calculate their recommendation scores and use them to promote NMT to make better predictions",
+      "score": 0.029709507042253523,
+      "dense_score": 0.45431050658226013,
+      "bm25_score": 4.525576107450788,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1805.09960:c0000",
+      "paper_id": "1805.09960",
+      "paper_title": "Phrase Table as Recommendation Memory for Neural Machine Translation",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1805.09960:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1805.09960:s0:p0": "Neural Machine Translation (NMT) has drawn much attention due to its promising translation performance recently. However, several studies indicate that NMT often generates fluent but unfaithful translations. In this paper, we propose a method to alleviate this problem by using a phrase table as recommendation memory. The main idea is to add bonus to words worthy of recommendation, so that NMT can make correct predictions. Specifically, we first derive a prefix tree to accommodate all the candidate target phrases by searching the phrase translation table according to the source sentence. Then, we construct a recommendation word set by matching between candidate target phrases and previously translated target words by NMT. After that, we determine the specific bonus value for each recommendable word by using the attention vector and phrase translation probability. Finally, we integrate this bonus value into NMT to improve the translation results. The extensive experiments demonstrate that the proposed methods obtain remarkable improvements over the strong attentionbased NMT."
+      },
+      "page_number": null,
+      "token_count": 190,
+      "text": "Neural Machine Translation (NMT) has drawn much attention due to its promising translation performance recently. However, several studies indicate that NMT often generates fluent but unfaithful translations. In this paper, we propose a method to alleviate this problem by using a phrase table as recommendation memory. The main idea is to add bonus to words worthy of recommendation, so that NMT can make correct predictions. Specifically, we first derive a prefix tree to accommodate all the candidate target phrases by searching the phrase translation table according to the source sentence. Then, we construct a recommendation word set by matching between candidate target phrases and previously translated target words by NMT. After that, we determine the specific bonus value for each recommendable word by using the attention vector and phrase translation probability. Finally, we integrate this bonus value into NMT to improve the translation results. The extensive experiments demonstrate that the proposed methods obtain remarkable improvements over the strong attentionbased NMT.",
+      "score": 0.02854251012145749,
+      "dense_score": 0.37308013439178467,
+      "bm25_score": 4.157515654560095,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "which attention based nmt method did they compare with?",
+    "jobs": [
+      {
+        "paper_id": "1805.09960",
+        "dimension": "methodology",
+        "query": "which attention based nmt method did they compare with?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "which attention based nmt method did they compare with?",
+      "output": {
+        "task": "qa",
+        "question": "which attention based nmt method did they compare with?",
+        "jobs": [
+          {
+            "paper_id": "1805.09960",
+            "dimension": "methodology",
+            "query": "which attention based nmt method did they compare with?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "which attention based nmt method did they compare with?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1805.09960",
+        "section": null
+      },
+      "output": [
+        "1805.09960:c0022",
+        "1805.09960:c0006",
+        "1805.09960:c0032",
+        "1805.09960:c0004",
+        "1805.09960:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1805.09960",
+        "dimension": "methodology",
+        "query": "which attention based nmt method did they compare with?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1805.09960:c0022",
+          "1805.09960:c0006",
+          "1805.09960:c0032"
+        ],
+        "reason": "methodology: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "In this paper, we propose a method to alleviate this problem by using a phrase table as recommendation memory."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1805.09960:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "phrase table [E1]",
+        "fallback": false,
+        "citation_mode": "Generated answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1805.09960",
+      "dimension": "methodology",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 1.759,
+  "verification_enabled": true,
+  "trace_id": "6e3de0aee562",
+  "timestamp_utc": "2026-12-20T15:52:24.351592+00:00"
+}

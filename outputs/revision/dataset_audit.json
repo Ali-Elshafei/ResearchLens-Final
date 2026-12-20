@@ -1,0 +1,61 @@
+{
+  "splits": {
+    "train": {
+      "papers": 888,
+      "questions": 2593,
+      "answers": 2675,
+      "answer_categories": {
+        "free_form": 622,
+        "extractive": 1363,
+        "yes_no": 409,
+        "unanswerable": 281
+      },
+      "missing_title_or_text": [
+        "1801.07804"
+      ]
+    },
+    "validation": {
+      "papers": 281,
+      "questions": 1005,
+      "answers": 1764,
+      "answer_categories": {
+        "extractive": 962,
+        "free_form": 431,
+        "yes_no": 208,
+        "unanswerable": 163
+      },
+      "missing_title_or_text": []
+    },
+    "test": {
+      "papers": 416,
+      "questions": 1451,
+      "answers": 3554,
+      "answer_categories": {
+        "extractive": 1817,
+        "free_form": 878,
+        "unanswerable": 366,
+        "yes_no": 493
+      },
+      "missing_title_or_text": []
+    }
+  },
+  "paper_overlap": {
+    "train/validation": [],
+    "train/test": [],
+    "validation/test": []
+  },
+  "schema": "original QASPER v0.3 JSON",
+  "sources": [
+    {
+      "url": "https://qasper-dataset.s3.us-west-2.amazonaws.com/qasper-train-dev-v0.3.tgz",
+      "file": "qasper-train-dev-v0.3.tgz",
+      "sha256": "a28fdf966db827bcee3d873107d6b6669864fb7ca8fbf73a192f5e39191bdb5a"
+    },
+    {
+      "url": "https://qasper-dataset.s3.us-west-2.amazonaws.com/qasper-test-and-evaluator-v0.3.tgz",
+      "file": "qasper-test-and-evaluator-v0.3.tgz",
+      "sha256": "72a52a41193e2838b8074f80ac074b94f956b84886c36a61c58a7df4171bdd72"
+    }
+  ],
+  "downloaded_at_utc": "2026-12-20T15:43:29.350042+00:00"
+}

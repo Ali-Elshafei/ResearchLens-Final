@@ -1,0 +1,7 @@
+# Consistent documentation/configuration line endings across platforms.
+* text=auto eol=lf
+# Notebook provenance hashes refer to exact Python source bytes.
+*.py -text
+*.pdf binary
+*.png binary
+*.webm binary

@@ -1,0 +1,289 @@
+{
+  "answer": "The classifier has only three features mentioned above plus a bias term. [E1]",
+  "answer_body": "The classifier has only three features mentioned above plus a bias term.",
+  "answer_type": "Extractive answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "1911.12893:c0026",
+      "paper_id": "1911.12893",
+      "paper_title": "GitHub Typo Corpus: A Large-Scale Multilingual Dataset of Misspellings and Grammatical Errors",
+      "section": "Data Filtering ::: Classification of Typo Edits",
+      "paragraph_ids": [
+        "1911.12893:s11:p0"
+      ],
+      "paragraph_texts": {
+        "1911.12893:s11:p0": "We then built a logistic regression classifier (with no regularization) per language using the annotated edits and their labels. The classifier has only three features mentioned above plus a bias term. We confirmed that, for every language, all the features are contributing to the prediction of typo edits controlling for other features in a statistically significant way $(p < .05)$. Table TABREF40 shows the performance of the trained classifier based on 10-fold cross validation on the annotated data. The results show that for all the languages mentioned here, the classifier successfully classifies typo edits with an F1-value of approx. 0.9. This means that the harvested edits are fairly clean in the first place (only one third is semantic edits versus others) and it is straightforward to distinguish the two using a simple classifier. In the GitHub Typo Corpus, we annotate every edit in those three languages with the predicted “typo-ness” score (the prediction probability produced from the logistic regression classifier) as well as a binary label indicating whether the edit is predicted as a typo, which may help the users of the dataset determine which edits to use for their purposes."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "The classifier has only three features mentioned above plus a bias term.",
+      "score": 0.027820121951219513,
+      "dense_score": 0.14742940664291382,
+      "bm25_score": 3.814498945675938,
+      "method": "hybrid",
+      "quotes": [
+        "The classifier has only three features mentioned above plus a bias term."
+      ]
+    }
+  },
+  "raw_answer": "bias term",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Extractive answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "context": [
+    {
+      "chunk_id": "1911.12893:c0001",
+      "paper_id": "1911.12893",
+      "paper_title": "GitHub Typo Corpus: A Large-Scale Multilingual Dataset of Misspellings and Grammatical Errors",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1911.12893:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1911.12893:s0:p0": "The lack of large-scale datasets has been a major hindrance to the development of NLP tasks such as spelling correction and grammatical error correction (GEC). As a complementary new resource for these tasks, we present the GitHub Typo Corpus, a large-scale, multilingual dataset of misspellings and grammatical errors along with their corrections harvested from GitHub, a large and popular platform for hosting and sharing git repositories. The dataset, which we have made publicly available, contains more than 350k edits and 65M characters in more than 15 languages, making it the largest dataset of misspellings to date. We also describe our process for filtering true typo edits based on learned classifiers on a small annotated subset, and demonstrate that typo edits can be identified with F1 ~ 0.9 using a very simple classifier with only three features. The detailed analyses of the dataset show that existing spelling correctors merely achieve an F-measure of approx. 0.5, suggesting that the dataset serves as a new, rich source of spelling errors that complement existing datasets."
+      },
+      "page_number": null,
+      "token_count": 58,
+      "text": "a very simple classifier with only three features. The detailed analyses of the dataset show that existing spelling correctors merely achieve an F-measure of approx. 0.5, suggesting that the dataset serves as a new, rich source of spelling errors that complement existing datasets.",
+      "score": 0.03125763125763126,
+      "dense_score": 0.29032307863235474,
+      "bm25_score": 3.734658923002519,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1911.12893:c0040",
+      "paper_id": "1911.12893",
+      "paper_title": "GitHub Typo Corpus: A Large-Scale Multilingual Dataset of Misspellings and Grammatical Errors",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1911.12893:caption3"
+      ],
+      "paragraph_texts": {
+        "1911.12893:caption3": "Figure 3: Examples of different types of edits in top three languages"
+      },
+      "page_number": null,
+      "token_count": 14,
+      "text": "Figure 3: Examples of different types of edits in top three languages",
+      "score": 0.03047794966520434,
+      "dense_score": 0.38612914085388184,
+      "bm25_score": 1.3278140441690214,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1911.12893:c0027",
+      "paper_id": "1911.12893",
+      "paper_title": "GitHub Typo Corpus: A Large-Scale Multilingual Dataset of Misspellings and Grammatical Errors",
+      "section": "Data Filtering ::: Classification of Typo Edits",
+      "paragraph_ids": [
+        "1911.12893:s11:p0"
+      ],
+      "paragraph_texts": {
+        "1911.12893:s11:p0": "We then built a logistic regression classifier (with no regularization) per language using the annotated edits and their labels. The classifier has only three features mentioned above plus a bias term. We confirmed that, for every language, all the features are contributing to the prediction of typo edits controlling for other features in a statistically significant way $(p < .05)$. Table TABREF40 shows the performance of the trained classifier based on 10-fold cross validation on the annotated data. The results show that for all the languages mentioned here, the classifier successfully classifies typo edits with an F1-value of approx. 0.9. This means that the harvested edits are fairly clean in the first place (only one third is semantic edits versus others) and it is straightforward to distinguish the two using a simple classifier. In the GitHub Typo Corpus, we annotate every edit in those three languages with the predicted “typo-ness” score (the prediction probability produced from the logistic regression classifier) as well as a binary label indicating whether the edit is predicted as a typo, which may help the users of the dataset determine which edits to use for their purposes."
+      },
+      "page_number": null,
+      "token_count": 79,
+      "text": ". In the GitHub Typo Corpus, we annotate every edit in those three languages with the predicted “typo-ness” score (the prediction probability produced from the logistic regression classifier) as well as a binary label indicating whether the edit is predicted as a typo, which may help the users of the dataset determine which edits to use for their purposes.",
+      "score": 0.0304147465437788,
+      "dense_score": 0.21073973178863525,
+      "bm25_score": 4.238986975185738,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1911.12893:c0009",
+      "paper_id": "1911.12893",
+      "paper_title": "GitHub Typo Corpus: A Large-Scale Multilingual Dataset of Misspellings and Grammatical Errors",
+      "section": "Definitions",
+      "paragraph_ids": [
+        "1911.12893:s3:p0",
+        "1911.12893:s3:p1",
+        "1911.12893:s3:p2",
+        "1911.12893:s3:p3",
+        "1911.12893:s3:p4"
+      ],
+      "paragraph_texts": {
+        "1911.12893:s3:p0": "First, we define and clarify the terminology that we use throughout this paper. See Figure FIGREF3 for an illustration of the concepts and how they relate to each other.",
+        "1911.12893:s3:p1": "Repository ... in git terms, a repository is a database of files whose versions are controlled under git. A single repository may contain multiple files and directories just like a computer file system.",
+        "1911.12893:s3:p2": "Commit ... a commit is a collection of one or more changes made to a git repository at a time. Changes in a single commit can span over multiple files and multiple parts of a file.",
+        "1911.12893:s3:p3": "Edit ... in this paper, an edit is a pair of lines to which changes are made in a commit (note the special usage here). The line before the change is called the source and the line after is the target. In other words, an edit is a pair of the source and the target. Note that a single edit may contain changes to multiple parts of the source (for example, multiple words that are not contiguous).",
+        "1911.12893:s3:p4": "Typo ... finally, in this paper a typo refers to an edit where the target fixes some mechanical, spelling and/or grammatical errors in the source, while preserving the meaning between the two."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "First, we define and clarify the terminology that we use throughout this paper. See Figure FIGREF3 for an illustration of the concepts and how they relate to each other.\n\nRepository ... in git terms, a repository is a database of files whose versions are controlled under git. A single repository may contain multiple files and directories just like a computer file system.\n\nCommit ... a commit is a collection of one or more changes made to a git repository at a time. Changes in a single commit can span over multiple files and multiple parts of a file.\n\nEdit ... in this paper, an edit is a pair of lines to which changes are made in a commit (note the special usage here). The line before the change is called the source and the line after is the target. In other words, an edit is a pair of the source and the target. Note that a single edit may contain changes to multiple parts of the source (for example, multiple words that are not contiguous).\n\nTypo ... finally, in this paper a typo",
+      "score": 0.029957522915269395,
+      "dense_score": 0.2069300413131714,
+      "bm25_score": 3.8708809521979313,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1911.12893:c0026",
+      "paper_id": "1911.12893",
+      "paper_title": "GitHub Typo Corpus: A Large-Scale Multilingual Dataset of Misspellings and Grammatical Errors",
+      "section": "Data Filtering ::: Classification of Typo Edits",
+      "paragraph_ids": [
+        "1911.12893:s11:p0"
+      ],
+      "paragraph_texts": {
+        "1911.12893:s11:p0": "We then built a logistic regression classifier (with no regularization) per language using the annotated edits and their labels. The classifier has only three features mentioned above plus a bias term. We confirmed that, for every language, all the features are contributing to the prediction of typo edits controlling for other features in a statistically significant way $(p < .05)$. Table TABREF40 shows the performance of the trained classifier based on 10-fold cross validation on the annotated data. The results show that for all the languages mentioned here, the classifier successfully classifies typo edits with an F1-value of approx. 0.9. This means that the harvested edits are fairly clean in the first place (only one third is semantic edits versus others) and it is straightforward to distinguish the two using a simple classifier. In the GitHub Typo Corpus, we annotate every edit in those three languages with the predicted “typo-ness” score (the prediction probability produced from the logistic regression classifier) as well as a binary label indicating whether the edit is predicted as a typo, which may help the users of the dataset determine which edits to use for their purposes."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We then built a logistic regression classifier (with no regularization) per language using the annotated edits and their labels. The classifier has only three features mentioned above plus a bias term. We confirmed that, for every language, all the features are contributing to the prediction of typo edits controlling for other features in a statistically significant way $(p < .05)$. Table TABREF40 shows the performance of the trained classifier based on 10-fold cross validation on the annotated data. The results show that for all the languages mentioned here, the classifier successfully classifies typo edits with an F1-value of approx. 0.9. This means that the harvested edits are fairly clean in the first place (only one third is semantic edits versus others) and it is straightforward to distinguish the two using a simple classifier. In the GitHub Typo Corpus, we annotate every edit in those three languages with the predicted “typo-ness” score (the prediction probability produced from the logistic regression",
+      "score": 0.027820121951219513,
+      "dense_score": 0.14742940664291382,
+      "bm25_score": 3.814498945675938,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "Which three features do they use?",
+    "jobs": [
+      {
+        "paper_id": "1911.12893",
+        "dimension": "question",
+        "query": "Which three features do they use?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Which three features do they use?",
+      "output": {
+        "task": "qa",
+        "question": "Which three features do they use?",
+        "jobs": [
+          {
+            "paper_id": "1911.12893",
+            "dimension": "question",
+            "query": "Which three features do they use?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "Which three features do they use?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1911.12893",
+        "section": null
+      },
+      "output": [
+        "1911.12893:c0001",
+        "1911.12893:c0040",
+        "1911.12893:c0027",
+        "1911.12893:c0009",
+        "1911.12893:c0026"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1911.12893",
+        "dimension": "question",
+        "query": "Which three features do they use?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1911.12893:c0001",
+          "1911.12893:c0040",
+          "1911.12893:c0027",
+          "1911.12893:c0009"
+        ],
+        "reason": "question: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "The classifier has only three features mentioned above plus a bias term."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1911.12893:c0026"
+        ]
+      },
+      "output": {
+        "raw_answer": "bias term",
+        "fallback": true,
+        "citation_mode": "Extractive answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1911.12893",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 1.138,
+  "verification_enabled": true,
+  "trace_id": "1864d6ecbc3d",
+  "timestamp_utc": "2026-12-20T15:53:23.649090+00:00"
+}

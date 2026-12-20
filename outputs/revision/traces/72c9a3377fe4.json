@@ -1,0 +1,1309 @@
+{
+  "answer": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. [E1]\n\nOur annotation with experts leads to an acceptable agreement of kappa=.70, resulting in a consistent dataset for future large scale analysis. [E2]\n\nTraditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation. [E3]\n\nClinical text structuring is a critical and fundamental task for clinical research. [E3]\n\nEvidence not found for: 1908.06606 / reported_results.",
+  "answer_body": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.\nOur annotation with experts leads to an acceptable agreement of kappa=.70, resulting in a consistent dataset for future large scale analysis.\nTraditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation.\nClinical text structuring is a critical and fundamental task for clinical research.",
+  "answer_type": "Extractive comparison",
+  "sources": {
+    "E1": {
+      "chunk_id": "2003.07723:c0001",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "2003.07723:s0:p0"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s0:p0": "Most approaches to emotion analysis regarding social media, literature, news, and other domains focus exclusively on basic emotion categories as defined by Ekman or Plutchik. However, art (such as literature) enables engagement in a broader range of more complex and subtle emotions that have been shown to also include mixed emotional responses. We consider emotions as they are elicited in the reader, rather than what is expressed in the text or intended by the author. Thus, we conceptualize a set of aesthetic emotions that are predictive of aesthetic appreciation in the reader, and allow the annotation of multiple labels per line to capture mixed emotions within context. We evaluate this novel setting in an annotation experiment both with carefully trained experts and via crowdsourcing. Our annotation with experts leads to an acceptable agreement of kappa=.70, resulting in a consistent dataset for future large scale analysis. Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. Data and resources are available at https://github.com/tnhaider/poetry-emotion"
+      },
+      "page_number": null,
+      "token_count": 60,
+      "text": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+      "score": 0.027650648360030512,
+      "dense_score": 0.29971468448638916,
+      "bm25_score": 7.3943467946073635,
+      "method": "hybrid",
+      "quotes": [
+        "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset."
+      ]
+    },
+    "E2": {
+      "chunk_id": "2003.07723:c0000",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "2003.07723:s0:p0"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s0:p0": "Most approaches to emotion analysis regarding social media, literature, news, and other domains focus exclusively on basic emotion categories as defined by Ekman or Plutchik. However, art (such as literature) enables engagement in a broader range of more complex and subtle emotions that have been shown to also include mixed emotional responses. We consider emotions as they are elicited in the reader, rather than what is expressed in the text or intended by the author. Thus, we conceptualize a set of aesthetic emotions that are predictive of aesthetic appreciation in the reader, and allow the annotation of multiple labels per line to capture mixed emotions within context. We evaluate this novel setting in an annotation experiment both with carefully trained experts and via crowdsourcing. Our annotation with experts leads to an acceptable agreement of kappa=.70, resulting in a consistent dataset for future large scale analysis. Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. Data and resources are available at https://github.com/tnhaider/poetry-emotion"
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Our annotation with experts leads to an acceptable agreement of kappa=.70, resulting in a consistent dataset for future large scale analysis.",
+      "score": 0.013888888888888888,
+      "dense_score": 0.1611769199371338,
+      "bm25_score": 0.0,
+      "method": "hybrid",
+      "quotes": [
+        "Our annotation with experts leads to an acceptable agreement of kappa=.70, resulting in a consistent dataset for future large scale analysis."
+      ]
+    },
+    "E3": {
+      "chunk_id": "1908.06606:c0000",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1908.06606:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s0:p0": "Clinical text structuring is a critical and fundamental task for clinical research. Traditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation. In this paper, we present a question answering based clinical text structuring (QA-CTS) task to unify different specific tasks and make dataset shareable. A novel model that aims to introduce domain-specific features (e.g., clinical named entity information) into pre-trained language model is also proposed for QA-CTS task. Experimental results on Chinese pathology reports collected from Ruijing Hospital demonstrate our presented QA-CTS task is very effective to improve the performance on specific tasks. Our proposed model also competes favorably with strong baseline models in specific tasks."
+      },
+      "page_number": null,
+      "token_count": 166,
+      "text": "Traditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation.\nClinical text structuring is a critical and fundamental task for clinical research.",
+      "score": 0.02165262172284644,
+      "dense_score": 0.22052264213562012,
+      "bm25_score": 4.218480955563444,
+      "method": "hybrid",
+      "quotes": [
+        "Traditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation.",
+        "Clinical text structuring is a critical and fundamental task for clinical research."
+      ]
+    }
+  },
+  "raw_answer": "[1] The application domains of poetry emotion analysis and clinical text structuring are different. Poetry emotion analysis is focused on identifying and classifying aesthetic emotions in German and English poetry, while clinical text structuring is a critical and fundamental task in clinical research.\n\n[2] The datasets for these tasks are also different. Poetry emotion analysis uses German and English poetry as datasets, while clinical text structuring uses pre-trained language models as datasets.\n\n[3] The scores across these different tasks should not be directly",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Extractive comparison",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "2003.07723:c0020",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Data Collection",
+      "paragraph_ids": [
+        "2003.07723:s8:p0"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s8:p0": "For our annotation and modeling studies, we build on top of two poetry corpora (in English and German), which we refer to as PO-EMO. This collection represents important contributions to the literary canon over the last 400 years. We make this resource available in TEI P5 XML and an easy-to-use tab separated format. Table TABREF9 shows a size overview of these data sets. Figure FIGREF8 shows the distribution of our data over time via density plots. Note that both corpora show a relative underrepresentation before the onset of the romantic period (around 1750)."
+      },
+      "page_number": null,
+      "token_count": 127,
+      "text": "For our annotation and modeling studies, we build on top of two poetry corpora (in English and German), which we refer to as PO-EMO. This collection represents important contributions to the literary canon over the last 400 years. We make this resource available in TEI P5 XML and an easy-to-use tab separated format. Table TABREF9 shows a size overview of these data sets. Figure FIGREF8 shows the distribution of our data over time via density plots. Note that both corpora show a relative underrepresentation before the onset of the romantic period (around 1750).",
+      "score": 0.0315136476426799,
+      "dense_score": 0.3557547926902771,
+      "bm25_score": 10.019262582468498,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0006",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": " :::  ::: ",
+      "paragraph_ids": [
+        "2003.07723:s3:p7",
+        "2003.07723:s3:p8"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s3:p7": "Most approaches to emotion analysis regarding social media, literature, news, and other domains focus exclusively on basic emotion categories as defined by Ekman or Plutchik. However, art (such as literature) enables engagement in a broader range of more complex and subtle emotions that have been shown to also include mixed emotional responses. We consider emotions as they are elicited in the reader, rather than what is expressed in the text or intended by the author. Thus, we conceptualize a set of aesthetic emotions that are predictive of aesthetic appreciation in the reader, and allow the annotation of multiple labels per line to capture mixed emotions within context. We evaluate this novel setting in an annotation experiment both with carefully trained experts and via crowdsourcing. Our annotation with experts leads to an acceptable agreement of $\\kappa =.70$, resulting in a consistent dataset for future large scale analysis. Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. Data and resources are available at https://github.com/tnhaider/poetry-emotion.",
+        "2003.07723:s3:p8": "Emotion, Aesthetic Emotions, Literature, Poetry, Annotation, Corpora, Emotion Recognition, Multi-Label"
+      },
+      "page_number": null,
+      "token_count": 75,
+      "text": "experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. Data and resources are available at https://github.com/tnhaider/poetry-emotion.\n\nEmotion, Aesthetic Emotions, Literature, Poetry, Annotation, Corpora, Emotion Recognition, Multi-Label",
+      "score": 0.03131881575727918,
+      "dense_score": 0.33825063705444336,
+      "bm25_score": 11.048129920696706,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0017",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Related Work ::: Emotion Annotation",
+      "paragraph_ids": [
+        "2003.07723:s6:p0",
+        "2003.07723:s6:p1"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s6:p0": "Emotion corpora have been created for different tasks and with different annotation strategies, with different units of analysis and different foci of emotion perspective (reader, writer, text). Examples include the ISEAR dataset BIBREF34 (document-level); emotion annotation in children stories BIBREF10 and news headlines BIBREF35 (sentence-level); and fine-grained emotion annotation in literature by Kim2018 (phrase- and word-level). We refer the interested reader to an overview paper on existing corpora BIBREF36.",
+        "2003.07723:s6:p1": "We are only aware of a limited number of publications which look in more depth into the emotion perspective. buechel-hahn-2017-emobank report on an annotation study that focuses both on writer's and reader's emotions associated with English sentences. The results show that the reader perspective yields better inter-annotator agreement. Yang2009 also study the difference between writer and reader emotions, but not with a modeling perspective. The authors find that positive reader emotions tend to be linked to positive writer emotions in online blogs."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Emotion corpora have been created for different tasks and with different annotation strategies, with different units of analysis and different foci of emotion perspective (reader, writer, text). Examples include the ISEAR dataset BIBREF34 (document-level); emotion annotation in children stories BIBREF10 and news headlines BIBREF35 (sentence-level); and fine-grained emotion annotation in literature by Kim2018 (phrase- and word-level). We refer the interested reader to an overview paper on existing corpora BIBREF36.\n\nWe are only aware of a limited number of publications which look in more depth into the emotion perspective. buechel-hahn-2017-emobank report on an annotation study that focuses both on writer's and reader's emotions associated with English sentences. The results show that the reader perspective yields better inter-annotator agreement. Yang2009 also study the difference between writer and reader emotions, but not with a modeling perspective. The authors find that positive reader emotions",
+      "score": 0.03057889822595705,
+      "dense_score": 0.3323005437850952,
+      "bm25_score": 9.718209305136831,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0061",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2003.07723:caption5"
+      ],
+      "paragraph_texts": {
+        "2003.07723:caption5": "Figure 2: Emotion cooccurrence matrices for the German and English expert annotation experiments and the English crowdsourcing experiment."
+      },
+      "page_number": null,
+      "token_count": 28,
+      "text": "Figure 2: Emotion cooccurrence matrices for the German and English expert annotation experiments and the English crowdsourcing experiment.",
+      "score": 0.030158730158730156,
+      "dense_score": 0.3748539090156555,
+      "bm25_score": 7.328928080086914,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0001",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "2003.07723:s0:p0"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s0:p0": "Most approaches to emotion analysis regarding social media, literature, news, and other domains focus exclusively on basic emotion categories as defined by Ekman or Plutchik. However, art (such as literature) enables engagement in a broader range of more complex and subtle emotions that have been shown to also include mixed emotional responses. We consider emotions as they are elicited in the reader, rather than what is expressed in the text or intended by the author. Thus, we conceptualize a set of aesthetic emotions that are predictive of aesthetic appreciation in the reader, and allow the annotation of multiple labels per line to capture mixed emotions within context. We evaluate this novel setting in an annotation experiment both with carefully trained experts and via crowdsourcing. Our annotation with experts leads to an acceptable agreement of kappa=.70, resulting in a consistent dataset for future large scale analysis. Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. Data and resources are available at https://github.com/tnhaider/poetry-emotion"
+      },
+      "page_number": null,
+      "token_count": 60,
+      "text": ". Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. Data and resources are available at https://github.com/tnhaider/poetry-emotion",
+      "score": 0.021869488536155203,
+      "dense_score": 0.15303045511245728,
+      "bm25_score": 1.5853222368223867,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0060",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2003.07723:caption4"
+      ],
+      "paragraph_texts": {
+        "2003.07723:caption4": "Table 4: Top: averaged kappa scores and micro-F1 agreement scores, taking one annotator as gold. Bottom: Baselines."
+      },
+      "page_number": null,
+      "token_count": 28,
+      "text": "Table 4: Top: averaged kappa scores and micro-F1 agreement scores, taking one annotator as gold. Bottom: Baselines.",
+      "score": 0.03252247488101534,
+      "dense_score": 0.36203378438949585,
+      "bm25_score": 7.373909189828364,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0041",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Crowdsourcing Annotation ::: Results",
+      "paragraph_ids": [
+        "2003.07723:s17:p0",
+        "2003.07723:s17:p1",
+        "2003.07723:s17:p2"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s17:p0": "In the following, we determine the best aggregation strategy regarding the 10 annotators with bootstrap resampling. For instance, one could assign the label of a specific emotion to an instance if just one annotators picks it, or one could assign the label only if all annotators agree on this emotion. To evaluate this, we repeatedly pick two sets of 5 annotators each out of the 10 annotators for each of the 59 stanzas, 1000 times overall (i.e., 1000$\\times $59 times, bootstrap resampling). For each of these repetitions, we compare the agreement of these two groups of 5 annotators. Each group gets assigned with an adjudicated emotion which is accepted if at least one annotator picks it, at least two annotators pick it, etc. up to all five pick it.",
+        "2003.07723:s17:p1": "We show the results in Table TABREF27. The $\\kappa $ scores show the average agreement between the two groups of five annotators, when the adjudicated class is picked based on the particular threshold of annotators with the same label choice. We see that some emotions tend to have higher agreement scores than others, namely Annoyance (.66), Sadness (up to .52), and Awe/Sublime, Beauty/Joy, Humor (all .46). The maximum agreement is reached mostly with a threshold of 2 (4 times) or 3 (3 times).",
+        "2003.07723:s17:p2": "We further show in the same table the average numbers of labels from each strategy. Obviously, a lower threshold leads to higher numbers (corresponding to a disjunction of annotations for each emotion). The drop in label counts is comparably drastic, with on average 18 labels per class. Overall, the best average $\\kappa $ agreement (.32) is less than half of what we saw for the expert annotators (roughly .70). Crowds especially disagree on many more intricate emotion labels (Uneasiness, Vitality, Nostalgia, Suspense)."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "it.\n\nWe show the results in Table TABREF27. The $\\kappa $ scores show the average agreement between the two groups of five annotators, when the adjudicated class is picked based on the particular threshold of annotators with the same label choice. We see that some emotions tend to have higher agreement scores than others, namely Annoyance (.66), Sadness (up to .52), and Awe/Sublime, Beauty/Joy, Humor (all .46). The maximum agreement is reached mostly with a threshold of 2 (4 times) or 3 (3 times).\n\nWe further show in the same table the average numbers of labels from each strategy. Obviously, a lower threshold leads to higher numbers (corresponding to a disjunction of annotations for each emotion). The drop in label counts is comparably drastic, with on average 18 labels per class. Overall, the best average $\\kappa $ agreement (.32) is less than half of what we saw for the expert annotators (roughly .70). Crowds especially",
+      "score": 0.03177805800756621,
+      "dense_score": 0.2650470435619354,
+      "bm25_score": 7.8731254097929195,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0066",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2003.07723:caption10"
+      ],
+      "paragraph_texts": {
+        "2003.07723:caption10": "Table 7: Recall and precision scores of the best model (dbmdz) for each emotion on the test set. ‘Support’ signifies the number of labels."
+      },
+      "page_number": null,
+      "token_count": 33,
+      "text": "Table 7: Recall and precision scores of the best model (dbmdz) for each emotion on the test set. ‘Support’ signifies the number of labels.",
+      "score": 0.031746031746031744,
+      "dense_score": 0.3032565116882324,
+      "bm25_score": 6.0195556962129135,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0040",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Crowdsourcing Annotation ::: Results",
+      "paragraph_ids": [
+        "2003.07723:s17:p0",
+        "2003.07723:s17:p1"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s17:p0": "In the following, we determine the best aggregation strategy regarding the 10 annotators with bootstrap resampling. For instance, one could assign the label of a specific emotion to an instance if just one annotators picks it, or one could assign the label only if all annotators agree on this emotion. To evaluate this, we repeatedly pick two sets of 5 annotators each out of the 10 annotators for each of the 59 stanzas, 1000 times overall (i.e., 1000$\\times $59 times, bootstrap resampling). For each of these repetitions, we compare the agreement of these two groups of 5 annotators. Each group gets assigned with an adjudicated emotion which is accepted if at least one annotator picks it, at least two annotators pick it, etc. up to all five pick it.",
+        "2003.07723:s17:p1": "We show the results in Table TABREF27. The $\\kappa $ scores show the average agreement between the two groups of five annotators, when the adjudicated class is picked based on the particular threshold of annotators with the same label choice. We see that some emotions tend to have higher agreement scores than others, namely Annoyance (.66), Sadness (up to .52), and Awe/Sublime, Beauty/Joy, Humor (all .46). The maximum agreement is reached mostly with a threshold of 2 (4 times) or 3 (3 times)."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "In the following, we determine the best aggregation strategy regarding the 10 annotators with bootstrap resampling. For instance, one could assign the label of a specific emotion to an instance if just one annotators picks it, or one could assign the label only if all annotators agree on this emotion. To evaluate this, we repeatedly pick two sets of 5 annotators each out of the 10 annotators for each of the 59 stanzas, 1000 times overall (i.e., 1000$\\times $59 times, bootstrap resampling). For each of these repetitions, we compare the agreement of these two groups of 5 annotators. Each group gets assigned with an adjudicated emotion which is accepted if at least one annotator picks it, at least two annotators pick it, etc. up to all five pick it.\n\nWe show the results in Table TABREF27. The $\\kappa $ scores show the average agreement between the two groups of five annotators, when the adjudicated class is",
+      "score": 0.03007688828584351,
+      "dense_score": 0.2419344037771225,
+      "bm25_score": 3.6813638268246813,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0054",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Acknowledgements",
+      "paragraph_ids": [
+        "2003.07723:s21:p0"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s21:p0": "A special thanks goes to Gesine Fuhrmann, who created the guidelines and tirelessly documented the annotation progress. Also thanks to Annika Palm and Debby Trzeciak who annotated and gave lively feedback. For help with the conceptualization of labels we thank Ines Schindler. This research has been partially conducted within the CRETA center (http://www.creta.uni-stuttgart.de/) which is funded by the German Ministry for Education and Research (BMBF) and partially funded by the German Research Council (DFG), projects SEAT (Structured Multi-Domain Emotion Analysis from Text, KL 2869/1-1). This work has also been supported by the German Research Foundation as part of the Research Training Group Adaptive Preparation of Information from Heterogeneous Sources (AIPHES) at the Technische Universität Darmstadt under grant No. GRK 1994/1."
+      },
+      "page_number": null,
+      "token_count": 198,
+      "text": "A special thanks goes to Gesine Fuhrmann, who created the guidelines and tirelessly documented the annotation progress. Also thanks to Annika Palm and Debby Trzeciak who annotated and gave lively feedback. For help with the conceptualization of labels we thank Ines Schindler. This research has been partially conducted within the CRETA center (http://www.creta.uni-stuttgart.de/) which is funded by the German Ministry for Education and Research (BMBF) and partially funded by the German Research Council (DFG), projects SEAT (Structured Multi-Domain Emotion Analysis from Text, KL 2869/1-1). This work has also been supported by the German Research Foundation as part of the Research Training Group Adaptive Preparation of Information from Heterogeneous Sources (AIPHES) at the Technische Universität Darmstadt under grant No. GRK 1994/1.",
+      "score": 0.031544957774465976,
+      "dense_score": 0.17677007615566254,
+      "bm25_score": 4.978412450916761,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0039",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Crowdsourcing Annotation ::: Data and Setup",
+      "paragraph_ids": [
+        "2003.07723:s16:p4",
+        "2003.07723:s16:p5"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s16:p4": "The answers to both questions correspond to the emotion labels we defined to use in our annotation, as described in Section SECREF19. We add an additional answer choice “None” to Question 2 to allow annotators to say that a stanza does not evoke any additional emotions.",
+        "2003.07723:s16:p5": "Each instance is annotated by ten people. We restrict the task geographically to the United Kingdom and Ireland and set the internal parameters on Figure Eight to only include the highest quality annotators to join the task. We pay 0.09 per instance. The final cost of the crowdsourcing experiment is 74."
+      },
+      "page_number": null,
+      "token_count": 70,
+      "text": "not evoke any additional emotions.\n\nEach instance is annotated by ten people. We restrict the task geographically to the United Kingdom and Ireland and set the internal parameters on Figure Eight to only include the highest quality annotators to join the task. We pay 0.09 per instance. The final cost of the crowdsourcing experiment is 74.",
+      "score": 0.0315136476426799,
+      "dense_score": 0.2611694633960724,
+      "bm25_score": 2.134666225257064,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0038",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Crowdsourcing Annotation ::: Data and Setup",
+      "paragraph_ids": [
+        "2003.07723:s16:p0",
+        "2003.07723:s16:p1",
+        "2003.07723:s16:p2",
+        "2003.07723:s16:p3",
+        "2003.07723:s16:p4",
+        "2003.07723:s16:p5"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s16:p0": "For consistency and to simplify the task for the annotators, we opt for a trade-off between completeness and granularity of the annotation. Specifically, we subselect stanzas composed of four verses from the corpus of 64 hand selected English poems. The resulting selection of 59 stanzas is uploaded to Figure Eight for annotation.",
+        "2003.07723:s16:p1": "The annotators are asked to answer the following questions for each instance.",
+        "2003.07723:s16:p2": "Question 1 (single-choice): Read the following stanza and decide for yourself which emotions it evokes.",
+        "2003.07723:s16:p3": "Question 2 (multiple-choice): Which additional emotions does the stanza evoke?",
+        "2003.07723:s16:p4": "The answers to both questions correspond to the emotion labels we defined to use in our annotation, as described in Section SECREF19. We add an additional answer choice “None” to Question 2 to allow annotators to say that a stanza does not evoke any additional emotions.",
+        "2003.07723:s16:p5": "Each instance is annotated by ten people. We restrict the task geographically to the United Kingdom and Ireland and set the internal parameters on Figure Eight to only include the highest quality annotators to join the task. We pay 0.09 per instance. The final cost of the crowdsourcing experiment is 74."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "For consistency and to simplify the task for the annotators, we opt for a trade-off between completeness and granularity of the annotation. Specifically, we subselect stanzas composed of four verses from the corpus of 64 hand selected English poems. The resulting selection of 59 stanzas is uploaded to Figure Eight for annotation.\n\nThe annotators are asked to answer the following questions for each instance.\n\nQuestion 1 (single-choice): Read the following stanza and decide for yourself which emotions it evokes.\n\nQuestion 2 (multiple-choice): Which additional emotions does the stanza evoke?\n\nThe answers to both questions correspond to the emotion labels we defined to use in our annotation, as described in Section SECREF19. We add an additional answer choice “None” to Question 2 to allow annotators to say that a stanza does not evoke any additional emotions.\n\nEach instance is annotated by ten people. We restrict the task geographically to the United Kingdom and Ireland and set the internal parameters on Figure Eight to only include the",
+      "score": 0.029211087420042643,
+      "dense_score": 0.17658498883247375,
+      "bm25_score": 1.522890716353418,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0010",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "2003.07723:s4:p3",
+        "2003.07723:s4:p4"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s4:p3": "We primarily adopt and adapt emotion terms that schindler2017measuring have identified as aesthetic emotions in their study on how to measure and categorize such particular affective states. Further, we consider the aspect that, when selecting specific emotion labels, the perspective of annotators plays a major role. Whether emotions are elicited in the reader, expressed in the text, or intended by the author largely changes the permissible labels. For example, feelings of Disgust or Love might be intended or expressed in the text, but the text might still fail to elicit corresponding feelings as these concepts presume a strong reaction in the reader. Our focus here was on the actual emotional experience of the readers rather than on hypothetical intentions of authors. We opted for this reader perspective based on previous research in NLP BIBREF5, BIBREF6 and work in empirical aesthetics BIBREF7, that specifically measured the reception of poetry. Our final set of emotion labels consists of Beauty/Joy, Sadness, Uneasiness, Vitality, Suspense, Awe/Sublime, Humor, Annoyance, and Nostalgia.",
+        "2003.07723:s4:p4": "In addition to selecting an adapted set of emotions, the annotation of poetry brings further challenges, one of which is the choice of the appropriate unit of annotation. Previous work considers words BIBREF8, BIBREF9, sentences BIBREF10, BIBREF11, utterances BIBREF12, sentence triples BIBREF13, or paragraphs BIBREF14 as the units of annotation. For poetry, reasonable units follow the logical document structure of poems, i.e., verse (line), stanza, and, owing to its relative shortness, the complete text. The more coarse-grained the unit, the more difficult the annotation is likely to be, but the more it may also enable the annotation of emotions in context. We find that annotating fine-grained units (lines) that are hierarchically ordered within a larger context (stanza, poem) caters to the specific structure of poems, where emotions are regularly mixed and are more interpretable within the whole poem. Consequently, we allow the mixing of emotions already at line level through multi-label annotation."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Whether emotions are elicited in the reader, expressed in the text, or intended by the author largely changes the permissible labels. For example, feelings of Disgust or Love might be intended or expressed in the text, but the text might still fail to elicit corresponding feelings as these concepts presume a strong reaction in the reader. Our focus here was on the actual emotional experience of the readers rather than on hypothetical intentions of authors. We opted for this reader perspective based on previous research in NLP BIBREF5, BIBREF6 and work in empirical aesthetics BIBREF7, that specifically measured the reception of poetry. Our final set of emotion labels consists of Beauty/Joy, Sadness, Uneasiness, Vitality, Suspense, Awe/Sublime, Humor, Annoyance, and Nostalgia.\n\nIn addition to selecting an adapted set of emotions, the annotation of poetry brings further challenges, one of which is the choice of the appropriate unit of annotation. Previous work considers words BIBREF8, BIBREF9, sentences BIBREF10, BIBREF11",
+      "score": 0.028612012987012988,
+      "dense_score": 0.14438509941101074,
+      "bm25_score": 2.1422968737082466,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0000",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "2003.07723:s0:p0"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s0:p0": "Most approaches to emotion analysis regarding social media, literature, news, and other domains focus exclusively on basic emotion categories as defined by Ekman or Plutchik. However, art (such as literature) enables engagement in a broader range of more complex and subtle emotions that have been shown to also include mixed emotional responses. We consider emotions as they are elicited in the reader, rather than what is expressed in the text or intended by the author. Thus, we conceptualize a set of aesthetic emotions that are predictive of aesthetic appreciation in the reader, and allow the annotation of multiple labels per line to capture mixed emotions within context. We evaluate this novel setting in an annotation experiment both with carefully trained experts and via crowdsourcing. Our annotation with experts leads to an acceptable agreement of kappa=.70, resulting in a consistent dataset for future large scale analysis. Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. Data and resources are available at https://github.com/tnhaider/poetry-emotion"
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Most approaches to emotion analysis regarding social media, literature, news, and other domains focus exclusively on basic emotion categories as defined by Ekman or Plutchik. However, art (such as literature) enables engagement in a broader range of more complex and subtle emotions that have been shown to also include mixed emotional responses. We consider emotions as they are elicited in the reader, rather than what is expressed in the text or intended by the author. Thus, we conceptualize a set of aesthetic emotions that are predictive of aesthetic appreciation in the reader, and allow the annotation of multiple labels per line to capture mixed emotions within context. We evaluate this novel setting in an annotation experiment both with carefully trained experts and via crowdsourcing. Our annotation with experts leads to an acceptable agreement of kappa=.70, resulting in a consistent dataset for future large scale analysis. Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. Data and resources",
+      "score": 0.013888888888888888,
+      "dense_score": 0.1611769199371338,
+      "bm25_score": 0.0,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0024",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Experimental Studies ::: Dataset and Evaluation Metrics",
+      "paragraph_ids": [
+        "1908.06606:s12:p0",
+        "1908.06606:s12:p1"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s12:p0": "Our dataset is annotated based on Chinese pathology reports provided by the Department of Gastrointestinal Surgery, Ruijin Hospital. It contains 17,833 sentences, 826,987 characters and 2,714 question-answer pairs. All question-answer pairs are annotated and reviewed by four clinicians with three types of questions, namely tumor size, proximal resection margin and distal resection margin. These annotated instances have been partitioned into 1,899 training instances (12,412 sentences) and 815 test instances (5,421 sentences). Each instance has one or several sentences. Detailed statistics of different types of entities are listed in Table TABREF20.",
+        "1908.06606:s12:p1": "In the following experiments, two widely-used performance measures (i.e., EM-score BIBREF34 and (macro-averaged) F$_1$-score BIBREF35) are used to evaluate the methods. The Exact Match (EM-score) metric measures the percentage of predictions that match any one of the ground truth answers exactly. The F$_1$-score metric is a looser metric measures the average overlap between the prediction and ground truth answer."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Our dataset is annotated based on Chinese pathology reports provided by the Department of Gastrointestinal Surgery, Ruijin Hospital. It contains 17,833 sentences, 826,987 characters and 2,714 question-answer pairs. All question-answer pairs are annotated and reviewed by four clinicians with three types of questions, namely tumor size, proximal resection margin and distal resection margin. These annotated instances have been partitioned into 1,899 training instances (12,412 sentences) and 815 test instances (5,421 sentences). Each instance has one or several sentences. Detailed statistics of different types of entities are listed in Table TABREF20.\n\nIn the following experiments, two widely-used performance measures (i.e., EM-score BIBREF34 and (macro-averaged) F$_1$-score BIBREF35) are used to evaluate the methods. The Exact Match (EM-score) metric measures the percentage of predictions that match any one of the ground truth answers exactly",
+      "score": 0.02788769549651404,
+      "dense_score": 0.395948201417923,
+      "bm25_score": 8.429816994131324,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0006",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Related Work ::: Clinical Text Structuring",
+      "paragraph_ids": [
+        "1908.06606:s2:p0",
+        "1908.06606:s2:p1"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s2:p0": "Clinical text structuring is a final problem which is highly related to practical applications. Most of existing studies are case-by-case. Few of them are developed for the general purpose structuring task. These studies can be roughly divided into three categories: rule and dictionary based methods, task-specific end-to-end methods and pipeline methods.",
+        "1908.06606:s2:p1": "Rule and dictionary based methods BIBREF0, BIBREF1, BIBREF2 rely extremely on heuristics and handcrafted extraction rules which is more of an art than a science and incurring extensive trial-and-error experiments. Fukuda et al. BIBREF0 identified protein names from biological papers by dictionaries and several features of protein names. Wang et al. BIBREF1 developed some linguistic rules (i.e. normalised/expanded term matching and substring term matching) to map specific terminology to SNOMED CT. Song et al. BIBREF2 proposed a hybrid dictionary-based bio-entity extraction technique and expands the bio-entity dictionary by combining different data sources and improves the recall rate through the shortest path edit distance algorithm. This kind of approach features its interpretability and easy modifiability. However, with the increase of the rule amount, supplementing new rules to existing system will turn to be a rule disaster."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Clinical text structuring is a final problem which is highly related to practical applications. Most of existing studies are case-by-case. Few of them are developed for the general purpose structuring task. These studies can be roughly divided into three categories: rule and dictionary based methods, task-specific end-to-end methods and pipeline methods.\n\nRule and dictionary based methods BIBREF0, BIBREF1, BIBREF2 rely extremely on heuristics and handcrafted extraction rules which is more of an art than a science and incurring extensive trial-and-error experiments. Fukuda et al. BIBREF0 identified protein names from biological papers by dictionaries and several features of protein names. Wang et al. BIBREF1 developed some linguistic rules (i.e. normalised/expanded term matching and substring term matching) to map specific terminology to SNOMED CT. Song et al. BIBREF2 proposed a hybrid dictionary-based bio-entity extraction technique and expands the bio-entity dictionary by combining different",
+      "score": 0.028790389395194696,
+      "dense_score": 0.33076292276382446,
+      "bm25_score": 14.655952047221735,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0038",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Conclusion",
+      "paragraph_ids": [
+        "1908.06606:s18:p0"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s18:p0": "In this paper, we present a question answering based clinical text structuring (QA-CTS) task, which unifies different clinical text structuring tasks and utilize different datasets. A novel model is also proposed to integrate named entity information into a pre-trained language model and adapt it to QA-CTS task. Initially, sequential results of named entity recognition on both paragraph and query texts are integrated together. Contextualized representation on both paragraph and query texts are transformed by a pre-trained language model. Then, the integrated named entity information and contextualized representation are integrated together and fed into a feed forward network for final prediction. Experimental results on real-world dataset demonstrate that our proposed model competes favorably with strong baseline models in all three specific tasks. The shared task and shared model introduced by QA-CTS task has also been proved to be useful for improving the performance on most of the task-specific datasets. In conclusion, the best way to achieve the best performance for a specific dataset is to pre-train the model in multiple datasets and then fine tune it on the specific dataset."
+      },
+      "page_number": null,
+      "token_count": 54,
+      "text": "for improving the performance on most of the task-specific datasets. In conclusion, the best way to achieve the best performance for a specific dataset is to pre-train the model in multiple datasets and then fine tune it on the specific dataset.",
+      "score": 0.03009207275993712,
+      "dense_score": 0.2743617296218872,
+      "bm25_score": 10.018259681474202,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0033",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Experimental Studies ::: Data Integration Analysis",
+      "paragraph_ids": [
+        "1908.06606:s17:p0",
+        "1908.06606:s17:p1",
+        "1908.06606:s17:p2"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s17:p0": "To investigate how shared task and shared model can benefit, we split our dataset by query types, train our proposed model with different datasets and demonstrate their performance on different datasets. Firstly, we investigate the performance on model without two-stage training and named entity information.",
+        "1908.06606:s17:p1": "As indicated in Table TABREF30, The model trained by mixed data outperforms 2 of the 3 original tasks in EM-score with 81.55% for proximal resection margin and 86.85% for distal resection margin. The performance on tumor size declined by 1.57% score in EM-score and 3.14% score in F$_1$-score but they were still above 90%. 0.69% and 0.37% score improvement in EM-score was brought by shared model for proximal and distal resection margin prediction. Meanwhile F$_1$-score for those two tasks declined 3.11% and 0.77% score.",
+        "1908.06606:s17:p2": "Then we investigate the performance on model with two-stage training and named entity information. In this experiment, pre-training process only use the specific dataset not the mixed data. From Table TABREF31 we can observe that the performance on proximal and distal resection margin achieved the best performance on both EM-score and F$_1$-score. Compared with Table TABREF30, the best performance on proximal resection margin improved by 6.9% in EM-score and 7.94% in F$_1$-score. Meanwhile, the best performance on distal resection margin improved by 5.56% in EM-score and 6.32% in F$_1$-score. Other performances also usually improved a lot. This proves the usefulness of two-stage training and named entity information as well."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "To investigate how shared task and shared model can benefit, we split our dataset by query types, train our proposed model with different datasets and demonstrate their performance on different datasets. Firstly, we investigate the performance on model without two-stage training and named entity information.\n\nAs indicated in Table TABREF30, The model trained by mixed data outperforms 2 of the 3 original tasks in EM-score with 81.55% for proximal resection margin and 86.85% for distal resection margin. The performance on tumor size declined by 1.57% score in EM-score and 3.14% score in F$_1$-score but they were still above 90%. 0.69% and 0.37% score improvement in EM-score was brought by shared model for proximal and distal resection margin prediction. Meanwhile F$_1$-score for those two tasks declined 3.11% and 0.77% score.\n\nThen we investigate the performance on model with two-stage training and named entity information. In this",
+      "score": 0.02919863597612958,
+      "dense_score": 0.3407265543937683,
+      "bm25_score": 13.528078934480321,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0000",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1908.06606:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s0:p0": "Clinical text structuring is a critical and fundamental task for clinical research. Traditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation. In this paper, we present a question answering based clinical text structuring (QA-CTS) task to unify different specific tasks and make dataset shareable. A novel model that aims to introduce domain-specific features (e.g., clinical named entity information) into pre-trained language model is also proposed for QA-CTS task. Experimental results on Chinese pathology reports collected from Ruijing Hospital demonstrate our presented QA-CTS task is very effective to improve the performance on specific tasks. Our proposed model also competes favorably with strong baseline models in specific tasks."
+      },
+      "page_number": null,
+      "token_count": 166,
+      "text": "Clinical text structuring is a critical and fundamental task for clinical research. Traditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation. In this paper, we present a question answering based clinical text structuring (QA-CTS) task to unify different specific tasks and make dataset shareable. A novel model that aims to introduce domain-specific features (e.g., clinical named entity information) into pre-trained language model is also proposed for QA-CTS task. Experimental results on Chinese pathology reports collected from Ruijing Hospital demonstrate our presented QA-CTS task is very effective to improve the performance on specific tasks. Our proposed model also competes favorably with strong baseline models in specific tasks.",
+      "score": 0.03021353930031804,
+      "dense_score": 0.24819067120552063,
+      "bm25_score": 4.769796043930313,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0023",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Experimental Studies",
+      "paragraph_ids": [
+        "1908.06606:s11:p0"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s11:p0": "In this section, we devote to experimentally evaluating our proposed task and approach. The best results in tables are in bold."
+      },
+      "page_number": null,
+      "token_count": 25,
+      "text": "In this section, we devote to experimentally evaluating our proposed task and approach. The best results in tables are in bold.",
+      "score": 0.0315136476426799,
+      "dense_score": 0.32534000277519226,
+      "bm25_score": 4.191747234270446,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0029",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Experimental Studies ::: Ablation Analysis",
+      "paragraph_ids": [
+        "1908.06606:s15:p0",
+        "1908.06606:s15:p1"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s15:p0": "To further investigate the effects of named entity information and two-stage training mechanism for our model, we apply ablation analysis to see the improvement brought by each of them, where $\\times $ refers to removing that part from our model.",
+        "1908.06606:s15:p1": "As demonstrated in Table TABREF25, with named entity information enabled, two-stage training mechanism improved the result by 4.36% in EM-score and 3.8% in F$_1$-score. Without two-stage training mechanism, named entity information led to an improvement by 1.28% in EM-score but it also led to a weak deterioration by 0.12% in F$_1$-score. With both of them enabled, our proposed model achieved a 5.64% score improvement in EM-score and a 3.69% score improvement in F$_1$-score. The experimental results show that both named entity information and two-stage training mechanism are helpful to our model."
+      },
+      "page_number": null,
+      "token_count": 198,
+      "text": "To further investigate the effects of named entity information and two-stage training mechanism for our model, we apply ablation analysis to see the improvement brought by each of them, where $\\times $ refers to removing that part from our model.\n\nAs demonstrated in Table TABREF25, with named entity information enabled, two-stage training mechanism improved the result by 4.36% in EM-score and 3.8% in F$_1$-score. Without two-stage training mechanism, named entity information led to an improvement by 1.28% in EM-score but it also led to a weak deterioration by 0.12% in F$_1$-score. With both of them enabled, our proposed model achieved a 5.64% score improvement in EM-score and a 3.69% score improvement in F$_1$-score. The experimental results show that both named entity information and two-stage training mechanism are helpful to our model.",
+      "score": 0.030798389007344232,
+      "dense_score": 0.24271312355995178,
+      "bm25_score": 5.923115573037277,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0044",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1908.06606:caption4"
+      ],
+      "paragraph_texts": {
+        "1908.06606:caption4": "TABLE V COMPARATIVE RESULTS FOR DIFFERENT INTEGRATION METHOD OF OUR PROPOSED MODEL"
+      },
+      "page_number": null,
+      "token_count": 12,
+      "text": "TABLE V COMPARATIVE RESULTS FOR DIFFERENT INTEGRATION METHOD OF OUR PROPOSED MODEL",
+      "score": 0.029083245521601686,
+      "dense_score": 0.2552793323993683,
+      "bm25_score": 2.569269080722909,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0045",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1908.06606:caption5"
+      ],
+      "paragraph_texts": {
+        "1908.06606:caption5": "TABLE III COMPARATIVE RESULTS BETWEEN BERT AND OUR PROPOSED MODEL"
+      },
+      "page_number": null,
+      "token_count": 10,
+      "text": "TABLE III COMPARATIVE RESULTS BETWEEN BERT AND OUR PROPOSED MODEL",
+      "score": 0.028484848484848488,
+      "dense_score": 0.17175345122814178,
+      "bm25_score": 4.187658773557831,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0037",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Conclusion",
+      "paragraph_ids": [
+        "1908.06606:s18:p0"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s18:p0": "In this paper, we present a question answering based clinical text structuring (QA-CTS) task, which unifies different clinical text structuring tasks and utilize different datasets. A novel model is also proposed to integrate named entity information into a pre-trained language model and adapt it to QA-CTS task. Initially, sequential results of named entity recognition on both paragraph and query texts are integrated together. Contextualized representation on both paragraph and query texts are transformed by a pre-trained language model. Then, the integrated named entity information and contextualized representation are integrated together and fed into a feed forward network for final prediction. Experimental results on real-world dataset demonstrate that our proposed model competes favorably with strong baseline models in all three specific tasks. The shared task and shared model introduced by QA-CTS task has also been proved to be useful for improving the performance on most of the task-specific datasets. In conclusion, the best way to achieve the best performance for a specific dataset is to pre-train the model in multiple datasets and then fine tune it on the specific dataset."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "In this paper, we present a question answering based clinical text structuring (QA-CTS) task, which unifies different clinical text structuring tasks and utilize different datasets. A novel model is also proposed to integrate named entity information into a pre-trained language model and adapt it to QA-CTS task. Initially, sequential results of named entity recognition on both paragraph and query texts are integrated together. Contextualized representation on both paragraph and query texts are transformed by a pre-trained language model. Then, the integrated named entity information and contextualized representation are integrated together and fed into a feed forward network for final prediction. Experimental results on real-world dataset demonstrate that our proposed model competes favorably with strong baseline models in all three specific tasks. The shared task and shared model introduced by QA-CTS task has also been proved to be useful for improving the performance on most of the task-specific datasets. In conclusion, the best way to achieve the best performance for a specific dataset is to pre-train the model in multiple",
+      "score": 0.03131881575727918,
+      "dense_score": 0.34148943424224854,
+      "bm25_score": 24.76945592004455,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0001",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1908.06606:s1:p0",
+        "1908.06606:s1:p1"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s1:p0": "Clinical text structuring (CTS) is a critical task for fetching medical research data from electronic health records (EHRs), where structural patient medical data, such as whether the patient has specific symptoms, diseases, or what the tumor size is, how far from the tumor is cut at during the surgery, or what the specific laboratory test result is, are obtained. It is important to extract structured data from clinical text because bio-medical systems or bio-medical researches greatly rely on structured data but they cannot obtain them directly. In addition, clinical text often contains abundant healthcare information. CTS is able to provide large-scale extracted structured data for enormous down-stream clinical researches.",
+        "1908.06606:s1:p1": "However, end-to-end CTS is a very challenging task. Different CTS tasks often have non-uniform output formats, such as specific-class classifications (e.g. tumor stage), strings in the original text (e.g. result for a laboratory test) and inferred values from part of the original text (e.g. calculated tumor size). Researchers have to construct different models for it, which is already costly, and hence it calls for a lot of labeled data for each model. Moreover, labeling necessary amount of data for training neural network requires expensive labor cost. To handle it, researchers turn to some rule-based structuring methods which often have lower labor cost."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Clinical text structuring (CTS) is a critical task for fetching medical research data from electronic health records (EHRs), where structural patient medical data, such as whether the patient has specific symptoms, diseases, or what the tumor size is, how far from the tumor is cut at during the surgery, or what the specific laboratory test result is, are obtained. It is important to extract structured data from clinical text because bio-medical systems or bio-medical researches greatly rely on structured data but they cannot obtain them directly. In addition, clinical text often contains abundant healthcare information. CTS is able to provide large-scale extracted structured data for enormous down-stream clinical researches.\n\nHowever, end-to-end CTS is a very challenging task. Different CTS tasks often have non-uniform output formats, such as specific-class classifications (e.g. tumor stage), strings in the original text (e.g. result for a laboratory test) and inferred values from part of the original text (e.g. calculated tumor size). Researchers have",
+      "score": 0.03125,
+      "dense_score": 0.36246582865715027,
+      "bm25_score": 19.14805178667464,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0004",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1908.06606:s1:p3",
+        "1908.06606:s1:p4",
+        "1908.06606:s1:p5",
+        "1908.06606:s1:p6"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s1:p3": "To reduce the pipeline depth and break the barrier of non-uniform output formats, we present a question answering based clinical text structuring (QA-CTS) task (see Fig. FIGREF1). Unlike the traditional CTS task, our QA-CTS task aims to discover the most related text from original paragraph text. For some cases, it is already the final answer in deed (e.g., extracting sub-string). While for other cases, it needs several steps to obtain the final answer, such as entity names conversion and negative words recognition. Our presented QA-CTS task unifies the output format of the traditional CTS task and make the training data shareable, thus enriching the training data. The main contributions of this work can be summarized as follows.",
+        "1908.06606:s1:p4": "We first present a question answering based clinical text structuring (QA-CTS) task, which unifies different specific tasks and make dataset shareable. We also propose an effective model to integrate clinical named entity information into pre-trained language model.",
+        "1908.06606:s1:p5": "Experimental results show that QA-CTS task leads to significant improvement due to shared dataset. Our proposed model also achieves significantly better performance than the strong baseline methods. In addition, we also show that two-stage training mechanism has a great improvement on QA-CTS task.",
+        "1908.06606:s1:p6": "The rest of the paper is organized as follows. We briefly review the related work on clinical text structuring in Section SECREF2. Then, we present question answer based clinical text structuring task in Section SECREF3. In Section SECREF4, we present an effective model for this task. Section SECREF5 is devoted to computational studies and several investigations on the key issues of our proposed model. Finally, conclusions are given in Section SECREF6."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "to obtain the final answer, such as entity names conversion and negative words recognition. Our presented QA-CTS task unifies the output format of the traditional CTS task and make the training data shareable, thus enriching the training data. The main contributions of this work can be summarized as follows.\n\nWe first present a question answering based clinical text structuring (QA-CTS) task, which unifies different specific tasks and make dataset shareable. We also propose an effective model to integrate clinical named entity information into pre-trained language model.\n\nExperimental results show that QA-CTS task leads to significant improvement due to shared dataset. Our proposed model also achieves significantly better performance than the strong baseline methods. In addition, we also show that two-stage training mechanism has a great improvement on QA-CTS task.\n\nThe rest of the paper is organized as follows. We briefly review the related work on clinical text structuring in Section SECREF2. Then, we present question answer based clinical text structuring task in Section SEC",
+      "score": 0.030158730158730156,
+      "dense_score": 0.33101168274879456,
+      "bm25_score": 20.241545147120863,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0005",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1908.06606:s1:p6"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s1:p6": "The rest of the paper is organized as follows. We briefly review the related work on clinical text structuring in Section SECREF2. Then, we present question answer based clinical text structuring task in Section SECREF3. In Section SECREF4, we present an effective model for this task. Section SECREF5 is devoted to computational studies and several investigations on the key issues of our proposed model. Finally, conclusions are given in Section SECREF6."
+      },
+      "page_number": null,
+      "token_count": 94,
+      "text": "is organized as follows. We briefly review the related work on clinical text structuring in Section SECREF2. Then, we present question answer based clinical text structuring task in Section SECREF3. In Section SECREF4, we present an effective model for this task. Section SECREF5 is devoted to computational studies and several investigations on the key issues of our proposed model. Finally, conclusions are given in Section SECREF6.",
+      "score": 0.030017921146953404,
+      "dense_score": 0.3744262158870697,
+      "bm25_score": 12.614131003676428,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0012",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Question Answering based Clinical Text Structuring",
+      "paragraph_ids": [
+        "1908.06606:s4:p0",
+        "1908.06606:s4:p1"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s4:p0": "Given a sequence of paragraph text $X=<x_1, x_2, ..., x_n>$, clinical text structuring (CTS) can be regarded to extract or generate a key-value pair where key $Q$ is typically a query term such as proximal resection margin and value $V$ is a result of query term $Q$ according to the paragraph text $X$.",
+        "1908.06606:s4:p1": "Generally, researchers solve CTS problem in two steps. Firstly, the answer-related text is pick out. And then several steps such as entity names conversion and negative words recognition are deployed to generate the final answer. While final answer varies from task to task, which truly causes non-uniform output formats, finding the answer-related text is a common action among all tasks. Traditional methods regard both the steps as a whole. In this paper, we focus on finding the answer-related substring $Xs = <X_i, X_i+1, X_i+2, ... X_j> (1 <= i < j <= n)$ from paragraph text $X$. For example, given sentence UTF8gkai“远端胃切除标本：小弯长11.5cm，大弯长17.0cm。距上切端6.0cm、下切端8.0cm\" (Distal gastrectomy specimen: measuring 11.5cm in length along the lesser curvature, 17.0cm in length along the greater curvature; 6.0cm from the proximal resection margin, and 8.0cm from the distal resection margin) and query UTF8gkai“上切缘距离\"(proximal resection margin), the answer should be 6.0cm which is located in original text from index 32 to 37. With such definition, it unifies the output format of CTS tasks and therefore make the training data shareable, in order to reduce the training data quantity requirement."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Given a sequence of paragraph text $X=<x_1, x_2, ..., x_n>$, clinical text structuring (CTS) can be regarded to extract or generate a key-value pair where key $Q$ is typically a query term such as proximal resection margin and value $V$ is a result of query term $Q$ according to the paragraph text $X$.\n\nGenerally, researchers solve CTS problem in two steps. Firstly, the answer-related text is pick out. And then several steps such as entity names conversion and negative words recognition are deployed to generate the final answer. While final answer varies from task to task, which truly causes non-uniform output formats, finding the answer-related text is a common action among all tasks. Traditional methods regard both the steps as a whole. In this paper, we focus on finding the answer-related substring $Xs = <X_i, X_i+1, X_i+2, ... X_j> (1",
+      "score": 0.029236022193768675,
+      "dense_score": 0.3454146385192871,
+      "bm25_score": 12.907956831646873,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0014",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Question Answering based Clinical Text Structuring",
+      "paragraph_ids": [
+        "1908.06606:s4:p1",
+        "1908.06606:s4:p2"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s4:p1": "Generally, researchers solve CTS problem in two steps. Firstly, the answer-related text is pick out. And then several steps such as entity names conversion and negative words recognition are deployed to generate the final answer. While final answer varies from task to task, which truly causes non-uniform output formats, finding the answer-related text is a common action among all tasks. Traditional methods regard both the steps as a whole. In this paper, we focus on finding the answer-related substring $Xs = <X_i, X_i+1, X_i+2, ... X_j> (1 <= i < j <= n)$ from paragraph text $X$. For example, given sentence UTF8gkai“远端胃切除标本：小弯长11.5cm，大弯长17.0cm。距上切端6.0cm、下切端8.0cm\" (Distal gastrectomy specimen: measuring 11.5cm in length along the lesser curvature, 17.0cm in length along the greater curvature; 6.0cm from the proximal resection margin, and 8.0cm from the distal resection margin) and query UTF8gkai“上切缘距离\"(proximal resection margin), the answer should be 6.0cm which is located in original text from index 32 to 37. With such definition, it unifies the output format of CTS tasks and therefore make the training data shareable, in order to reduce the training data quantity requirement.",
+        "1908.06606:s4:p2": "Since BERT BIBREF26 has already demonstrated the usefulness of shared model, we suppose extracting commonality of this problem and unifying the output format will make the model more powerful than dedicated model and meanwhile, for a specific clinical task, use the data for other tasks to supplement the training data."
+      },
+      "page_number": null,
+      "token_count": 122,
+      "text": "proximal resection margin), the answer should be 6.0cm which is located in original text from index 32 to 37. With such definition, it unifies the output format of CTS tasks and therefore make the training data shareable, in order to reduce the training data quantity requirement.\n\nSince BERT BIBREF26 has already demonstrated the usefulness of shared model, we suppose extracting commonality of this problem and unifying the output format will make the model more powerful than dedicated model and meanwhile, for a specific clinical task, use the data for other tasks to supplement the training data.",
+      "score": 0.02854251012145749,
+      "dense_score": 0.30954277515411377,
+      "bm25_score": 15.071971540886075,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0042",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1908.06606:caption2"
+      ],
+      "paragraph_texts": {
+        "1908.06606:caption2": "Fig. 2. The architecture of our proposed model for QA-CTS task"
+      },
+      "page_number": null,
+      "token_count": 17,
+      "text": "Fig. 2. The architecture of our proposed model for QA-CTS task",
+      "score": 0.030621785881252923,
+      "dense_score": 0.30014777183532715,
+      "bm25_score": 2.134666225257064,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0018",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "The Proposed Model for QA-CTS Task ::: Clinical Named Entity Information",
+      "paragraph_ids": [
+        "1908.06606:s7:p0",
+        "1908.06606:s7:p1"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s7:p0": "Since BERT is trained on general corpus, its performance on biomedical domain can be improved by introducing biomedical domain-specific features. In this paper, we introduce clinical named entity information into the model.",
+        "1908.06606:s7:p1": "The CNER task aims to identify and classify important clinical terms such as diseases, symptoms, treatments, exams, and body parts from Chinese EHRs. It can be regarded as a sequence labeling task. A CNER model typically outputs a sequence of tags. Each character of the original sentence will be tagged a label following a tag scheme. In this paper we recognize the entities by the model of our previous work BIBREF12 but trained on another corpus which has 44 entity types including operations, numbers, unit words, examinations, symptoms, negative words, etc. An illustrative example of named entity information sequence is demonstrated in Table TABREF2. In Table TABREF2, UTF8gkai“远端胃切除\" is tagged as an operation, `11.5' is a number word and `cm' is an unit word. The named entity tag sequence is organized in one-hot type. We denote the sequence for clinical sentence and query term as $I_{nt}$ and $I_{nq}$, respectively."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Since BERT is trained on general corpus, its performance on biomedical domain can be improved by introducing biomedical domain-specific features. In this paper, we introduce clinical named entity information into the model.\n\nThe CNER task aims to identify and classify important clinical terms such as diseases, symptoms, treatments, exams, and body parts from Chinese EHRs. It can be regarded as a sequence labeling task. A CNER model typically outputs a sequence of tags. Each character of the original sentence will be tagged a label following a tag scheme. In this paper we recognize the entities by the model of our previous work BIBREF12 but trained on another corpus which has 44 entity types including operations, numbers, unit words, examinations, symptoms, negative words, etc. An illustrative example of named entity information sequence is demonstrated in Table TABREF2. In Table TABREF2, UTF8gkai“远端胃切除\" is tagged as an operation, `11.5' is a number word and `cm' is an unit word. The named entity tag sequence is organized in",
+      "score": 0.03057889822595705,
+      "dense_score": 0.2547619044780731,
+      "bm25_score": 4.51542602355905,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0040",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1908.06606:caption0"
+      ],
+      "paragraph_texts": {
+        "1908.06606:caption0": "Fig. 1. An illustrative example of QA-CTS task."
+      },
+      "page_number": null,
+      "token_count": 17,
+      "text": "Fig. 1. An illustrative example of QA-CTS task.",
+      "score": 0.030330882352941176,
+      "dense_score": 0.271478533744812,
+      "bm25_score": 2.1829375720593593,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0008",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Related Work ::: Clinical Text Structuring",
+      "paragraph_ids": [
+        "1908.06606:s2:p2",
+        "1908.06606:s2:p3"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s2:p2": "Task-specific end-to-end methods BIBREF3, BIBREF4 use large amount of data to automatically model the specific task. Topaz et al. BIBREF3 constructed an automated wound information identification model with five output. Tan et al. BIBREF4 identified patients undergoing radical cystectomy for bladder cancer. Although they achieved good performance, none of their models could be used to another task due to output format difference. This makes building a new model for a new task a costly job.",
+        "1908.06606:s2:p3": "Pipeline methods BIBREF7, BIBREF8, BIBREF9 break down the entire task into several basic natural language processing tasks. Bill et al. BIBREF7 focused on attributes extraction which mainly relied on dependency parsing and named entity recognition BIBREF10, BIBREF11, BIBREF12. Meanwhile, Fonferko et al. BIBREF9 used more components like noun phrase chunking BIBREF13, BIBREF14, BIBREF15, part-of-speech tagging BIBREF16, BIBREF17, BIBREF18, sentence splitter, named entity linking BIBREF19, BIBREF20, BIBREF21, relation extraction BIBREF22, BIBREF23. This kind of method focus on language itself, so it can handle tasks more general. However, as the depth of pipeline grows, it is obvious that error propagation will be more and more serious. In contrary, using less components to decrease the pipeline depth will lead to a poor performance. So the upper limit of this method depends mainly on the worst component."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "task due to output format difference. This makes building a new model for a new task a costly job.\n\nPipeline methods BIBREF7, BIBREF8, BIBREF9 break down the entire task into several basic natural language processing tasks. Bill et al. BIBREF7 focused on attributes extraction which mainly relied on dependency parsing and named entity recognition BIBREF10, BIBREF11, BIBREF12. Meanwhile, Fonferko et al. BIBREF9 used more components like noun phrase chunking BIBREF13, BIBREF14, BIBREF15, part-of-speech tagging BIBREF16, BIBREF17, BIBREF18, sentence splitter, named entity linking BIBREF19, BIBREF20, BIBREF21, relation extraction BIBREF22, BIBREF23. This kind of method focus on language itself, so it can handle tasks more general. However, as the depth of pipeline grows, it is obvious that error propagation will be more and more serious. In",
+      "score": 0.03028233151183971,
+      "dense_score": 0.32514744997024536,
+      "bm25_score": 2.020486403906105,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 7,
+  "spans": 5,
+  "stop": "budget exhausted",
+  "comparison_evidence": [
+    {
+      "paper_id": "2003.07723",
+      "dimension": "dataset",
+      "evidence_excerpt": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+      "citation": "[E1]",
+      "section": "Abstract"
+    },
+    {
+      "paper_id": "2003.07723",
+      "dimension": "reported_results",
+      "evidence_excerpt": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+      "citation": "[E1]",
+      "section": "Abstract"
+    },
+    {
+      "paper_id": "2003.07723",
+      "dimension": "application_domain",
+      "evidence_excerpt": "Our annotation with experts leads to an acceptable agreement of kappa=.70, resulting in a consistent dataset for future large scale analysis.",
+      "citation": "[E2]",
+      "section": "Abstract"
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "dataset",
+      "evidence_excerpt": "Traditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation.",
+      "citation": "[E3]",
+      "section": "Abstract"
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "reported_results",
+      "evidence_excerpt": "Not found in the selected text.",
+      "citation": "",
+      "section": null
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "application_domain",
+      "evidence_excerpt": "Clinical text structuring is a critical and fundamental task for clinical research.",
+      "citation": "[E3]",
+      "section": "Abstract"
+    }
+  ],
+  "contrast": "Extractive contrast (dataset): 2003.07723 [E1] Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. versus 1908.06606 [E3] Traditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation.",
+  "plan": {
+    "task": "compare",
+    "question": "Compare the application domains and datasets: poetry emotion analysis versus clinical text structuring. Explain why scores across these different tasks should not be directly ranked.",
+    "jobs": [
+      {
+        "paper_id": "2003.07723",
+        "dimension": "dataset",
+        "query": "Which datasets and corpora are used in the experiments?",
+        "section": null
+      },
+      {
+        "paper_id": "2003.07723",
+        "dimension": "reported_results",
+        "query": "What numerical experimental results and scores are reported?",
+        "section": null
+      },
+      {
+        "paper_id": "2003.07723",
+        "dimension": "application_domain",
+        "query": "application domain research task",
+        "section": null
+      },
+      {
+        "paper_id": "1908.06606",
+        "dimension": "dataset",
+        "query": "Which datasets and corpora are used in the experiments?",
+        "section": null
+      },
+      {
+        "paper_id": "1908.06606",
+        "dimension": "reported_results",
+        "query": "What numerical experimental results and scores are reported?",
+        "section": null
+      },
+      {
+        "paper_id": "1908.06606",
+        "dimension": "application_domain",
+        "query": "application domain research task",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Compare the application domains and datasets: poetry emotion analysis versus clinical text structuring. Explain why scores across these different tasks should not be directly ranked.",
+      "output": {
+        "task": "compare",
+        "question": "Compare the application domains and datasets: poetry emotion analysis versus clinical text structuring. Explain why scores across these different tasks should not be directly ranked.",
+        "jobs": [
+          {
+            "paper_id": "2003.07723",
+            "dimension": "dataset",
+            "query": "Which datasets and corpora are used in the experiments?",
+            "section": null
+          },
+          {
+            "paper_id": "2003.07723",
+            "dimension": "reported_results",
+            "query": "What numerical experimental results and scores are reported?",
+            "section": null
+          },
+          {
+            "paper_id": "2003.07723",
+            "dimension": "application_domain",
+            "query": "application domain research task",
+            "section": null
+          },
+          {
+            "paper_id": "1908.06606",
+            "dimension": "dataset",
+            "query": "Which datasets and corpora are used in the experiments?",
+            "section": null
+          },
+          {
+            "paper_id": "1908.06606",
+            "dimension": "reported_results",
+            "query": "What numerical experimental results and scores are reported?",
+            "section": null
+          },
+          {
+            "paper_id": "1908.06606",
+            "dimension": "application_domain",
+            "query": "application domain research task",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "Which datasets and corpora are used in the experiments?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "2003.07723",
+        "section": null
+      },
+      "output": [
+        "2003.07723:c0020",
+        "2003.07723:c0006",
+        "2003.07723:c0017",
+        "2003.07723:c0061",
+        "2003.07723:c0001"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2003.07723",
+        "dimension": "dataset",
+        "query": "Which datasets and corpora are used in the experiments?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "2003.07723:c0061"
+        ],
+        "reason": "dataset: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset."
+        ]
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "What numerical experimental results and scores are reported?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "2003.07723",
+        "section": null
+      },
+      "output": [
+        "2003.07723:c0060",
+        "2003.07723:c0041",
+        "2003.07723:c0066",
+        "2003.07723:c0040",
+        "2003.07723:c0001"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2003.07723",
+        "dimension": "reported_results",
+        "query": "What numerical experimental results and scores are reported?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "2003.07723:c0060",
+          "2003.07723:c0041",
+          "2003.07723:c0066",
+          "2003.07723:c0040"
+        ],
+        "reason": "reported_results: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset."
+        ]
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "application domain research task",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "2003.07723",
+        "section": null
+      },
+      "output": [
+        "2003.07723:c0054",
+        "2003.07723:c0039",
+        "2003.07723:c0038",
+        "2003.07723:c0010",
+        "2003.07723:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2003.07723",
+        "dimension": "application_domain",
+        "query": "application domain research task",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "2003.07723:c0054",
+          "2003.07723:c0038",
+          "2003.07723:c0010"
+        ],
+        "reason": "application_domain: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "Our annotation with experts leads to an acceptable agreement of kappa=.70, resulting in a consistent dataset for future large scale analysis."
+        ]
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "Which datasets and corpora are used in the experiments?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1908.06606",
+        "section": null
+      },
+      "output": [
+        "1908.06606:c0024",
+        "1908.06606:c0006",
+        "1908.06606:c0038",
+        "1908.06606:c0033",
+        "1908.06606:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.06606",
+        "dimension": "dataset",
+        "query": "Which datasets and corpora are used in the experiments?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1908.06606:c0006"
+        ],
+        "reason": "dataset: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "Traditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation."
+        ]
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "What numerical experimental results and scores are reported?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1908.06606",
+        "section": null
+      },
+      "output": [
+        "1908.06606:c0023",
+        "1908.06606:c0029",
+        "1908.06606:c0044",
+        "1908.06606:c0045",
+        "1908.06606:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.06606",
+        "dimension": "reported_results",
+        "query": "What numerical experimental results and scores are reported?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1908.06606:c0023",
+          "1908.06606:c0029",
+          "1908.06606:c0044",
+          "1908.06606:c0045",
+          "1908.06606:c0000"
+        ],
+        "reason": "reported_results: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "retry",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "Compare the application domains and datasets: poetry emotion analysis versus clinical text structuring. Explain why scores across these different tasks should not be directly ranked. What numerical experimental results and scores are reported?",
+        "method": "hybrid",
+        "top_k": 10,
+        "paper_id": "1908.06606",
+        "section": null
+      },
+      "output": [
+        "1908.06606:c0000",
+        "1908.06606:c0037",
+        "1908.06606:c0001",
+        "1908.06606:c0004",
+        "1908.06606:c0005",
+        "1908.06606:c0012",
+        "1908.06606:c0033",
+        "1908.06606:c0006",
+        "1908.06606:c0014",
+        "1908.06606:c0024"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.06606",
+        "dimension": "reported_results",
+        "query": "What numerical experimental results and scores are reported?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1908.06606:c0000",
+          "1908.06606:c0037",
+          "1908.06606:c0001",
+          "1908.06606:c0004",
+          "1908.06606:c0005",
+          "1908.06606:c0012",
+          "1908.06606:c0033",
+          "1908.06606:c0006",
+          "1908.06606:c0014",
+          "1908.06606:c0024"
+        ],
+        "reason": "reported_results: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "application domain research task",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1908.06606",
+        "section": null
+      },
+      "output": [
+        "1908.06606:c0042",
+        "1908.06606:c0018",
+        "1908.06606:c0040",
+        "1908.06606:c0008",
+        "1908.06606:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.06606",
+        "dimension": "application_domain",
+        "query": "application domain research task",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1908.06606:c0042",
+          "1908.06606:c0040"
+        ],
+        "reason": "application_domain: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "Clinical text structuring is a critical and fundamental task for clinical research."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "2003.07723:c0001",
+          "2003.07723:c0001",
+          "2003.07723:c0000",
+          "1908.06606:c0000",
+          "1908.06606:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "[1] The application domains of poetry emotion analysis and clinical text structuring are different. Poetry emotion analysis is focused on identifying and classifying aesthetic emotions in German and English poetry, while clinical text structuring is a critical and fundamental task in clinical research.\n\n[2] The datasets for these tasks are also different. Poetry emotion analysis uses German and English poetry as datasets, while clinical text structuring uses pre-trained language models as datasets.\n\n[3] The scores across these different tasks should not be directly",
+        "fallback": false,
+        "citation_mode": "Extractive comparison"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "2003.07723",
+      "dimension": "dataset",
+      "found": true
+    },
+    {
+      "paper_id": "2003.07723",
+      "dimension": "reported_results",
+      "found": true
+    },
+    {
+      "paper_id": "2003.07723",
+      "dimension": "application_domain",
+      "found": true
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "dataset",
+      "found": true
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "reported_results",
+      "found": false
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "application_domain",
+      "found": true
+    }
+  ],
+  "retry_count": 1,
+  "elapsed_seconds": 14.835,
+  "verification_enabled": true,
+  "trace_id": "72c9a3377fe4",
+  "timestamp_utc": "2026-12-20T15:49:46.824102+00:00"
+}

@@ -1,0 +1,290 @@
+{
+  "answer": "Experiments on three event-related tasks, i.e., event similarity, script event prediction and stock market prediction, show that our model obtains much better event embeddings for the tasks, achieving 78% improvements on hard similarity task, yielding more precise inferences on subsequent events under given contexts, and better accuracies in predicting the volatilities of the stock market. [E1]",
+  "answer_body": "Experiments on three event-related tasks, i.e., event similarity, script event prediction and stock market prediction, show that our model obtains much better event embeddings for the tasks, achieving 78% improvements on hard similarity task, yielding more precise inferences on subsequent events under given contexts, and better accuracies in predicting the volatilities of the stock market.",
+  "answer_type": "Extractive answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "1909.05190:c0000",
+      "paper_id": "1909.05190",
+      "paper_title": "Event Representation Learning Enhanced with External Commonsense Knowledge",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1909.05190:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1909.05190:s0:p0": "Prior work has proposed effective methods to learn event representations that can capture syntactic and semantic information over text corpus, demonstrating their effectiveness for downstream tasks such as script event prediction. On the other hand, events extracted from raw texts lacks of commonsense knowledge, such as the intents and emotions of the event participants, which are useful for distinguishing event pairs when there are only subtle differences in their surface realizations. To address this issue, this paper proposes to leverage external commonsense knowledge about the intent and sentiment of the event. Experiments on three event-related tasks, i.e., event similarity, script event prediction and stock market prediction, show that our model obtains much better event embeddings for the tasks, achieving 78% improvements on hard similarity task, yielding more precise inferences on subsequent events under given contexts, and better accuracies in predicting the volatilities of the stock market."
+      },
+      "page_number": null,
+      "token_count": 184,
+      "text": "Experiments on three event-related tasks, i.e., event similarity, script event prediction and stock market prediction, show that our model obtains much better event embeddings for the tasks, achieving 78% improvements on hard similarity task, yielding more precise inferences on subsequent events under given contexts, and better accuracies in predicting the volatilities of the stock market.",
+      "score": 0.031009615384615385,
+      "dense_score": 0.45448434352874756,
+      "bm25_score": 5.911839756061428,
+      "method": "hybrid",
+      "quotes": [
+        "Experiments on three event-related tasks, i.e., event similarity, script event prediction and stock market prediction, show that our model obtains much better event embeddings for the tasks, achieving 78% improvements on hard similarity task, yielding more precise inferences on subsequent events under given contexts, and better accuracies in predicting the volatilities of the stock market."
+      ]
+    }
+  },
+  "raw_answer": "evaluation [E1]",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Extractive answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "context": [
+    {
+      "chunk_id": "1909.05190:c0032",
+      "paper_id": "1909.05190",
+      "paper_title": "Event Representation Learning Enhanced with External Commonsense Knowledge",
+      "section": "Experiments ::: Script Event Prediction",
+      "paragraph_ids": [
+        "1909.05190:s13:p0",
+        "1909.05190:s13:p1",
+        "1909.05190:s13:p2"
+      ],
+      "paragraph_texts": {
+        "1909.05190:s13:p0": "Event is a kind of important real-world knowledge. Learning effective event representations can be benefit for numerous applications. Script event prediction BIBREF20 is a challenging event-based commonsense reasoning task, which is defined as giving an existing event context, one needs to choose the most reasonable subsequent event from a candidate list.",
+        "1909.05190:s13:p1": "Following BIBREF21 (BIBREF21), we evaluate on the standard multiple choice narrative cloze (MCNC) dataset BIBREF2. As SGNN proposed by BIBREF21 (BIBREF21) achieved state-of-the-art performances for this task, we use the framework of SGNN, and only replace their input event embeddings with our intent and sentiment-enhanced event embeddings.",
+        "1909.05190:s13:p2": "BIBREF22 (BIBREF22) and BIBREF21 (BIBREF21) showed that script event prediction is a challenging problem, and even 1% of accuracy improvement is very difficult. Experimental results shown in Table TABREF31 demonstrate that we can achieve more than 1.5% improvements in single model comparison and more than 1.4% improvements in multi-model integration comparison, just by replacing the input embeddings, which confirms that better event understanding can lead to better inference results. An interesting result is that the event embeddings only incorporated with intents achieved the best result against other baselines. This confirms that capturing people's intents is helpful to infer their next plan. In addition, we notice that the event embeddings only incorporated with sentiment also achieve better performance than SGNN. This is mainly because the emotional consistency does also contribute to predicate the subsequent event."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Event is a kind of important real-world knowledge. Learning effective event representations can be benefit for numerous applications. Script event prediction BIBREF20 is a challenging event-based commonsense reasoning task, which is defined as giving an existing event context, one needs to choose the most reasonable subsequent event from a candidate list.\n\nFollowing BIBREF21 (BIBREF21), we evaluate on the standard multiple choice narrative cloze (MCNC) dataset BIBREF2. As SGNN proposed by BIBREF21 (BIBREF21) achieved state-of-the-art performances for this task, we use the framework of SGNN, and only replace their input event embeddings with our intent and sentiment-enhanced event embeddings.\n\nBIBREF22 (BIBREF22) and BIBREF21 (BIBREF21) showed that script event prediction is a challenging problem, and even 1% of accuracy improvement is very difficult. Experimental results shown in Table TABREF31 demonstrate that we can achieve more than 1.5% improvements",
+      "score": 0.03131881575727918,
+      "dense_score": 0.4376738667488098,
+      "bm25_score": 7.486946263199163,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.05190:c0000",
+      "paper_id": "1909.05190",
+      "paper_title": "Event Representation Learning Enhanced with External Commonsense Knowledge",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1909.05190:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1909.05190:s0:p0": "Prior work has proposed effective methods to learn event representations that can capture syntactic and semantic information over text corpus, demonstrating their effectiveness for downstream tasks such as script event prediction. On the other hand, events extracted from raw texts lacks of commonsense knowledge, such as the intents and emotions of the event participants, which are useful for distinguishing event pairs when there are only subtle differences in their surface realizations. To address this issue, this paper proposes to leverage external commonsense knowledge about the intent and sentiment of the event. Experiments on three event-related tasks, i.e., event similarity, script event prediction and stock market prediction, show that our model obtains much better event embeddings for the tasks, achieving 78% improvements on hard similarity task, yielding more precise inferences on subsequent events under given contexts, and better accuracies in predicting the volatilities of the stock market."
+      },
+      "page_number": null,
+      "token_count": 184,
+      "text": "Prior work has proposed effective methods to learn event representations that can capture syntactic and semantic information over text corpus, demonstrating their effectiveness for downstream tasks such as script event prediction. On the other hand, events extracted from raw texts lacks of commonsense knowledge, such as the intents and emotions of the event participants, which are useful for distinguishing event pairs when there are only subtle differences in their surface realizations. To address this issue, this paper proposes to leverage external commonsense knowledge about the intent and sentiment of the event. Experiments on three event-related tasks, i.e., event similarity, script event prediction and stock market prediction, show that our model obtains much better event embeddings for the tasks, achieving 78% improvements on hard similarity task, yielding more precise inferences on subsequent events under given contexts, and better accuracies in predicting the volatilities of the stock market.",
+      "score": 0.031009615384615385,
+      "dense_score": 0.45448434352874756,
+      "bm25_score": 5.911839756061428,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.05190:c0048",
+      "paper_id": "1909.05190",
+      "paper_title": "Event Representation Learning Enhanced with External Commonsense Knowledge",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.05190:caption6"
+      ],
+      "paragraph_texts": {
+        "1909.05190:caption6": "Table 3: Results of script event prediction on the test set. The improvement is significant at p < 0.05. Acc is short for Accuracy."
+      },
+      "page_number": null,
+      "token_count": 30,
+      "text": "Table 3: Results of script event prediction on the test set. The improvement is significant at p < 0.05. Acc is short for Accuracy.",
+      "score": 0.030621785881252923,
+      "dense_score": 0.49623000621795654,
+      "bm25_score": 5.44558794741969,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.05190:c0034",
+      "paper_id": "1909.05190",
+      "paper_title": "Event Representation Learning Enhanced with External Commonsense Knowledge",
+      "section": "Experiments ::: Stock Market Prediction",
+      "paragraph_ids": [
+        "1909.05190:s14:p0",
+        "1909.05190:s14:p1",
+        "1909.05190:s14:p2"
+      ],
+      "paragraph_texts": {
+        "1909.05190:s14:p0": "It has been shown that news events influence the trends of stock price movements BIBREF23. As news events affect human decisions and the volatility of stock prices is influenced by human trading, it is reasonable to say that events can influence the stock market.",
+        "1909.05190:s14:p1": "In this section, we compare with several event-driven stock market prediction baseline methods: (1) Word, BIBREF23 luss2012predicting use bag-of-words represent news events for stock prediction; (2) Event, BIBREF24 ding-EtAl:2014:EMNLP2014 represent events by subject-predicate-object triples for stock prediction; (3) NTN, BIBREF4 ding2015deep learn continues event vectors for stock prediction; (4) KGEB, BIBREF18 ding2016knowledge incorporate knowledge graph into event vectors for stock prediction.",
+        "1909.05190:s14:p2": "Experimental results are shown in Figure FIGREF33. We find that knowledge-driven event embedding is a competitive baseline method, which incorporates world knowledge to improve the performances of event embeddings on the stock prediction. Sentiment is often discussed in predicting stock market, as positive or negative news can affect people's trading decision, which in turn influences the movement of stock market. In this study, we empirically show that event emotions are effective for improving the performance of stock prediction (+2.4%)."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "It has been shown that news events influence the trends of stock price movements BIBREF23. As news events affect human decisions and the volatility of stock prices is influenced by human trading, it is reasonable to say that events can influence the stock market.\n\nIn this section, we compare with several event-driven stock market prediction baseline methods: (1) Word, BIBREF23 luss2012predicting use bag-of-words represent news events for stock prediction; (2) Event, BIBREF24 ding-EtAl:2014:EMNLP2014 represent events by subject-predicate-object triples for stock prediction; (3) NTN, BIBREF4 ding2015deep learn continues event vectors for stock prediction; (4) KGEB, BIBREF18 ding2016knowledge incorporate knowledge graph into event vectors for stock prediction.\n\nExperimental results are shown in Figure FIGREF33. We find that knowledge-driven event embedding is a competitive baseline method, which incorporates world knowledge to improve the performances of",
+      "score": 0.029857397504456328,
+      "dense_score": 0.4418591856956482,
+      "bm25_score": 5.463611705559489,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.05190:c0033",
+      "paper_id": "1909.05190",
+      "paper_title": "Event Representation Learning Enhanced with External Commonsense Knowledge",
+      "section": "Experiments ::: Script Event Prediction",
+      "paragraph_ids": [
+        "1909.05190:s13:p2"
+      ],
+      "paragraph_texts": {
+        "1909.05190:s13:p2": "BIBREF22 (BIBREF22) and BIBREF21 (BIBREF21) showed that script event prediction is a challenging problem, and even 1% of accuracy improvement is very difficult. Experimental results shown in Table TABREF31 demonstrate that we can achieve more than 1.5% improvements in single model comparison and more than 1.4% improvements in multi-model integration comparison, just by replacing the input embeddings, which confirms that better event understanding can lead to better inference results. An interesting result is that the event embeddings only incorporated with intents achieved the best result against other baselines. This confirms that capturing people's intents is helpful to infer their next plan. In addition, we notice that the event embeddings only incorporated with sentiment also achieve better performance than SGNN. This is mainly because the emotional consistency does also contribute to predicate the subsequent event."
+      },
+      "page_number": null,
+      "token_count": 166,
+      "text": "script event prediction is a challenging problem, and even 1% of accuracy improvement is very difficult. Experimental results shown in Table TABREF31 demonstrate that we can achieve more than 1.5% improvements in single model comparison and more than 1.4% improvements in multi-model integration comparison, just by replacing the input embeddings, which confirms that better event understanding can lead to better inference results. An interesting result is that the event embeddings only incorporated with intents achieved the best result against other baselines. This confirms that capturing people's intents is helpful to infer their next plan. In addition, we notice that the event embeddings only incorporated with sentiment also achieve better performance than SGNN. This is mainly because the emotional consistency does also contribute to predicate the subsequent event.",
+      "score": 0.029571646010002173,
+      "dense_score": 0.4960262179374695,
+      "bm25_score": 4.98770556148198,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "How is the event prediction task evaluated?",
+    "jobs": [
+      {
+        "paper_id": "1909.05190",
+        "dimension": "question",
+        "query": "How is the event prediction task evaluated?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "How is the event prediction task evaluated?",
+      "output": {
+        "task": "qa",
+        "question": "How is the event prediction task evaluated?",
+        "jobs": [
+          {
+            "paper_id": "1909.05190",
+            "dimension": "question",
+            "query": "How is the event prediction task evaluated?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "How is the event prediction task evaluated?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1909.05190",
+        "section": null
+      },
+      "output": [
+        "1909.05190:c0032",
+        "1909.05190:c0000",
+        "1909.05190:c0048",
+        "1909.05190:c0034",
+        "1909.05190:c0033"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.05190",
+        "dimension": "question",
+        "query": "How is the event prediction task evaluated?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1909.05190:c0048",
+          "1909.05190:c0034",
+          "1909.05190:c0033"
+        ],
+        "reason": "question: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "Experiments on three event-related tasks, i.e., event similarity, script event prediction and stock market prediction, show that our model obtains much better event embeddings for the tasks, achieving 78% improvements on hard similarity task, yielding more precise inferences on subsequent events under given contexts, and better accuracies in predicting the volatilities of the stock market."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1909.05190:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "evaluation [E1]",
+        "fallback": true,
+        "citation_mode": "Extractive answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1909.05190",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 1.62,
+  "verification_enabled": true,
+  "trace_id": "15ec14eced3d",
+  "timestamp_utc": "2026-12-20T15:52:35.610338+00:00"
+}

@@ -1,0 +1,282 @@
+{
+  "answer": "The hierarchical NSE model on factored dataset outperformed the state-of-the-art by nearly 4 ROUGE points. [E1]",
+  "answer_body": "The hierarchical NSE model on factored dataset outperformed the state-of-the-art by nearly 4 ROUGE points.",
+  "answer_type": "Extractive answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "1910.03177:c0001",
+      "paper_id": "1910.03177",
+      "paper_title": "Read, Highlight and Summarize: A Hierarchical Neural Semantic Encoder-based Approach",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1910.03177:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1910.03177:s0:p0": "Traditional sequence-to-sequence (seq2seq) models and other variations of the attention-mechanism such as hierarchical attention have been applied to the text summarization problem. Though there is a hierarchy in the way humans use language by forming paragraphs from sentences and sentences from words, hierarchical models have usually not worked that much better than their traditional seq2seq counterparts. This effect is mainly because either the hierarchical attention mechanisms are too sparse using hard attention or noisy using soft attention. In this paper, we propose a method based on extracting the highlights of a document; a key concept that is conveyed in a few sentences. In a typical text summarization dataset consisting of documents that are 800 tokens in length (average), capturing long-term dependencies is very important, e.g., the last sentence can be grouped with the first sentence of a document to form a summary. LSTMs (Long Short-Term Memory) proved useful for machine translation. However, they often fail to capture long-term dependencies while modeling long sequences. To address these issues, we have adapted Neural Semantic Encoders (NSE) to text summarization, a class of memory-augmented neural networks by improving its functionalities and proposed a novel hierarchical NSE that outperforms similar previous models significantly. The quality of summarization was improved by augmenting linguistic factors, namely lemma, and Part-of-Speech (PoS) tags, to each word in the dataset for improved vocabulary coverage and generalization. The hierarchical NSE model on factored dataset outperformed the state-of-the-art by nearly 4 ROUGE points. We further designed and used the first GPU-based self-critical Reinforcement Learning model."
+      },
+      "page_number": null,
+      "token_count": 181,
+      "text": "The hierarchical NSE model on factored dataset outperformed the state-of-the-art by nearly 4 ROUGE points.",
+      "score": 0.03009207275993712,
+      "dense_score": 0.15432412922382355,
+      "bm25_score": 11.590349733001457,
+      "method": "hybrid",
+      "quotes": [
+        "The hierarchical NSE model on factored dataset outperformed the state-of-the-art by nearly 4 ROUGE points."
+      ]
+    }
+  },
+  "raw_answer": "The hierarchical NSE model on factored dataset outperformed the state-of-the-art by nearly 4 ROUGE points [E1]",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Extractive answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "context": [
+    {
+      "chunk_id": "1910.03177:c0034",
+      "paper_id": "1910.03177",
+      "paper_title": "Read, Highlight and Summarize: A Hierarchical Neural Semantic Encoder-based Approach",
+      "section": "Experiments and Results ::: Dataset",
+      "paragraph_ids": [
+        "1910.03177:s9:p1"
+      ],
+      "paragraph_texts": {
+        "1910.03177:s9:p1": "The factoring of lemma and Part-of-Speech (PoS) tag of surface words, are observed BIBREF22 to increase the performance of NMT models in terms of BLEU score drastically. This is due to the improvement of the vocabulary coverage and better generalization. We have added a pre-processing step by incorporating the lemma and PoS tag to every word of the dataset and training the supervised model on the factored data. The process of extracting the lemma and the PoS tags has been described in BIBREF22. Please refer to the appendix for an example of factoring."
+      },
+      "page_number": null,
+      "token_count": 122,
+      "text": "and Part-of-Speech (PoS) tag of surface words, are observed BIBREF22 to increase the performance of NMT models in terms of BLEU score drastically. This is due to the improvement of the vocabulary coverage and better generalization. We have added a pre-processing step by incorporating the lemma and PoS tag to every word of the dataset and training the supervised model on the factored data. The process of extracting the lemma and the PoS tags has been described in BIBREF22. Please refer to the appendix for an example of factoring.",
+      "score": 0.030798389007344232,
+      "dense_score": 0.26984646916389465,
+      "bm25_score": 8.10692229978187,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1910.03177:c0045",
+      "paper_id": "1910.03177",
+      "paper_title": "Read, Highlight and Summarize: A Hierarchical Neural Semantic Encoder-based Approach",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1910.03177:caption2"
+      ],
+      "paragraph_texts": {
+        "1910.03177:caption2": "Table 1: ROUGE F1 scores on the test set. Our hierarchical (Hier-NSE) model outperform previous hierarchical and pointer-generator models. Hier-NSE-factor is the factored model and Hier-NSE-SC is the self-critic model."
+      },
+      "page_number": null,
+      "token_count": 59,
+      "text": "Table 1: ROUGE F1 scores on the test set. Our hierarchical (Hier-NSE) model outperform previous hierarchical and pointer-generator models. Hier-NSE-factor is the factored model and Hier-NSE-SC is the self-critic model.",
+      "score": 0.030776515151515152,
+      "dense_score": 0.2889081537723541,
+      "bm25_score": 7.198439064165135,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1910.03177:c0040",
+      "paper_id": "1910.03177",
+      "paper_title": "Read, Highlight and Summarize: A Hierarchical Neural Semantic Encoder-based Approach",
+      "section": "Experiments and Results ::: Evaluation",
+      "paragraph_ids": [
+        "1910.03177:s11:p0"
+      ],
+      "paragraph_texts": {
+        "1910.03177:s11:p0": "All the models are evaluated using the standard metric ROUGE; we report the F1 scores for ROUGE-1, ROUGE-2, and ROUGE-L, which quantitively represent word-overlap, bigram-overlap, and longest common subsequence between reference summary and the summary that is to be evaluated. The results are obtained using pyrouge package. The performance of various models and our improvements are summarized in Table TABREF37. A direct implementation of NSE performed very poorly due to the simple dot-product attention mechanism. In NMT, a transformation from word-vectors in one language to another one (say English to French) using a mere matrix multiplication is enough because of the one-to-one correspondence between words and the underlying linear structure imposed in learning the word vectors BIBREF23. However, in text summarization a word (sentence) could be a condensation of a group of words (sentences). Therefore, using a complex neural network-based attention mechanism proposed improved the performance. Both dot-product and additive BIBREF11 mechanisms perform similarly for the NMT task, but the difference is more pronounced for the text summarization task simply because of the nature of the problem as described earlier. Replacing Multi-Layered Perceptron (MLP) in the NSE with an LSTM further improved the performance because it remembers what was previously composed and facilitates the composition of novel words. This also eliminates the need for additional mechanisms to penalize repetitions such as coverage BIBREF2 and intra-attention BIBREF18. Finally, using memories for each sentence enriches the corresponding word representation, and the document memory enriches the sentence representation that help the decoder. Please refer to the appendix for a few example outputs. Table TABREF34 shows the results in comparison to the previous methods. Our hierarchical model outperforms BIBREF7 (HIER) by 5 ROUGE points. Our factored model achieves the new state-of-the-art (SoTA) result, outperforming BIBREF4 by almost 4 ROUGE points."
+      },
+      "page_number": null,
+      "token_count": 74,
+      "text": "a few example outputs. Table TABREF34 shows the results in comparison to the previous methods. Our hierarchical model outperforms BIBREF7 (HIER) by 5 ROUGE points. Our factored model achieves the new state-of-the-art (SoTA) result, outperforming BIBREF4 by almost 4 ROUGE points.",
+      "score": 0.030679156908665108,
+      "dense_score": 0.4515390396118164,
+      "bm25_score": 5.235683726756635,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1910.03177:c0001",
+      "paper_id": "1910.03177",
+      "paper_title": "Read, Highlight and Summarize: A Hierarchical Neural Semantic Encoder-based Approach",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1910.03177:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1910.03177:s0:p0": "Traditional sequence-to-sequence (seq2seq) models and other variations of the attention-mechanism such as hierarchical attention have been applied to the text summarization problem. Though there is a hierarchy in the way humans use language by forming paragraphs from sentences and sentences from words, hierarchical models have usually not worked that much better than their traditional seq2seq counterparts. This effect is mainly because either the hierarchical attention mechanisms are too sparse using hard attention or noisy using soft attention. In this paper, we propose a method based on extracting the highlights of a document; a key concept that is conveyed in a few sentences. In a typical text summarization dataset consisting of documents that are 800 tokens in length (average), capturing long-term dependencies is very important, e.g., the last sentence can be grouped with the first sentence of a document to form a summary. LSTMs (Long Short-Term Memory) proved useful for machine translation. However, they often fail to capture long-term dependencies while modeling long sequences. To address these issues, we have adapted Neural Semantic Encoders (NSE) to text summarization, a class of memory-augmented neural networks by improving its functionalities and proposed a novel hierarchical NSE that outperforms similar previous models significantly. The quality of summarization was improved by augmenting linguistic factors, namely lemma, and Part-of-Speech (PoS) tags, to each word in the dataset for improved vocabulary coverage and generalization. The hierarchical NSE model on factored dataset outperformed the state-of-the-art by nearly 4 ROUGE points. We further designed and used the first GPU-based self-critical Reinforcement Learning model."
+      },
+      "page_number": null,
+      "token_count": 181,
+      "text": "to form a summary. LSTMs (Long Short-Term Memory) proved useful for machine translation. However, they often fail to capture long-term dependencies while modeling long sequences. To address these issues, we have adapted Neural Semantic Encoders (NSE) to text summarization, a class of memory-augmented neural networks by improving its functionalities and proposed a novel hierarchical NSE that outperforms similar previous models significantly. The quality of summarization was improved by augmenting linguistic factors, namely lemma, and Part-of-Speech (PoS) tags, to each word in the dataset for improved vocabulary coverage and generalization. The hierarchical NSE model on factored dataset outperformed the state-of-the-art by nearly 4 ROUGE points. We further designed and used the first GPU-based self-critical Reinforcement Learning model.",
+      "score": 0.03009207275993712,
+      "dense_score": 0.15432412922382355,
+      "bm25_score": 11.590349733001457,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1910.03177:c0037",
+      "paper_id": "1910.03177",
+      "paper_title": "Read, Highlight and Summarize: A Hierarchical Neural Semantic Encoder-based Approach",
+      "section": "Experiments and Results ::: Training Settings",
+      "paragraph_ids": [
+        "1910.03177:s10:p2"
+      ],
+      "paragraph_texts": {
+        "1910.03177:s10:p2": "The Hierarchical models process one sentence at a time, and hence attention distributions need less memory, and therefore, a larger batch size can be used, which in turn speeds up the training process. The non-factored model is trained on 7-NVIDIA Tesla-P100 GPUs with a batch size of 448 (64 examples per GPU); it takes approximately 45 minutes per epoch. Since the factored sequences are long, we used a batch size of 96 (12 examples per GPU) on 8-NVIDIA Tesla-V100 GPUs. The Hier model reaches optimal cross-entropy loss in just 8 epochs, unlike 33-35 epochs for both BIBREF7 and BIBREF2. For the self-critical model, training is started from the best supervised model with a learning rate of 0.00005 and manually changed to 0.00001 when needed with $\\alpha =0.0001$ and the reported results are obtained after training for 15 days."
+      },
+      "page_number": null,
+      "token_count": 200,
+      "text": "a time, and hence attention distributions need less memory, and therefore, a larger batch size can be used, which in turn speeds up the training process. The non-factored model is trained on 7-NVIDIA Tesla-P100 GPUs with a batch size of 448 (64 examples per GPU); it takes approximately 45 minutes per epoch. Since the factored sequences are long, we used a batch size of 96 (12 examples per GPU) on 8-NVIDIA Tesla-V100 GPUs. The Hier model reaches optimal cross-entropy loss in just 8 epochs, unlike 33-35 epochs for both BIBREF7 and BIBREF2. For the self-critical model, training is started from the best supervised model with a learning rate of 0.00005 and manually changed to 0.00001 when needed with $\\alpha =0.0001$ and the reported results are obtained after training for 15 days.",
+      "score": 0.02919863597612958,
+      "dense_score": 0.2574908435344696,
+      "bm25_score": 5.250470695485078,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "What was previous state of the art on factored dataset?",
+    "jobs": [
+      {
+        "paper_id": "1910.03177",
+        "dimension": "dataset",
+        "query": "What was previous state of the art on factored dataset?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What was previous state of the art on factored dataset?",
+      "output": {
+        "task": "qa",
+        "question": "What was previous state of the art on factored dataset?",
+        "jobs": [
+          {
+            "paper_id": "1910.03177",
+            "dimension": "dataset",
+            "query": "What was previous state of the art on factored dataset?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "What was previous state of the art on factored dataset?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1910.03177",
+        "section": null
+      },
+      "output": [
+        "1910.03177:c0034",
+        "1910.03177:c0045",
+        "1910.03177:c0040",
+        "1910.03177:c0001",
+        "1910.03177:c0037"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1910.03177",
+        "dimension": "dataset",
+        "query": "What was previous state of the art on factored dataset?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1910.03177:c0045",
+          "1910.03177:c0040",
+          "1910.03177:c0037"
+        ],
+        "reason": "dataset: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "The hierarchical NSE model on factored dataset outperformed the state-of-the-art by nearly 4 ROUGE points."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1910.03177:c0001"
+        ]
+      },
+      "output": {
+        "raw_answer": "The hierarchical NSE model on factored dataset outperformed the state-of-the-art by nearly 4 ROUGE points [E1]",
+        "fallback": true,
+        "citation_mode": "Extractive answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1910.03177",
+      "dimension": "dataset",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 4.104,
+  "verification_enabled": true,
+  "trace_id": "1e3659798210",
+  "timestamp_utc": "2026-12-20T15:52:42.309217+00:00"
+}

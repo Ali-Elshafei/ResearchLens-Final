@@ -1,0 +1,287 @@
+{
+  "answer": "Table TABREF21 below depicts classes of features selected by authors of these works (as described in the corresponding references above) to highlight the point that despite domain differences, these applications share similar sets of features. [E1]",
+  "answer_body": "Table TABREF21 below depicts classes of features selected by authors of these works (as described in the corresponding references above) to highlight the point that despite domain differences, these applications share similar sets of features.",
+  "answer_type": "Extractive answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "2002.03056:c0016",
+      "paper_id": "2002.03056",
+      "paper_title": "autoNLP: NLP Feature Recommendations for Text Analytics Applications",
+      "section": "NLP Feature Reuse across TA Applications ::: Illustrative Example",
+      "paragraph_ids": [
+        "2002.03056:s9:p5"
+      ],
+      "paragraph_texts": {
+        "2002.03056:s9:p4": "Objective of the study was to design an ML based system for extracting open domain calendar of significant events from Twitter-data. 38 different types of events were considered for designing the system. To train the ML model, an annotated corpus of 1000 tweets (containing 19,484 tokens) was used and trained model was tested on 100 million most recent tweets. Further details can be found at BIBREF24.",
+        "2002.03056:s9:p5": "Table TABREF21 below depicts classes of features selected by authors of these works (as described in the corresponding references above) to highlight the point that despite domain differences, these applications share similar sets of features. Since authors of these works did not cite each other, it is possible that that these features might have been identified independently. This, in turn, supports the hypothesis that if adequate details of any one or two of these applications are fed to a system described in this work, which is designed to estimate semantic similarities across applications, system can automatically suggest potential features for consideration for the remaining applications to start with without requiring manual knowledge of the semantically related applications."
+      },
+      "page_number": null,
+      "token_count": 137,
+      "text": "Table TABREF21 below depicts classes of features selected by authors of these works (as described in the corresponding references above) to highlight the point that despite domain differences, these applications share similar sets of features.",
+      "score": 0.03225806451612903,
+      "dense_score": 0.6366415619850159,
+      "bm25_score": 11.68972425085215,
+      "method": "hybrid",
+      "quotes": [
+        "Table TABREF21 below depicts classes of features selected by authors of these works (as described in the corresponding references above) to highlight the point that despite domain differences, these applications share similar sets of features."
+      ]
+    }
+  },
+  "raw_answer": "Similarities [E1]",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Extractive answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "context": [
+    {
+      "chunk_id": "2002.03056:c0048",
+      "paper_id": "2002.03056",
+      "paper_title": "autoNLP: NLP Feature Recommendations for Text Analytics Applications",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2002.03056:caption10"
+      ],
+      "paragraph_texts": {
+        "2002.03056:caption10": "Table 4: Illustration of similarity of features across related applications in different domains"
+      },
+      "page_number": null,
+      "token_count": 14,
+      "text": "Table 4: Illustration of similarity of features across related applications in different domains",
+      "score": 0.03278688524590164,
+      "dense_score": 0.752226710319519,
+      "bm25_score": 16.322098947482992,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2002.03056:c0016",
+      "paper_id": "2002.03056",
+      "paper_title": "autoNLP: NLP Feature Recommendations for Text Analytics Applications",
+      "section": "NLP Feature Reuse across TA Applications ::: Illustrative Example",
+      "paragraph_ids": [
+        "2002.03056:s9:p4",
+        "2002.03056:s9:p5"
+      ],
+      "paragraph_texts": {
+        "2002.03056:s9:p4": "Objective of the study was to design an ML based system for extracting open domain calendar of significant events from Twitter-data. 38 different types of events were considered for designing the system. To train the ML model, an annotated corpus of 1000 tweets (containing 19,484 tokens) was used and trained model was tested on 100 million most recent tweets. Further details can be found at BIBREF24.",
+        "2002.03056:s9:p5": "Table TABREF21 below depicts classes of features selected by authors of these works (as described in the corresponding references above) to highlight the point that despite domain differences, these applications share similar sets of features. Since authors of these works did not cite each other, it is possible that that these features might have been identified independently. This, in turn, supports the hypothesis that if adequate details of any one or two of these applications are fed to a system described in this work, which is designed to estimate semantic similarities across applications, system can automatically suggest potential features for consideration for the remaining applications to start with without requiring manual knowledge of the semantically related applications."
+      },
+      "page_number": null,
+      "token_count": 137,
+      "text": "BIBREF24.\n\nTable TABREF21 below depicts classes of features selected by authors of these works (as described in the corresponding references above) to highlight the point that despite domain differences, these applications share similar sets of features. Since authors of these works did not cite each other, it is possible that that these features might have been identified independently. This, in turn, supports the hypothesis that if adequate details of any one or two of these applications are fed to a system described in this work, which is designed to estimate semantic similarities across applications, system can automatically suggest potential features for consideration for the remaining applications to start with without requiring manual knowledge of the semantically related applications.",
+      "score": 0.03225806451612903,
+      "dense_score": 0.6366415619850159,
+      "bm25_score": 11.68972425085215,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2002.03056:c0004",
+      "paper_id": "2002.03056",
+      "paper_title": "autoNLP: NLP Feature Recommendations for Text Analytics Applications",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "2002.03056:s1:p3"
+      ],
+      "paragraph_texts": {
+        "2002.03056:s1:p3": "In this paper, we aim to present an approach towards automating NLP feature engineering. We start with an outline of a language for expressing NLP features abstracting over the feature extraction process, which often implicitly captures intent of the NLP data scientist to extract specific features from given input text. We next discuss a method to enable automated reuse of features across semantically related applications when a corpus of feature specifications for related applications is available. Proposed language and system would help achieving reduction in manual effort towards design and extraction of features, would ensure standardization in feature specification process, and could enable effective reuse of features across similar and/or related applications."
+      },
+      "page_number": null,
+      "token_count": 62,
+      "text": "use of features across semantically related applications when a corpus of feature specifications for related applications is available. Proposed language and system would help achieving reduction in manual effort towards design and extraction of features, would ensure standardization in feature specification process, and could enable effective reuse of features across similar and/or related applications.",
+      "score": 0.03149801587301587,
+      "dense_score": 0.5867266654968262,
+      "bm25_score": 9.67963934765837,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2002.03056:c0036",
+      "paper_id": "2002.03056",
+      "paper_title": "autoNLP: NLP Feature Recommendations for Text Analytics Applications",
+      "section": "Conclusion",
+      "paragraph_ids": [
+        "2002.03056:s17:p0",
+        "2002.03056:s17:p1"
+      ],
+      "paragraph_texts": {
+        "2002.03056:s17:p0": "In this paper, we have presented high level overview of a feature specification language for ML based TA applications and an approach to enable reuse of feature specifications across semantically related applications. Currently, there is no generic method or approach, which can be applied during TA applications' design process to define and extract features for any arbitrary application in an automated or semi-automated manner primarily because there is no standard way to specify wide range of features which can be extracted and used. We considered different classes of features including linguistic, semantic, and statistical for various levels of analysis including words, phrases, sentences, paragraphs, documents, and corpus. As a next step, we presented an approach for building a recommendation system for enabling automated reuse of features for new application scenarios which improves its underlying similarity model based upon user feedback.",
+        "2002.03056:s17:p1": "To take this work forward, it is essential to have it integrated to a ML platform, which is being used by large user base for building TA applications so that to be able to populate a repository of statistically significant number of TA applications with details as specified in Section SECREF5 and thereafter refine the proposed approach so that eventually it rightly enables reuse of features across related applications."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "In this paper, we have presented high level overview of a feature specification language for ML based TA applications and an approach to enable reuse of feature specifications across semantically related applications. Currently, there is no generic method or approach, which can be applied during TA applications' design process to define and extract features for any arbitrary application in an automated or semi-automated manner primarily because there is no standard way to specify wide range of features which can be extracted and used. We considered different classes of features including linguistic, semantic, and statistical for various levels of analysis including words, phrases, sentences, paragraphs, documents, and corpus. As a next step, we presented an approach for building a recommendation system for enabling automated reuse of features for new application scenarios which improves its underlying similarity model based upon user feedback.\n\nTo take this work forward, it is essential to have it integrated to a ML platform, which is being used by large user base for building TA applications so that to be able to populate a repository of statistically significant number of TA applications with details as specified in Section SECREF5",
+      "score": 0.02967032967032967,
+      "dense_score": 0.5023113489151001,
+      "bm25_score": 8.237615697438805,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2002.03056:c0000",
+      "paper_id": "2002.03056",
+      "paper_title": "autoNLP: NLP Feature Recommendations for Text Analytics Applications",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "2002.03056:s0:p0"
+      ],
+      "paragraph_texts": {
+        "2002.03056:s0:p0": "While designing machine learning based text analytics applications, often, NLP data scientists manually determine which NLP features to use based upon their knowledge and experience with related problems. This results in increased efforts during feature engineering process and renders automated reuse of features across semantically related applications inherently difficult. In this paper, we argue for standardization in feature specification by outlining structure of a language for specifying NLP features and present an approach for their reuse across applications to increase likelihood of identifying optimal features."
+      },
+      "page_number": null,
+      "token_count": 100,
+      "text": "While designing machine learning based text analytics applications, often, NLP data scientists manually determine which NLP features to use based upon their knowledge and experience with related problems. This results in increased efforts during feature engineering process and renders automated reuse of features across semantically related applications inherently difficult. In this paper, we argue for standardization in feature specification by outlining structure of a language for specifying NLP features and present an approach for their reuse across applications to increase likelihood of identifying optimal features.",
+      "score": 0.029571646010002173,
+      "dense_score": 0.4272095561027527,
+      "bm25_score": 10.022607909950702,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "What is the similarity of manually selected features across related applications in different domains?",
+    "jobs": [
+      {
+        "paper_id": "2002.03056",
+        "dimension": "application_domain",
+        "query": "What is the similarity of manually selected features across related applications in different domains?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What is the similarity of manually selected features across related applications in different domains?",
+      "output": {
+        "task": "qa",
+        "question": "What is the similarity of manually selected features across related applications in different domains?",
+        "jobs": [
+          {
+            "paper_id": "2002.03056",
+            "dimension": "application_domain",
+            "query": "What is the similarity of manually selected features across related applications in different domains?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "What is the similarity of manually selected features across related applications in different domains?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "2002.03056",
+        "section": null
+      },
+      "output": [
+        "2002.03056:c0048",
+        "2002.03056:c0016",
+        "2002.03056:c0004",
+        "2002.03056:c0036",
+        "2002.03056:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2002.03056",
+        "dimension": "application_domain",
+        "query": "What is the similarity of manually selected features across related applications in different domains?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "2002.03056:c0048",
+          "2002.03056:c0004",
+          "2002.03056:c0000"
+        ],
+        "reason": "application_domain: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "Table TABREF21 below depicts classes of features selected by authors of these works (as described in the corresponding references above) to highlight the point that despite domain differences, these applications share similar sets of features."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "2002.03056:c0016"
+        ]
+      },
+      "output": {
+        "raw_answer": "Similarities [E1]",
+        "fallback": true,
+        "citation_mode": "Extractive answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "2002.03056",
+      "dimension": "application_domain",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 2.579,
+  "verification_enabled": true,
+  "trace_id": "cba3b2c17f11",
+  "timestamp_utc": "2026-12-20T15:51:52.547508+00:00"
+}

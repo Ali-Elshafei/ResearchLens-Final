@@ -1,0 +1,293 @@
+{
+  "answer": "SI-RNN is much more robust and remains above 70% accuracy across all bins. [E1]",
+  "answer_body": "SI-RNN is much more robust and remains above 70% accuracy across all bins.",
+  "answer_type": "Extractive answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "1709.04005:c0031",
+      "paper_id": "1709.04005",
+      "paper_title": "Addressee and Response Selection in Multi-Party Conversations with Speaker Interaction RNNs",
+      "section": "Results and Discussion",
+      "paragraph_ids": [
+        "1709.04005:s11:p3"
+      ],
+      "paragraph_texts": {
+        "1709.04005:s11:p2": "Ablation Study. We show an ablation study in the last rows of Table TABREF23 . First, we share the parameters of INLINEFORM0 / INLINEFORM1 / INLINEFORM2 . The accuracy decreases significantly, indicating that it is crucial to learn role-sensitive units to update speaker embeddings. Second, to examine our joint selection, we fall back to selecting the addressee and response separately, as in Dynamic-RNN. We find that joint selection improves ADR and RES individually, and it is particularly helpful for pair selection ADR-RES.",
+        "1709.04005:s11:p3": "Number of Speakers. Numerous speakers create complex dialogs and increased candidate addressee, thus the task becomes more challenging. In Figure FIGREF27 (Upper), we investigate how ADR accuracy changes with the number of speakers in the context of length 15, corresponding to the rows with T=15 in Table TABREF23 . Recent+TF-IDF always chooses the most recent speaker and the accuracy drops dramatically as the number of speakers increases. Direct-Recent+TF-IDF shows better performance, and Dynamic-RNNis marginally better. SI-RNN is much more robust and remains above 70% accuracy across all bins. The advantage is more obvious for bins with more speakers.",
+        "1709.04005:s11:p4": "Addressing Distance. Addressing distance is the time difference from the responding speaker to the ground-truth addressee. As the histogram in Figure FIGREF27 (Lower) shows, while the majority of responses target the most recent speaker, many responses go back five or more time steps. It is important to note that for those distant responses, Dynamic-RNN sees a clear performance decrease, even worse than Direct-Recent+TF-IDF. In contrast, SI-RNN handles distant responses much more accurately."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "SI-RNN is much more robust and remains above 70% accuracy across all bins.",
+      "score": 0.03252247488101534,
+      "dense_score": 0.3193143606185913,
+      "bm25_score": 6.352744437083093,
+      "method": "hybrid",
+      "quotes": [
+        "SI-RNN is much more robust and remains above 70% accuracy across all bins."
+      ]
+    }
+  },
+  "raw_answer": "[SI-RNN] improves accuracy by 30%",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Extractive answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "context": [
+    {
+      "chunk_id": "1709.04005:c0031",
+      "paper_id": "1709.04005",
+      "paper_title": "Addressee and Response Selection in Multi-Party Conversations with Speaker Interaction RNNs",
+      "section": "Results and Discussion",
+      "paragraph_ids": [
+        "1709.04005:s11:p2",
+        "1709.04005:s11:p3",
+        "1709.04005:s11:p4"
+      ],
+      "paragraph_texts": {
+        "1709.04005:s11:p2": "Ablation Study. We show an ablation study in the last rows of Table TABREF23 . First, we share the parameters of INLINEFORM0 / INLINEFORM1 / INLINEFORM2 . The accuracy decreases significantly, indicating that it is crucial to learn role-sensitive units to update speaker embeddings. Second, to examine our joint selection, we fall back to selecting the addressee and response separately, as in Dynamic-RNN. We find that joint selection improves ADR and RES individually, and it is particularly helpful for pair selection ADR-RES.",
+        "1709.04005:s11:p3": "Number of Speakers. Numerous speakers create complex dialogs and increased candidate addressee, thus the task becomes more challenging. In Figure FIGREF27 (Upper), we investigate how ADR accuracy changes with the number of speakers in the context of length 15, corresponding to the rows with T=15 in Table TABREF23 . Recent+TF-IDF always chooses the most recent speaker and the accuracy drops dramatically as the number of speakers increases. Direct-Recent+TF-IDF shows better performance, and Dynamic-RNNis marginally better. SI-RNN is much more robust and remains above 70% accuracy across all bins. The advantage is more obvious for bins with more speakers.",
+        "1709.04005:s11:p4": "Addressing Distance. Addressing distance is the time difference from the responding speaker to the ground-truth addressee. As the histogram in Figure FIGREF27 (Lower) shows, while the majority of responses target the most recent speaker, many responses go back five or more time steps. It is important to note that for those distant responses, Dynamic-RNN sees a clear performance decrease, even worse than Direct-Recent+TF-IDF. In contrast, SI-RNN handles distant responses much more accurately."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": ", as in Dynamic-RNN. We find that joint selection improves ADR and RES individually, and it is particularly helpful for pair selection ADR-RES.\n\nNumber of Speakers. Numerous speakers create complex dialogs and increased candidate addressee, thus the task becomes more challenging. In Figure FIGREF27 (Upper), we investigate how ADR accuracy changes with the number of speakers in the context of length 15, corresponding to the rows with T=15 in Table TABREF23 . Recent+TF-IDF always chooses the most recent speaker and the accuracy drops dramatically as the number of speakers increases. Direct-Recent+TF-IDF shows better performance, and Dynamic-RNNis marginally better. SI-RNN is much more robust and remains above 70% accuracy across all bins. The advantage is more obvious for bins with more speakers.\n\nAddressing Distance. Addressing distance is the time difference from the responding speaker to the ground-truth addressee. As the histogram in Figure FIGREF27 (Lower) shows, while the majority of responses target",
+      "score": 0.03252247488101534,
+      "dense_score": 0.3193143606185913,
+      "bm25_score": 6.352744437083093,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1709.04005:c0028",
+      "paper_id": "1709.04005",
+      "paper_title": "Addressee and Response Selection in Multi-Party Conversations with Speaker Interaction RNNs",
+      "section": "Experimental Setup",
+      "paragraph_ids": [
+        "1709.04005:s10:p2"
+      ],
+      "paragraph_texts": {
+        "1709.04005:s10:p2": "Implementation Details For a fair comparison, we follow the hyperparameters from BIBREF4 ouchi-tsuboi:2016:EMNLP2016, which are chosen based on the validation data set. We take a maximum of 20 words for each utterance. We use 300-dimensional GloVe word vectors, which are fixed during training. SI-RNN uses 50-dimensional vectors for both speaker embeddings and hidden states. Model parameters are initialized with a uniform distribution between -0.01 and 0.01. We set the mini-batch size to 128. The joint cross-entropy loss function with 0.001 L2 weight decay is minimized by Adam BIBREF31 . The training is stopped early if the validation accuracy is not improved for 5 consecutive epochs. All experiments are performed on a single GTX Titan X GPU. The maximum number of epochs is 30, and most models converge within 10 epochs."
+      },
+      "page_number": null,
+      "token_count": 65,
+      "text": "001 L2 weight decay is minimized by Adam BIBREF31 . The training is stopped early if the validation accuracy is not improved for 5 consecutive epochs. All experiments are performed on a single GTX Titan X GPU. The maximum number of epochs is 30, and most models converge within 10 epochs.",
+      "score": 0.03200204813108039,
+      "dense_score": 0.31201112270355225,
+      "bm25_score": 6.215665213141831,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1709.04005:c0029",
+      "paper_id": "1709.04005",
+      "paper_title": "Addressee and Response Selection in Multi-Party Conversations with Speaker Interaction RNNs",
+      "section": "Results and Discussion",
+      "paragraph_ids": [
+        "1709.04005:s11:p0",
+        "1709.04005:s11:p1"
+      ],
+      "paragraph_texts": {
+        "1709.04005:s11:p0": "For fair and meaningful quantitative comparisons, we follow BIBREF4 ouchi-tsuboi:2016:EMNLP2016's evaluation protocols. SI-RNN improves the overall accuracy on the addressee and response selection task. Two ablation experiments further analyze the contribution of role-sensitive units and joint selection respectively. We then confirm the robustness of SI-RNN with the number of speakers and distant responses. Finally, in a case study we discuss how SI-RNN handles complex conversations by either engaging in a new sub-conversation or responding to a distant message.",
+        "1709.04005:s11:p1": "Overall Result. As shown in Table TABREF23 , SI-RNN significantly improves upon the previous state-of-the-art. In particular, addressee selection (ADR) benefits most, with different number of candidate responses (denoted as RES-CAND): around 12% in RES-CAND INLINEFORM0 and more than 10% in RES-CAND INLINEFORM1 . Response selection (RES) is also improved, suggesting role-sensitive GRUs and joint selection are helpful for response selection as well. The improvement is more obvious with more candidate responses (2% in RES-CAND INLINEFORM2 and 4% in RES-CAND INLINEFORM3 ). These together result in significantly better accuracy on the ADR-RES metric as well."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "For fair and meaningful quantitative comparisons, we follow BIBREF4 ouchi-tsuboi:2016:EMNLP2016's evaluation protocols. SI-RNN improves the overall accuracy on the addressee and response selection task. Two ablation experiments further analyze the contribution of role-sensitive units and joint selection respectively. We then confirm the robustness of SI-RNN with the number of speakers and distant responses. Finally, in a case study we discuss how SI-RNN handles complex conversations by either engaging in a new sub-conversation or responding to a distant message.\n\nOverall Result. As shown in Table TABREF23 , SI-RNN significantly improves upon the previous state-of-the-art. In particular, addressee selection (ADR) benefits most, with different number of candidate responses (denoted as RES-CAND): around 12% in RES-CAND INLINEFORM0 and more than 10% in RES-CAND INLINEFORM1 . Response selection (RES) is also improved, suggesting role-sensitive GRUs and joint selection are",
+      "score": 0.03149801587301587,
+      "dense_score": 0.3018842935562134,
+      "bm25_score": 5.4449184931772425,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1709.04005:c0030",
+      "paper_id": "1709.04005",
+      "paper_title": "Addressee and Response Selection in Multi-Party Conversations with Speaker Interaction RNNs",
+      "section": "Results and Discussion",
+      "paragraph_ids": [
+        "1709.04005:s11:p1",
+        "1709.04005:s11:p2",
+        "1709.04005:s11:p3"
+      ],
+      "paragraph_texts": {
+        "1709.04005:s11:p1": "Overall Result. As shown in Table TABREF23 , SI-RNN significantly improves upon the previous state-of-the-art. In particular, addressee selection (ADR) benefits most, with different number of candidate responses (denoted as RES-CAND): around 12% in RES-CAND INLINEFORM0 and more than 10% in RES-CAND INLINEFORM1 . Response selection (RES) is also improved, suggesting role-sensitive GRUs and joint selection are helpful for response selection as well. The improvement is more obvious with more candidate responses (2% in RES-CAND INLINEFORM2 and 4% in RES-CAND INLINEFORM3 ). These together result in significantly better accuracy on the ADR-RES metric as well.",
+        "1709.04005:s11:p2": "Ablation Study. We show an ablation study in the last rows of Table TABREF23 . First, we share the parameters of INLINEFORM0 / INLINEFORM1 / INLINEFORM2 . The accuracy decreases significantly, indicating that it is crucial to learn role-sensitive units to update speaker embeddings. Second, to examine our joint selection, we fall back to selecting the addressee and response separately, as in Dynamic-RNN. We find that joint selection improves ADR and RES individually, and it is particularly helpful for pair selection ADR-RES.",
+        "1709.04005:s11:p3": "Number of Speakers. Numerous speakers create complex dialogs and increased candidate addressee, thus the task becomes more challenging. In Figure FIGREF27 (Upper), we investigate how ADR accuracy changes with the number of speakers in the context of length 15, corresponding to the rows with T=15 in Table TABREF23 . Recent+TF-IDF always chooses the most recent speaker and the accuracy drops dramatically as the number of speakers increases. Direct-Recent+TF-IDF shows better performance, and Dynamic-RNNis marginally better. SI-RNN is much more robust and remains above 70% accuracy across all bins. The advantage is more obvious for bins with more speakers."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "RES-CAND INLINEFORM0 and more than 10% in RES-CAND INLINEFORM1 . Response selection (RES) is also improved, suggesting role-sensitive GRUs and joint selection are helpful for response selection as well. The improvement is more obvious with more candidate responses (2% in RES-CAND INLINEFORM2 and 4% in RES-CAND INLINEFORM3 ). These together result in significantly better accuracy on the ADR-RES metric as well.\n\nAblation Study. We show an ablation study in the last rows of Table TABREF23 . First, we share the parameters of INLINEFORM0 / INLINEFORM1 / INLINEFORM2 . The accuracy decreases significantly, indicating that it is crucial to learn role-sensitive units to update speaker embeddings. Second, to examine our joint selection, we fall back to selecting the addressee and response separately, as in Dynamic-RNN. We find that joint selection improves ADR and RES individually, and it is particularly helpful for pair selection ADR-RES.\n\nNumber of Speakers. Numerous speakers create",
+      "score": 0.03076923076923077,
+      "dense_score": 0.2959741950035095,
+      "bm25_score": 4.57378378190962,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1709.04005:c0000",
+      "paper_id": "1709.04005",
+      "paper_title": "Addressee and Response Selection in Multi-Party Conversations with Speaker Interaction RNNs",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1709.04005:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1709.04005:s0:p0": "In this paper, we study the problem of addressee and response selection in multi-party conversations. Understanding multi-party conversations is challenging because of complex speaker interactions: multiple speakers exchange messages with each other, playing different roles (sender, addressee, observer), and these roles vary across turns. To tackle this challenge, we propose the Speaker Interaction Recurrent Neural Network (SI-RNN). Whereas the previous state-of-the-art system updated speaker embeddings only for the sender, SI-RNN uses a novel dialog encoder to update speaker embeddings in a role-sensitive way. Additionally, unlike the previous work that selected the addressee and response separately, SI-RNN selects them jointly by viewing the task as a sequence prediction problem. Experimental results show that SI-RNN significantly improves the accuracy of addressee and response selection, particularly in complex conversations with many speakers and responses to distant messages many turns in the past."
+      },
+      "page_number": null,
+      "token_count": 200,
+      "text": "In this paper, we study the problem of addressee and response selection in multi-party conversations. Understanding multi-party conversations is challenging because of complex speaker interactions: multiple speakers exchange messages with each other, playing different roles (sender, addressee, observer), and these roles vary across turns. To tackle this challenge, we propose the Speaker Interaction Recurrent Neural Network (SI-RNN). Whereas the previous state-of-the-art system updated speaker embeddings only for the sender, SI-RNN uses a novel dialog encoder to update speaker embeddings in a role-sensitive way. Additionally, unlike the previous work that selected the addressee and response separately, SI-RNN selects them jointly by viewing the task as a sequence prediction problem. Experimental results show that SI-RNN significantly improves the accuracy of addressee and response selection, particularly in complex conversations with many speakers and responses to distant messages many turns in the past.",
+      "score": 0.024610822831727205,
+      "dense_score": 0.07599844038486481,
+      "bm25_score": 1.8977471327398865,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "by how much is accuracy improved?",
+    "jobs": [
+      {
+        "paper_id": "1709.04005",
+        "dimension": "reported_results",
+        "query": "by how much is accuracy improved?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "by how much is accuracy improved?",
+      "output": {
+        "task": "qa",
+        "question": "by how much is accuracy improved?",
+        "jobs": [
+          {
+            "paper_id": "1709.04005",
+            "dimension": "reported_results",
+            "query": "by how much is accuracy improved?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "by how much is accuracy improved?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1709.04005",
+        "section": null
+      },
+      "output": [
+        "1709.04005:c0031",
+        "1709.04005:c0028",
+        "1709.04005:c0029",
+        "1709.04005:c0030",
+        "1709.04005:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1709.04005",
+        "dimension": "reported_results",
+        "query": "by how much is accuracy improved?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1709.04005:c0028",
+          "1709.04005:c0029",
+          "1709.04005:c0030",
+          "1709.04005:c0000"
+        ],
+        "reason": "reported_results: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "SI-RNN is much more robust and remains above 70% accuracy across all bins."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1709.04005:c0031"
+        ]
+      },
+      "output": {
+        "raw_answer": "[SI-RNN] improves accuracy by 30%",
+        "fallback": true,
+        "citation_mode": "Extractive answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1709.04005",
+      "dimension": "reported_results",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 2.118,
+  "verification_enabled": true,
+  "trace_id": "8328e3dc86b4",
+  "timestamp_utc": "2026-12-20T15:53:20.692585+00:00"
+}

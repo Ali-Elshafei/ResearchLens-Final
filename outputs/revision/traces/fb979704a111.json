@@ -1,0 +1,290 @@
+{
+  "answer": "state-of-the-art tagging model [E1]",
+  "answer_body": "state-of-the-art tagging model",
+  "answer_type": "Generated answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "2003.11531:c0000",
+      "paper_id": "2003.11531",
+      "paper_title": "The Medical Scribe: Corpus Development and Model Performance Analyses",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "2003.11531:s0:p0"
+      ],
+      "paragraph_texts": {
+        "2003.11531:s0:p0": "There is a growing interest in creating tools to assist in clinical note generation using the audio of provider-patient encounters. Motivated by this goal and with the help of providers and medical scribes, we developed an annotation scheme to extract relevant clinical concepts. We used this annotation scheme to label a corpus of about 6k clinical encounters. This was used to train a state-of-the-art tagging model. We report ontologies, labeling results, model performances, and detailed analyses of the results. Our results show that the entities related to medications can be extracted with a relatively high accuracy of 0.90 F-score, followed by symptoms at 0.72 F-score, and conditions at 0.57 F-score. In our task, we not only identify where the symptoms are mentioned but also map them to canonical forms as they appear in the clinical notes. Of the different types of errors, in about 19-38% of the cases, we find that the model output was correct, and about 17-32% of the errors do not impact the clinical note. Taken together, the models developed in this work are more useful than the F-scores reflect, making it a promising approach for practical applications."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "This was used to train a state-of-the-art tagging model.",
+      "score": 0.03149801587301587,
+      "dense_score": 0.4970581829547882,
+      "bm25_score": 5.854905937626036,
+      "method": "hybrid",
+      "quotes": [
+        "This was used to train a state-of-the-art tagging model."
+      ]
+    }
+  },
+  "raw_answer": "state-of-the-art tagging model [E1]",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Generated answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "2003.11531:c0049",
+      "paper_id": "2003.11531",
+      "paper_title": "The Medical Scribe: Corpus Development and Model Performance Analyses",
+      "section": "Conclusions",
+      "paragraph_ids": [
+        "2003.11531:s20:p0"
+      ],
+      "paragraph_texts": {
+        "2003.11531:s20:p0": "This paper describes a novel task for extracting clinical concepts from provider-patient conversations. We describe in detail the ontologies and the annotation guidelines for developing a corpus. Using this corpus, we trained a state-of-the-art Span-Attribute Tagging (SAT) model and report results that highlight the relative difficulties of the different tasks. Further through human error analyses of the errors, we provide insights into the weakness of the current models and opportunities to improve it. Our experiments and analyses demonstrate that several entities such as medications, symptoms, conditions and certain attributes can be extracted with sufficiently high accuracy to support practical applications and we hope our results will spur further research on this important topic."
+      },
+      "page_number": null,
+      "token_count": 139,
+      "text": "This paper describes a novel task for extracting clinical concepts from provider-patient conversations. We describe in detail the ontologies and the annotation guidelines for developing a corpus. Using this corpus, we trained a state-of-the-art Span-Attribute Tagging (SAT) model and report results that highlight the relative difficulties of the different tasks. Further through human error analyses of the errors, we provide insights into the weakness of the current models and opportunities to improve it. Our experiments and analyses demonstrate that several entities such as medications, symptoms, conditions and certain attributes can be extracted with sufficiently high accuracy to support practical applications and we hope our results will spur further research on this important topic.",
+      "score": 0.0315136476426799,
+      "dense_score": 0.4940128028392792,
+      "bm25_score": 5.9864883071423165,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.11531:c0000",
+      "paper_id": "2003.11531",
+      "paper_title": "The Medical Scribe: Corpus Development and Model Performance Analyses",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "2003.11531:s0:p0"
+      ],
+      "paragraph_texts": {
+        "2003.11531:s0:p0": "There is a growing interest in creating tools to assist in clinical note generation using the audio of provider-patient encounters. Motivated by this goal and with the help of providers and medical scribes, we developed an annotation scheme to extract relevant clinical concepts. We used this annotation scheme to label a corpus of about 6k clinical encounters. This was used to train a state-of-the-art tagging model. We report ontologies, labeling results, model performances, and detailed analyses of the results. Our results show that the entities related to medications can be extracted with a relatively high accuracy of 0.90 F-score, followed by symptoms at 0.72 F-score, and conditions at 0.57 F-score. In our task, we not only identify where the symptoms are mentioned but also map them to canonical forms as they appear in the clinical notes. Of the different types of errors, in about 19-38% of the cases, we find that the model output was correct, and about 17-32% of the errors do not impact the clinical note. Taken together, the models developed in this work are more useful than the F-scores reflect, making it a promising approach for practical applications."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "There is a growing interest in creating tools to assist in clinical note generation using the audio of provider-patient encounters. Motivated by this goal and with the help of providers and medical scribes, we developed an annotation scheme to extract relevant clinical concepts. We used this annotation scheme to label a corpus of about 6k clinical encounters. This was used to train a state-of-the-art tagging model. We report ontologies, labeling results, model performances, and detailed analyses of the results. Our results show that the entities related to medications can be extracted with a relatively high accuracy of 0.90 F-score, followed by symptoms at 0.72 F-score, and conditions at 0.57 F-score. In our task, we not only identify where the symptoms are mentioned but also map them to canonical forms as they appear in the clinical notes. Of the different types of errors, in about 19-38% of the cases, we find that the model output was correct, and about 17-32% of the errors do not impact the clinical note.",
+      "score": 0.03149801587301587,
+      "dense_score": 0.4970581829547882,
+      "bm25_score": 5.854905937626036,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.11531:c0030",
+      "paper_id": "2003.11531",
+      "paper_title": "The Medical Scribe: Corpus Development and Model Performance Analyses",
+      "section": "The Span-Attribute Tagging Model",
+      "paragraph_ids": [
+        "2003.11531:s13:p0",
+        "2003.11531:s13:p1"
+      ],
+      "paragraph_texts": {
+        "2003.11531:s13:p0": "One of the challenges for model development in this task is the limited amount of training data. To use the data efficiently, we developed the Span-Attribute Tagging (SAT) model which performs inference in a hierarchical manner by identifying the clinically relevant span using a BIO scheme and classifying the spans into specific labels BIBREF19. The span is represented using the latent representation from a bidirectional encoder, and as such has the capacity to capture the relevant context information. This latent contextual representation is used to infer the entity label and the status of the symptom as experienced or not. This is a trainable mechanism to infer status in contrast to ad hoc methods applied in negation tasks in previous work in clinical domain BIBREF20.",
+        "2003.11531:s13:p1": "For extracting relations, we extended it to Relation-SAT model which uses a two stage process: in the first stage the candidate entities are stored in a memory buffer along with its latent contextual representation and in the second stage a classifier tests whether the candidate attributes are related to the entries in the memory buffer BIBREF17. In both cases the models are trained end-to-end using a weighted sum of the losses corresponding to each inferred quantity."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "One of the challenges for model development in this task is the limited amount of training data. To use the data efficiently, we developed the Span-Attribute Tagging (SAT) model which performs inference in a hierarchical manner by identifying the clinically relevant span using a BIO scheme and classifying the spans into specific labels BIBREF19. The span is represented using the latent representation from a bidirectional encoder, and as such has the capacity to capture the relevant context information. This latent contextual representation is used to infer the entity label and the status of the symptom as experienced or not. This is a trainable mechanism to infer status in contrast to ad hoc methods applied in negation tasks in previous work in clinical domain BIBREF20.\n\nFor extracting relations, we extended it to Relation-SAT model which uses a two stage process: in the first stage the candidate entities are stored in a memory buffer along with its latent contextual representation and in the second stage a classifier tests whether the candidate attributes are related to the entries in the memory",
+      "score": 0.029513888888888888,
+      "dense_score": 0.4042181670665741,
+      "bm25_score": 4.647385998764689,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.11531:c0024",
+      "paper_id": "2003.11531",
+      "paper_title": "The Medical Scribe: Corpus Development and Model Performance Analyses",
+      "section": "Task Iteration ::: Common Challenges",
+      "paragraph_ids": [
+        "2003.11531:s11:p0",
+        "2003.11531:s11:p1",
+        "2003.11531:s11:p2",
+        "2003.11531:s11:p3"
+      ],
+      "paragraph_texts": {
+        "2003.11531:s11:p0": "While there were unique challenges for each of the tasks, a few challenges were common across them.",
+        "2003.11531:s11:p1": "Despite the refinement of the ontologies and the continual training of labelers, there were still errors in labeling because the task is non-trivial and requires considerable attention. Certain residual errors were flagged using task-specific validation rules. These rules caught the most egregious errors, such as an attribute not being grouped with an entity, or not double-tagging a symptom or condition with its status.",
+        "2003.11531:s11:p2": "A shared difficulty across all tasks was striking a balance between making the annotations clinically useful (i.e. developing a path to use the annotations to construct a complete HPI) while also reducing the cognitive burden for annotators. Through multiple experiments we uncovered significant challenges that could or could not be resolved with the addition, deletion, or substitution of tags in our ontologies.",
+        "2003.11531:s11:p3": "The order in which clinically relevant events are described is often important in constructing a comprehensible HPI; for example, chest pain followed by shortness of breath and lightheadedness has different implications than shortness of breath followed by lightheadedness and chest pain. However, capturing this level of detail required expanding the ontology which was found to be cognitively burdensome for labelers and was left out to be addressed in future work."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "While there were unique challenges for each of the tasks, a few challenges were common across them.\n\nDespite the refinement of the ontologies and the continual training of labelers, there were still errors in labeling because the task is non-trivial and requires considerable attention. Certain residual errors were flagged using task-specific validation rules. These rules caught the most egregious errors, such as an attribute not being grouped with an entity, or not double-tagging a symptom or condition with its status.\n\nA shared difficulty across all tasks was striking a balance between making the annotations clinically useful (i.e. developing a path to use the annotations to construct a complete HPI) while also reducing the cognitive burden for annotators. Through multiple experiments we uncovered significant challenges that could or could not be resolved with the addition, deletion, or substitution of tags in our ontologies.\n\nThe order in which clinically relevant events are described is often important in constructing a comprehensible HPI; for example, chest pain followed by shortness of",
+      "score": 0.028814262023217248,
+      "dense_score": 0.46430957317352295,
+      "bm25_score": 1.8814025531932494,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.11531:c0044",
+      "paper_id": "2003.11531",
+      "paper_title": "The Medical Scribe: Corpus Development and Model Performance Analyses",
+      "section": "Turn Detection Model",
+      "paragraph_ids": [
+        "2003.11531:s18:p2",
+        "2003.11531:s18:p3",
+        "2003.11531:s18:p4"
+      ],
+      "paragraph_texts": {
+        "2003.11531:s18:p2": "In the experiment, six attributes were selected as the target classes: Frequency, Duration, Location, Severity, Alleviating Factor, and Provoking Factor. These attributes were selected based on higher frequency and inter-rater agreements. Also, the model was trained and evaluated on the labels merged across all three ontologies as well as for each ontology. The model performance is reported as the F1 score, precision, recall along with our SAT model in Figure FIGREF40.",
+        "2003.11531:s18:p3": "The result shows that the turn-based detection approach achieves better recall (but lower precision) compared to our tagging-based SAT model. The trade-off shows that when the nature of the tags does not have distinct span boundaries, modeling them at the turn-level results in better performance, especially in the situation when recall is more crucial. Note, the turn detection model was trained by treating each speaker turn as an independent input. Clearly, this can be improved further by encoding the whole conversation and predicting the class labels for each turn, which should also improve the per task attribute score.",
+        "2003.11531:s18:p4": "One potential application of the turn-based model is to assist the human annotation process. For example, the model predictions can be used to pre-select a set of turns that have high probability of containing targeted tags in order to help the annotators narrow down the scope to search. Or the model predictions can be used to compare against the annotators result to help capture potential tags the annotator missed. Based on our initial experiments, a combination of the above methods can improve the efficiency and quality of the human annotations. As aforementioned, such mechanism to improve labeling efficiency should not be applied to evaluation data to avoid introducing bias in performance measurement."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "rater agreements. Also, the model was trained and evaluated on the labels merged across all three ontologies as well as for each ontology. The model performance is reported as the F1 score, precision, recall along with our SAT model in Figure FIGREF40.\n\nThe result shows that the turn-based detection approach achieves better recall (but lower precision) compared to our tagging-based SAT model. The trade-off shows that when the nature of the tags does not have distinct span boundaries, modeling them at the turn-level results in better performance, especially in the situation when recall is more crucial. Note, the turn detection model was trained by treating each speaker turn as an independent input. Clearly, this can be improved further by encoding the whole conversation and predicting the class labels for each turn, which should also improve the per task attribute score.\n\nOne potential application of the turn-based model is to assist the human annotation process. For example, the model predictions can be used to pre-select a set of turns that have high probability of containing targeted tags in order to",
+      "score": 0.028373015873015873,
+      "dense_score": 0.5004609823226929,
+      "bm25_score": 0.8689893986510954,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "What state-of-the-art tagging model did they use?",
+    "jobs": [
+      {
+        "paper_id": "2003.11531",
+        "dimension": "model",
+        "query": "What state-of-the-art tagging model did they use?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What state-of-the-art tagging model did they use?",
+      "output": {
+        "task": "qa",
+        "question": "What state-of-the-art tagging model did they use?",
+        "jobs": [
+          {
+            "paper_id": "2003.11531",
+            "dimension": "model",
+            "query": "What state-of-the-art tagging model did they use?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "What state-of-the-art tagging model did they use?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "2003.11531",
+        "section": null
+      },
+      "output": [
+        "2003.11531:c0049",
+        "2003.11531:c0000",
+        "2003.11531:c0030",
+        "2003.11531:c0024",
+        "2003.11531:c0044"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2003.11531",
+        "dimension": "model",
+        "query": "What state-of-the-art tagging model did they use?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "model: ranked source sentence",
+        "threshold": 0.25,
+        "verification": false,
+        "selected": [
+          "This was used to train a state-of-the-art tagging model."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "2003.11531:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "state-of-the-art tagging model [E1]",
+        "fallback": false,
+        "citation_mode": "Generated answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "2003.11531",
+      "dimension": "model",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 2.201,
+  "verification_enabled": false,
+  "trace_id": "fb979704a111",
+  "timestamp_utc": "2026-12-20T15:51:13.865701+00:00"
+}

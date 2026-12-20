@@ -1,0 +1,342 @@
+{
+  "summary": {
+    "n_cases": 3,
+    "mean_concept_coverage": 0.0,
+    "generation_max_new_tokens": 420,
+    "retrieval_method": "dense",
+    "citation_identifier_valid_rate": 1.0,
+    "mean_paper_source_coverage": 1.0,
+    "limitations": "Developer-curated training-paper cases; keyword coverage and source presence are proxies, not human correctness judgments."
+  },
+  "cases": [
+    {
+      "case_id": "language_and_method",
+      "question": "Compare the methodologies and the languages of the data in these papers. Do their results establish a common winner?",
+      "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+      "comparison_evidence": [
+        {
+          "paper_id": "1909.00694",
+          "dimension": "methodology",
+          "evidence_excerpt": "Table 3: Performance of various models on the ACP test set.",
+          "citation": "[E1]",
+          "section": "Figure/table caption"
+        },
+        {
+          "paper_id": "1909.00694",
+          "dimension": "dataset",
+          "evidence_excerpt": "Table 1: Statistics of the AL, CA, and CO datasets.",
+          "citation": "[E2]",
+          "section": "Figure/table caption"
+        },
+        {
+          "paper_id": "1909.00694",
+          "dimension": "model",
+          "evidence_excerpt": "We used a Japanese BERT model pretrained with Japanese Wikipedia. The input sentences were segmented into words by Juman++, and words were broken into subwords by applying BPE BIBREF20. The vocabulary size was 32,000. The maximum length of an input sequence was 128. The number of hidden layers was 12. The dimension of hidden units was 768. The number of self-attention heads was 12. The optimizer was Adam BIBREF19. The mini-batch size was 32. We ran 1 epoch.",
+          "citation": "[E3]",
+          "section": "Appendices ::: Settings of Encoder ::: BERT"
+        },
+        {
+          "paper_id": "1909.00694",
+          "dimension": "metrics",
+          "evidence_excerpt": "Table 3: Performance of various models on the ACP test set.",
+          "citation": "[E1]",
+          "section": "Figure/table caption"
+        },
+        {
+          "paper_id": "1909.00694",
+          "dimension": "reported_results",
+          "evidence_excerpt": "Table 5: Examples of polarity scores predicted by the BiGRU model trained with AL+CA+CO.",
+          "citation": "[E4]",
+          "section": "Figure/table caption"
+        },
+        {
+          "paper_id": "1909.00694",
+          "dimension": "language",
+          "evidence_excerpt": "event.\n\nWe trained the models using a Japanese web corpus. Given the minimum amount of supervision, they performed well. In addition, the combination of annotated and unannotated data yielded a gain over a purely supervised baseline when labeled data were small.",
+          "citation": "[E5]",
+          "section": "Introduction"
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "methodology",
+          "evidence_excerpt": "Not found in selected text",
+          "citation": "",
+          "section": null
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "dataset",
+          "evidence_excerpt": "Table 1: Statistics on our poetry corpora PO-EMO.",
+          "citation": "[E6]",
+          "section": "Figure/table caption"
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "model",
+          "evidence_excerpt": ", the german-base-cased model (Base), the german-dbmdz-uncased model (Dbmdz), and we tune the Base model on 80k stanzas of the German Poetry Corpus DLK BIBREF30 for 2 epochs, both on token (masked words) and sequence (next line) prediction (Base$_{\\textsc {Tuned}}$).\n\nWe split the randomized German dataset so that each label is at least 10 times in the validation set (63 instances, 113 labels), and at least 10 times in the test set (56 instances, 108 labels) and leave the rest for training (617 ",
+          "citation": "[E7]",
+          "section": "Modeling"
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "metrics",
+          "evidence_excerpt": "Table 7: Recall and precision scores of the best model (dbmdz) for each emotion on the test set. ‘Support’ signifies the number of labels.",
+          "citation": "[E8]",
+          "section": "Figure/table caption"
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "reported_results",
+          "evidence_excerpt": "Table 4: Top: averaged kappa scores and micro-F1 agreement scores, taking one annotator as gold. Bottom: Baselines.",
+          "citation": "[E9]",
+          "section": "Figure/table caption"
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "language",
+          "evidence_excerpt": "Figure 2: Emotion cooccurrence matrices for the German and English expert annotation experiments and the English crowdsourcing experiment.",
+          "citation": "[E10]",
+          "section": "Figure/table caption"
+        }
+      ],
+      "trace_id": "5ccddfe30571",
+      "concept_coverage": 0.0,
+      "concept_hits": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "citation_identifier_valid": true,
+      "paper_source_coverage": 1.0,
+      "field_retrieval_coverage": 0.9166666666666666
+    },
+    {
+      "case_id": "poetry_vs_clinical",
+      "question": "Compare the application domains and datasets: poetry emotion analysis versus clinical text structuring. Explain why scores across these different tasks should not be directly ranked.",
+      "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+      "comparison_evidence": [
+        {
+          "paper_id": "2003.07723",
+          "dimension": "methodology",
+          "evidence_excerpt": "Not found in selected text",
+          "citation": "",
+          "section": null
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "dataset",
+          "evidence_excerpt": "Table 1: Statistics on our poetry corpora PO-EMO.",
+          "citation": "[E1]",
+          "section": "Figure/table caption"
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "model",
+          "evidence_excerpt": ", the german-base-cased model (Base), the german-dbmdz-uncased model (Dbmdz), and we tune the Base model on 80k stanzas of the German Poetry Corpus DLK BIBREF30 for 2 epochs, both on token (masked words) and sequence (next line) prediction (Base$_{\\textsc {Tuned}}$).\n\nWe split the randomized German dataset so that each label is at least 10 times in the validation set (63 instances, 113 labels), and at least 10 times in the test set (56 instances, 108 labels) and leave the rest for training (617 ",
+          "citation": "[E2]",
+          "section": "Modeling"
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "metrics",
+          "evidence_excerpt": "Table 7: Recall and precision scores of the best model (dbmdz) for each emotion on the test set. ‘Support’ signifies the number of labels.",
+          "citation": "[E3]",
+          "section": "Figure/table caption"
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "reported_results",
+          "evidence_excerpt": "Table 4: Top: averaged kappa scores and micro-F1 agreement scores, taking one annotator as gold. Bottom: Baselines.",
+          "citation": "[E4]",
+          "section": "Figure/table caption"
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "application_domain",
+          "evidence_excerpt": "the annotation workflow by annotating in batches, cleaning the class set, and the compilation of a gold standard. The final overall cost of producing this expert annotated dataset amounts to approximately 3,500.",
+          "citation": "[E5]",
+          "section": "Expert Annotation"
+        },
+        {
+          "paper_id": "1908.06606",
+          "dimension": "methodology",
+          "evidence_excerpt": "Fig. 2. The architecture of our proposed model for QA-CTS task",
+          "citation": "[E6]",
+          "section": "Figure/table caption"
+        },
+        {
+          "paper_id": "1908.06606",
+          "dimension": "dataset",
+          "evidence_excerpt": ", strings in the original text (e.g. result for a laboratory test) and inferred values from part of the original text (e.g. calculated tumor size). Researchers have to construct different models for it, which is already costly, and hence it calls for a lot of labeled data for each model. Moreover, labeling necessary amount of data for training neural network requires expensive labor cost. To handle it, researchers turn to some rule-based structuring methods which often have lower labor cost.\n\nTr",
+          "citation": "[E7]",
+          "section": "Introduction"
+        },
+        {
+          "paper_id": "1908.06606",
+          "dimension": "model",
+          "evidence_excerpt": "Recently, some works focused on pre-trained language representation models to capture language information from text and then utilizing the information to improve the performance of specific natural language processing tasks BIBREF24, BIBREF25, BIBREF26, BIBREF27 which makes language model a shared model to all natural language processing tasks. Radford et al. BIBREF24 proposed a framework for fine-tuning pre-trained language model. Peters et al. BIBREF25 proposed ELMo which concatenates forward",
+          "citation": "[E8]",
+          "section": "Related Work ::: Pre-trained Language Model"
+        },
+        {
+          "paper_id": "1908.06606",
+          "dimension": "metrics",
+          "evidence_excerpt": "1$-score BIBREF35) are used to evaluate the methods. The Exact Match (EM-score) metric measures the percentage of predictions that match any one of the ground truth answers exactly. The F$_1$-score metric is a looser metric measures the average overlap between the prediction and ground truth answer.",
+          "citation": "[E9]",
+          "section": "Experimental Studies ::: Dataset and Evaluation Metrics"
+        },
+        {
+          "paper_id": "1908.06606",
+          "dimension": "reported_results",
+          "evidence_excerpt": "1$-score BIBREF35) are used to evaluate the methods. The Exact Match (EM-score) metric measures the percentage of predictions that match any one of the ground truth answers exactly. The F$_1$-score metric is a looser metric measures the average overlap between the prediction and ground truth answer.",
+          "citation": "[E9]",
+          "section": "Experimental Studies ::: Dataset and Evaluation Metrics"
+        },
+        {
+          "paper_id": "1908.06606",
+          "dimension": "application_domain",
+          "evidence_excerpt": "task due to output format difference. This makes building a new model for a new task a costly job.\n\nPipeline methods BIBREF7, BIBREF8, BIBREF9 break down the entire task into several basic natural language processing tasks. Bill et al. BIBREF7 focused on attributes extraction which mainly relied on dependency parsing and named entity recognition BIBREF10, BIBREF11, BIBREF12. Meanwhile, Fonferko et al. BIBREF9 used more components like noun phrase chunking BIBREF13, BIBREF14, BIBREF15, part-of-sp",
+          "citation": "[E10]",
+          "section": "Related Work ::: Clinical Text Structuring"
+        }
+      ],
+      "trace_id": "8e8cf2a52de3",
+      "concept_coverage": 0.0,
+      "concept_hits": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "citation_identifier_valid": true,
+      "paper_source_coverage": 1.0,
+      "field_retrieval_coverage": 0.9166666666666666
+    },
+    {
+      "case_id": "three_paper_scope",
+      "question": "Compare these three papers by methodology, dataset, model, metrics and reported results. Mark missing information and avoid ranking unlike tasks.",
+      "answer": "E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, E11, E12\n\nRetrieved context: [E1] [E2] [E3] [E4] [E5] [E6] [E7] [E8] [E9] [E10] [E11] [E12]\n\nEvidence not found for: 2003.07723 / methodology.",
+      "comparison_evidence": [
+        {
+          "paper_id": "1909.00694",
+          "dimension": "methodology",
+          "evidence_excerpt": "Table 3: Performance of various models on the ACP test set.",
+          "citation": "[E1]",
+          "section": "Figure/table caption"
+        },
+        {
+          "paper_id": "1909.00694",
+          "dimension": "dataset",
+          "evidence_excerpt": "Table 1: Statistics of the AL, CA, and CO datasets.",
+          "citation": "[E2]",
+          "section": "Figure/table caption"
+        },
+        {
+          "paper_id": "1909.00694",
+          "dimension": "model",
+          "evidence_excerpt": "We used a Japanese BERT model pretrained with Japanese Wikipedia. The input sentences were segmented into words by Juman++, and words were broken into subwords by applying BPE BIBREF20. The vocabulary size was 32,000. The maximum length of an input sequence was 128. The number of hidden layers was 12. The dimension of hidden units was 768. The number of self-attention heads was 12. The optimizer was Adam BIBREF19. The mini-batch size was 32. We ran 1 epoch.",
+          "citation": "[E3]",
+          "section": "Appendices ::: Settings of Encoder ::: BERT"
+        },
+        {
+          "paper_id": "1909.00694",
+          "dimension": "metrics",
+          "evidence_excerpt": "Table 3: Performance of various models on the ACP test set.",
+          "citation": "[E1]",
+          "section": "Figure/table caption"
+        },
+        {
+          "paper_id": "1909.00694",
+          "dimension": "reported_results",
+          "evidence_excerpt": "Table 5: Examples of polarity scores predicted by the BiGRU model trained with AL+CA+CO.",
+          "citation": "[E4]",
+          "section": "Figure/table caption"
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "methodology",
+          "evidence_excerpt": "Not found in selected text",
+          "citation": "",
+          "section": null
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "dataset",
+          "evidence_excerpt": "Table 1: Statistics on our poetry corpora PO-EMO.",
+          "citation": "[E5]",
+          "section": "Figure/table caption"
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "model",
+          "evidence_excerpt": ", the german-base-cased model (Base), the german-dbmdz-uncased model (Dbmdz), and we tune the Base model on 80k stanzas of the German Poetry Corpus DLK BIBREF30 for 2 epochs, both on token (masked words) and sequence (next line) prediction (Base$_{\\textsc {Tuned}}$).\n\nWe split the randomized German dataset so that each label is at least 10 times in the validation set (63 instances, 113 labels), and at least 10 times in the test set (56 instances, 108 labels) and leave the rest for training (617 ",
+          "citation": "[E6]",
+          "section": "Modeling"
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "metrics",
+          "evidence_excerpt": "Table 7: Recall and precision scores of the best model (dbmdz) for each emotion on the test set. ‘Support’ signifies the number of labels.",
+          "citation": "[E7]",
+          "section": "Figure/table caption"
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "reported_results",
+          "evidence_excerpt": "Table 4: Top: averaged kappa scores and micro-F1 agreement scores, taking one annotator as gold. Bottom: Baselines.",
+          "citation": "[E8]",
+          "section": "Figure/table caption"
+        },
+        {
+          "paper_id": "1908.06606",
+          "dimension": "methodology",
+          "evidence_excerpt": "Fig. 2. The architecture of our proposed model for QA-CTS task",
+          "citation": "[E9]",
+          "section": "Figure/table caption"
+        },
+        {
+          "paper_id": "1908.06606",
+          "dimension": "dataset",
+          "evidence_excerpt": ", strings in the original text (e.g. result for a laboratory test) and inferred values from part of the original text (e.g. calculated tumor size). Researchers have to construct different models for it, which is already costly, and hence it calls for a lot of labeled data for each model. Moreover, labeling necessary amount of data for training neural network requires expensive labor cost. To handle it, researchers turn to some rule-based structuring methods which often have lower labor cost.\n\nTr",
+          "citation": "[E10]",
+          "section": "Introduction"
+        },
+        {
+          "paper_id": "1908.06606",
+          "dimension": "model",
+          "evidence_excerpt": "Recently, some works focused on pre-trained language representation models to capture language information from text and then utilizing the information to improve the performance of specific natural language processing tasks BIBREF24, BIBREF25, BIBREF26, BIBREF27 which makes language model a shared model to all natural language processing tasks. Radford et al. BIBREF24 proposed a framework for fine-tuning pre-trained language model. Peters et al. BIBREF25 proposed ELMo which concatenates forward",
+          "citation": "[E11]",
+          "section": "Related Work ::: Pre-trained Language Model"
+        },
+        {
+          "paper_id": "1908.06606",
+          "dimension": "metrics",
+          "evidence_excerpt": "1$-score BIBREF35) are used to evaluate the methods. The Exact Match (EM-score) metric measures the percentage of predictions that match any one of the ground truth answers exactly. The F$_1$-score metric is a looser metric measures the average overlap between the prediction and ground truth answer.",
+          "citation": "[E12]",
+          "section": "Experimental Studies ::: Dataset and Evaluation Metrics"
+        },
+        {
+          "paper_id": "1908.06606",
+          "dimension": "reported_results",
+          "evidence_excerpt": "1$-score BIBREF35) are used to evaluate the methods. The Exact Match (EM-score) metric measures the percentage of predictions that match any one of the ground truth answers exactly. The F$_1$-score metric is a looser metric measures the average overlap between the prediction and ground truth answer.",
+          "citation": "[E12]",
+          "section": "Experimental Studies ::: Dataset and Evaluation Metrics"
+        }
+      ],
+      "trace_id": "698dc89af92f",
+      "concept_coverage": 0.0,
+      "concept_hits": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "citation_identifier_valid": true,
+      "paper_source_coverage": 1.0,
+      "field_retrieval_coverage": 0.9333333333333333
+    }
+  ]
+}

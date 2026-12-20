@@ -1,0 +1,286 @@
+{
+  "answer": "downstream tasks [E1]",
+  "answer_body": "downstream tasks",
+  "answer_type": "Generated answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "1804.09692:c0000",
+      "paper_id": "1804.09692",
+      "paper_title": "Factors Influencing the Surprising Instability of Word Embeddings",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1804.09692:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1804.09692:s0:p0": "Despite the recent popularity of word embedding methods, there is only a small body of work exploring the limitations of these representations. In this paper, we consider one aspect of embedding spaces, namely their stability. We show that even relatively high frequency words (100-200 occurrences) are often unstable. We provide empirical evidence for how various factors contribute to the stability of word embeddings, and we analyze the effects of stability on downstream tasks."
+      },
+      "page_number": null,
+      "token_count": 92,
+      "text": "We provide empirical evidence for how various factors contribute to the stability of word embeddings, and we analyze the effects of stability on downstream tasks.",
+      "score": 0.03177805800756621,
+      "dense_score": 0.19324177503585815,
+      "bm25_score": 4.437827340382599,
+      "method": "hybrid",
+      "quotes": [
+        "We provide empirical evidence for how various factors contribute to the stability of word embeddings, and we analyze the effects of stability on downstream tasks."
+      ]
+    }
+  },
+  "raw_answer": "downstream tasks [E1]",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Generated answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "1804.09692:c0000",
+      "paper_id": "1804.09692",
+      "paper_title": "Factors Influencing the Surprising Instability of Word Embeddings",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1804.09692:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1804.09692:s0:p0": "Despite the recent popularity of word embedding methods, there is only a small body of work exploring the limitations of these representations. In this paper, we consider one aspect of embedding spaces, namely their stability. We show that even relatively high frequency words (100-200 occurrences) are often unstable. We provide empirical evidence for how various factors contribute to the stability of word embeddings, and we analyze the effects of stability on downstream tasks."
+      },
+      "page_number": null,
+      "token_count": 92,
+      "text": "Despite the recent popularity of word embedding methods, there is only a small body of work exploring the limitations of these representations. In this paper, we consider one aspect of embedding spaces, namely their stability. We show that even relatively high frequency words (100-200 occurrences) are often unstable. We provide empirical evidence for how various factors contribute to the stability of word embeddings, and we analyze the effects of stability on downstream tasks.",
+      "score": 0.03177805800756621,
+      "dense_score": 0.19324177503585815,
+      "bm25_score": 4.437827340382599,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1804.09692:c0017",
+      "paper_id": "1804.09692",
+      "paper_title": "Factors Influencing the Surprising Instability of Word Embeddings",
+      "section": "Data Properties",
+      "paragraph_ids": [
+        "1804.09692:s7:p2",
+        "1804.09692:s7:p3"
+      ],
+      "paragraph_texts": {
+        "1804.09692:s7:p2": "We also consider the vocabulary size of each corpus (again, symmetrically) and the percent overlap between corpora vocabulary, as well as the domain of each of the two corpora, represented as a bag-of-words of domains. Finally, we consider whether the two corpora are from the same domain.",
+        "1804.09692:s7:p3": "Our final data-level features explore the role of curriculum learning in stability. It has been posited that the order of the training data affects the performance of certain algorithms, and previous work has shown that for some neural network-based tasks, a good training data order (curriculum learning strategy) can improve performance BIBREF26 . Curriculum learning has been previously explored for word2vec, where it has been found that optimizing training data order can lead to small improvements on common NLP tasks BIBREF1 . Of the embedding algorithms we consider, curriculum learning only affects word2vec. Because GloVe and PPMI use the data to learn a complete matrix before building embeddings, the order of the training data will not affect their performance. To measure the effects of training data order, we include as features the first appearance of word INLINEFORM0 in the dataset for embedding space INLINEFORM1 and the first appearance of INLINEFORM2 in the dataset for embedding space INLINEFORM3 (represented as percentages of the total number of training sentences). We further include the absolute difference between these percentages."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "corpora vocabulary, as well as the domain of each of the two corpora, represented as a bag-of-words of domains. Finally, we consider whether the two corpora are from the same domain.\n\nOur final data-level features explore the role of curriculum learning in stability. It has been posited that the order of the training data affects the performance of certain algorithms, and previous work has shown that for some neural network-based tasks, a good training data order (curriculum learning strategy) can improve performance BIBREF26 . Curriculum learning has been previously explored for word2vec, where it has been found that optimizing training data order can lead to small improvements on common NLP tasks BIBREF1 . Of the embedding algorithms we consider, curriculum learning only affects word2vec. Because GloVe and PPMI use the data to learn a complete matrix before building embeddings, the order of the training data will not affect their performance. To measure the effects of training data order, we include as features the first appearance of word INLINEFORM0",
+      "score": 0.031746031746031744,
+      "dense_score": 0.1550048589706421,
+      "bm25_score": 4.803187740360183,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1804.09692:c0027",
+      "paper_id": "1804.09692",
+      "paper_title": "Factors Influencing the Surprising Instability of Word Embeddings",
+      "section": "Impact of Stability on Downstream Tasks",
+      "paragraph_ids": [
+        "1804.09692:s10:p0",
+        "1804.09692:s10:p1"
+      ],
+      "paragraph_texts": {
+        "1804.09692:s10:p0": "Word embeddings are used extensively as the first stage of neural networks throughout NLP. Typically, embeddings are initalized based on a vector trained with word2vec or GloVe and then further modified as part of training for the target task. We study two downstream tasks to see whether stability impacts performance.",
+        "1804.09692:s10:p1": "Since we are interested in seeing the impact of word vector stability, we choose tasks that have an intuitive evaluation at the word level: word similarity and POS tagging."
+      },
+      "page_number": null,
+      "token_count": 100,
+      "text": "Word embeddings are used extensively as the first stage of neural networks throughout NLP. Typically, embeddings are initalized based on a vector trained with word2vec or GloVe and then further modified as part of training for the target task. We study two downstream tasks to see whether stability impacts performance.\n\nSince we are interested in seeing the impact of word vector stability, we choose tasks that have an intuitive evaluation at the word level: word similarity and POS tagging.",
+      "score": 0.0315136476426799,
+      "dense_score": 0.1470995992422104,
+      "bm25_score": 5.315322276215378,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1804.09692:c0002",
+      "paper_id": "1804.09692",
+      "paper_title": "Factors Influencing the Surprising Instability of Word Embeddings",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1804.09692:s1:p1",
+        "1804.09692:s1:p2"
+      ],
+      "paragraph_texts": {
+        "1804.09692:s1:p1": "Using the overlap between nearest neighbors in an embedding space as a measure of stability (see sec:definingStability below for more information), we observe that many common embedding spaces have large amounts of instability. For example, Figure FIGREF1 shows the instability of the embeddings obtained by training word2vec on the Penn Treebank (PTB) BIBREF4 . As expected, lower frequency words have lower stability and higher frequency words have higher stability. What is surprising however about this graph is the medium-frequency words, which show huge variance in stability. This cannot be explained by frequency, so there must be other factors contributing to their instability.",
+        "1804.09692:s1:p2": "In the following experiments, we explore which factors affect stability, as well as how this stability affects downstream tasks that word embeddings are commonly used for. To our knowledge, this is the first study comprehensively examining the factors behind instability."
+      },
+      "page_number": null,
+      "token_count": 171,
+      "text": "(see sec:definingStability below for more information), we observe that many common embedding spaces have large amounts of instability. For example, Figure FIGREF1 shows the instability of the embeddings obtained by training word2vec on the Penn Treebank (PTB) BIBREF4 . As expected, lower frequency words have lower stability and higher frequency words have higher stability. What is surprising however about this graph is the medium-frequency words, which show huge variance in stability. This cannot be explained by frequency, so there must be other factors contributing to their instability.\n\nIn the following experiments, we explore which factors affect stability, as well as how this stability affects downstream tasks that word embeddings are commonly used for. To our knowledge, this is the first study comprehensively examining the factors behind instability.",
+      "score": 0.03131881575727918,
+      "dense_score": 0.12901048362255096,
+      "bm25_score": 6.6254077576573245,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1804.09692:c0001",
+      "paper_id": "1804.09692",
+      "paper_title": "Factors Influencing the Surprising Instability of Word Embeddings",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1804.09692:s1:p0",
+        "1804.09692:s1:p1"
+      ],
+      "paragraph_texts": {
+        "1804.09692:s1:p0": "Word embeddings are low-dimensional, dense vector representations that capture semantic properties of words. Recently, they have gained tremendous popularity in Natural Language Processing (NLP) and have been used in tasks as diverse as text similarity BIBREF0 , part-of-speech tagging BIBREF1 , sentiment analysis BIBREF2 , and machine translation BIBREF3 . Although word embeddings are widely used across NLP, their stability has not yet been fully evaluated and understood. In this paper, we explore the factors that play a role in the stability of word embeddings, including properties of the data, properties of the algorithm, and properties of the words. We find that word embeddings exhibit substantial instabilities, which can have implications for downstream tasks.",
+        "1804.09692:s1:p1": "Using the overlap between nearest neighbors in an embedding space as a measure of stability (see sec:definingStability below for more information), we observe that many common embedding spaces have large amounts of instability. For example, Figure FIGREF1 shows the instability of the embeddings obtained by training word2vec on the Penn Treebank (PTB) BIBREF4 . As expected, lower frequency words have lower stability and higher frequency words have higher stability. What is surprising however about this graph is the medium-frequency words, which show huge variance in stability. This cannot be explained by frequency, so there must be other factors contributing to their instability."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Word embeddings are low-dimensional, dense vector representations that capture semantic properties of words. Recently, they have gained tremendous popularity in Natural Language Processing (NLP) and have been used in tasks as diverse as text similarity BIBREF0 , part-of-speech tagging BIBREF1 , sentiment analysis BIBREF2 , and machine translation BIBREF3 . Although word embeddings are widely used across NLP, their stability has not yet been fully evaluated and understood. In this paper, we explore the factors that play a role in the stability of word embeddings, including properties of the data, properties of the algorithm, and properties of the words. We find that word embeddings exhibit substantial instabilities, which can have implications for downstream tasks.\n\nUsing the overlap between nearest neighbors in an embedding space as a measure of stability (see sec:definingStability below for more information), we observe that many common embedding spaces have large amounts of instability. For example, Figure FIGREF1 shows the instability of",
+      "score": 0.030303030303030304,
+      "dense_score": 0.13363704085350037,
+      "bm25_score": 4.009397048616575,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "What downstream tasks are explored?",
+    "jobs": [
+      {
+        "paper_id": "1804.09692",
+        "dimension": "question",
+        "query": "What downstream tasks are explored?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What downstream tasks are explored?",
+      "output": {
+        "task": "qa",
+        "question": "What downstream tasks are explored?",
+        "jobs": [
+          {
+            "paper_id": "1804.09692",
+            "dimension": "question",
+            "query": "What downstream tasks are explored?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "What downstream tasks are explored?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1804.09692",
+        "section": null
+      },
+      "output": [
+        "1804.09692:c0000",
+        "1804.09692:c0017",
+        "1804.09692:c0027",
+        "1804.09692:c0002",
+        "1804.09692:c0001"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1804.09692",
+        "dimension": "question",
+        "query": "What downstream tasks are explored?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "question: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "We provide empirical evidence for how various factors contribute to the stability of word embeddings, and we analyze the effects of stability on downstream tasks."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1804.09692:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "downstream tasks [E1]",
+        "fallback": false,
+        "citation_mode": "Generated answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1804.09692",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 2.38,
+  "verification_enabled": true,
+  "trace_id": "e9b84330e666",
+  "timestamp_utc": "2026-12-20T15:52:20.472251+00:00"
+}

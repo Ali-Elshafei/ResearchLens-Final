@@ -1,0 +1,284 @@
+{
+  "answer": "For the former purpose, we build a new and improved dataset by investigating the shortcomings of previously released datasets. [E1]",
+  "answer_body": "For the former purpose, we build a new and improved dataset by investigating the shortcomings of previously released datasets.",
+  "answer_type": "Extractive answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "1906.11085:c0000",
+      "paper_id": "1906.11085",
+      "paper_title": "Enhancing PIO Element Detection in Medical Text Using Contextualized Embedding",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1906.11085:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1906.11085:s0:p0": "In this paper, we investigate a new approach to Population, Intervention and Outcome (PIO) element detection, a common task in Evidence Based Medicine (EBM). The purpose of this study is two-fold: to build a training dataset for PIO element detection with minimum redundancy and ambiguity and to investigate possible options in utilizing state of the art embedding methods for the task of PIO element detection. For the former purpose, we build a new and improved dataset by investigating the shortcomings of previously released datasets. For the latter purpose, we leverage the state of the art text embedding, Bidirectional Encoder Representations from Transformers (BERT), and build a multi-label classifier. We show that choosing a domain specific pre-trained embedding further optimizes the performance of the classifier. Furthermore, we show that the model could be enhanced by using ensemble methods and boosting techniques provided that features are adequately chosen."
+      },
+      "page_number": null,
+      "token_count": 201,
+      "text": "For the former purpose, we build a new and improved dataset by investigating the shortcomings of previously released datasets.",
+      "score": 0.03252247488101534,
+      "dense_score": 0.3441947102546692,
+      "bm25_score": 5.396650370630798,
+      "method": "hybrid",
+      "quotes": [
+        "For the former purpose, we build a new and improved dataset by investigating the shortcomings of previously released datasets."
+      ]
+    }
+  },
+  "raw_answer": "[Insufficient evidence]",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Extractive answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "context": [
+    {
+      "chunk_id": "1906.11085:c0000",
+      "paper_id": "1906.11085",
+      "paper_title": "Enhancing PIO Element Detection in Medical Text Using Contextualized Embedding",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1906.11085:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1906.11085:s0:p0": "In this paper, we investigate a new approach to Population, Intervention and Outcome (PIO) element detection, a common task in Evidence Based Medicine (EBM). The purpose of this study is two-fold: to build a training dataset for PIO element detection with minimum redundancy and ambiguity and to investigate possible options in utilizing state of the art embedding methods for the task of PIO element detection. For the former purpose, we build a new and improved dataset by investigating the shortcomings of previously released datasets. For the latter purpose, we leverage the state of the art text embedding, Bidirectional Encoder Representations from Transformers (BERT), and build a multi-label classifier. We show that choosing a domain specific pre-trained embedding further optimizes the performance of the classifier. Furthermore, we show that the model could be enhanced by using ensemble methods and boosting techniques provided that features are adequately chosen."
+      },
+      "page_number": null,
+      "token_count": 201,
+      "text": "In this paper, we investigate a new approach to Population, Intervention and Outcome (PIO) element detection, a common task in Evidence Based Medicine (EBM). The purpose of this study is two-fold: to build a training dataset for PIO element detection with minimum redundancy and ambiguity and to investigate possible options in utilizing state of the art embedding methods for the task of PIO element detection. For the former purpose, we build a new and improved dataset by investigating the shortcomings of previously released datasets. For the latter purpose, we leverage the state of the art text embedding, Bidirectional Encoder Representations from Transformers (BERT), and build a multi-label classifier. We show that choosing a domain specific pre-trained embedding further optimizes the performance of the classifier. Furthermore, we show that the model could be enhanced by using ensemble methods and boosting techniques provided that features are adequately chosen.",
+      "score": 0.03252247488101534,
+      "dense_score": 0.3441947102546692,
+      "bm25_score": 5.396650370630798,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1906.11085:c0004",
+      "paper_id": "1906.11085",
+      "paper_title": "Enhancing PIO Element Detection in Medical Text Using Contextualized Embedding",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1906.11085:s1:p5",
+        "1906.11085:s1:p6"
+      ],
+      "paragraph_texts": {
+        "1906.11085:s1:p5": "More recently, jin2018pico proposed a bidirectional long short term memory (LSTM) model to simultaneously extract PIO components from PubMed abstracts. To our knowledge, that study was the first in which a deep learning framework was used to extract PIO elements from PubMed abstracts.",
+        "1906.11085:s1:p6": "In the present paper, we build a dataset of PIO elements by improving the methodology found in BIBREF12 . Furthermore, we built a multi-label PIO classifier, along with a boosting framework, based on the state of the art text embedding, BERT. This embedding model has been proven to offer a better contextualization compared to a bidirectional LSTM model BIBREF9 ."
+      },
+      "page_number": null,
+      "token_count": 108,
+      "text": "in which a deep learning framework was used to extract PIO elements from PubMed abstracts.\n\nIn the present paper, we build a dataset of PIO elements by improving the methodology found in BIBREF12 . Furthermore, we built a multi-label PIO classifier, along with a boosting framework, based on the state of the art text embedding, BERT. This embedding model has been proven to offer a better contextualization compared to a bidirectional LSTM model BIBREF9 .",
+      "score": 0.03076923076923077,
+      "dense_score": 0.2964780628681183,
+      "bm25_score": 1.7755288167716075,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1906.11085:c0017",
+      "paper_id": "1906.11085",
+      "paper_title": "Enhancing PIO Element Detection in Medical Text Using Contextualized Embedding",
+      "section": "Discussion and Conclusion",
+      "paragraph_ids": [
+        "1906.11085:s7:p1",
+        "1906.11085:s7:p2"
+      ],
+      "paragraph_texts": {
+        "1906.11085:s7:p1": "In order to enhance the accuracy of the model, we investigated an ensemble method based on the LGBM algorithm. We trained the LGBM model, with the above models as base learners, to optimize the classification by learning a linear combination of the predicted probabilities, for the three classes, with the TF-IDF and QIEF scores. The results indicate that these text features were adequate for boosting the contextualized classification model. We compared the performance of the classifier when using the features with one of the base learners and the case where we combine the base learners along with the features. We obtained the best performance in the latter case.",
+        "1906.11085:s7:p2": "The present work resulted in the creation of a PIO elements dataset, PICONET, and a classification tool. These constitute an important component of our system of automatic mining of medical abstracts. We intend to extend the dataset to full medical articles. The model will be modified to take into account the higher complexity of full text data and more efficient features for model boosting will be investigated."
+      },
+      "page_number": null,
+      "token_count": 147,
+      "text": "-IDF and QIEF scores. The results indicate that these text features were adequate for boosting the contextualized classification model. We compared the performance of the classifier when using the features with one of the base learners and the case where we combine the base learners along with the features. We obtained the best performance in the latter case.\n\nThe present work resulted in the creation of a PIO elements dataset, PICONET, and a classification tool. These constitute an important component of our system of automatic mining of medical abstracts. We intend to extend the dataset to full medical articles. The model will be modified to take into account the higher complexity of full text data and more efficient features for model boosting will be investigated.",
+      "score": 0.03057889822595705,
+      "dense_score": 0.2646665871143341,
+      "bm25_score": 2.064556422009314,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1906.11085:c0005",
+      "paper_id": "1906.11085",
+      "paper_title": "Enhancing PIO Element Detection in Medical Text Using Contextualized Embedding",
+      "section": "Datasets",
+      "paragraph_ids": [
+        "1906.11085:s2:p0",
+        "1906.11085:s2:p1"
+      ],
+      "paragraph_texts": {
+        "1906.11085:s2:p0": "In this study, we introduce PICONET, a multi-label dataset consisting of sequences with labels Population/Problem (P), Intervention (I), and Outcome (O). This dataset was created by collecting structured abstracts from PubMed and carefully choosing abstract headings representative of the desired categories. The present approach is an improvement over a similar approach used in BIBREF12 .",
+        "1906.11085:s2:p1": "Our aim was to perform automatic labeling while removing as much ambiguity as possible. We performed a search on April 11, 2019 on PubMed for 363,078 structured abstracts with the following filters: Article Types (Clinical Trial), Species (Humans), and Languages (English). Structured abstract sections from PubMed have labels such as introduction, goals, study design, findings, or discussion; however, the majority of these labels are not useful for P, I, and O extraction since most are general (e.g. methods) and do not isolate a specific P, I, O sequence. Therefore, in order to narrow down abstract sections that correspond to the P label, for example, we needed to find a subset of labels such as, but not limited to population, patients, and subjects. We performed a lemmatization of the abstract section labels in order to cluster similar categories such as subject and subjects. Using this approach, we carefully chose candidate labels for each P, I, and O, and manually looked at a small number of samples for each label to determine if text was representative."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "In this study, we introduce PICONET, a multi-label dataset consisting of sequences with labels Population/Problem (P), Intervention (I), and Outcome (O). This dataset was created by collecting structured abstracts from PubMed and carefully choosing abstract headings representative of the desired categories. The present approach is an improvement over a similar approach used in BIBREF12 .\n\nOur aim was to perform automatic labeling while removing as much ambiguity as possible. We performed a search on April 11, 2019 on PubMed for 363,078 structured abstracts with the following filters: Article Types (Clinical Trial), Species (Humans), and Languages (English). Structured abstract sections from PubMed have labels such as introduction, goals, study design, findings, or discussion; however, the majority of these labels are not useful for P, I, and O extraction since most are general (e.g. methods) and do not isolate a specific P, I, O sequence. Therefore, in order to narrow down abstract sections that correspond to the P label, for example",
+      "score": 0.03007688828584351,
+      "dense_score": 0.27851957082748413,
+      "bm25_score": 1.7176847806549347,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1906.11085:c0016",
+      "paper_id": "1906.11085",
+      "paper_title": "Enhancing PIO Element Detection in Medical Text Using Contextualized Embedding",
+      "section": "Discussion and Conclusion",
+      "paragraph_ids": [
+        "1906.11085:s7:p0",
+        "1906.11085:s7:p1"
+      ],
+      "paragraph_texts": {
+        "1906.11085:s7:p0": "In this paper, we presented an improved methodology to extract PIO elements, with reduced ambiguity, from abstracts of medical papers. The proposed technique was used to build a dataset of PIO elements that we call PICONET. We further proposed a model of PIO elements classification using state of the art BERT embedding. It has been shown that using the contextualized BioBERT embedding improved the accuracy of the classifier. This result reinforces the idea of the importance of embedding contextualization in subsequent classification tasks in this specific context.",
+        "1906.11085:s7:p1": "In order to enhance the accuracy of the model, we investigated an ensemble method based on the LGBM algorithm. We trained the LGBM model, with the above models as base learners, to optimize the classification by learning a linear combination of the predicted probabilities, for the three classes, with the TF-IDF and QIEF scores. The results indicate that these text features were adequate for boosting the contextualized classification model. We compared the performance of the classifier when using the features with one of the base learners and the case where we combine the base learners along with the features. We obtained the best performance in the latter case."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "In this paper, we presented an improved methodology to extract PIO elements, with reduced ambiguity, from abstracts of medical papers. The proposed technique was used to build a dataset of PIO elements that we call PICONET. We further proposed a model of PIO elements classification using state of the art BERT embedding. It has been shown that using the contextualized BioBERT embedding improved the accuracy of the classifier. This result reinforces the idea of the importance of embedding contextualization in subsequent classification tasks in this specific context.\n\nIn order to enhance the accuracy of the model, we investigated an ensemble method based on the LGBM algorithm. We trained the LGBM model, with the above models as base learners, to optimize the classification by learning a linear combination of the predicted probabilities, for the three classes, with the TF-IDF and QIEF scores. The results indicate that these text features were adequate for boosting the contextualized classification model. We compared the performance of the classifier when using the features with one",
+      "score": 0.03007688828584351,
+      "dense_score": 0.26796936988830566,
+      "bm25_score": 1.730550201751523,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "who annotated the new dataset?",
+    "jobs": [
+      {
+        "paper_id": "1906.11085",
+        "dimension": "dataset",
+        "query": "who annotated the new dataset?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "who annotated the new dataset?",
+      "output": {
+        "task": "qa",
+        "question": "who annotated the new dataset?",
+        "jobs": [
+          {
+            "paper_id": "1906.11085",
+            "dimension": "dataset",
+            "query": "who annotated the new dataset?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "who annotated the new dataset?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1906.11085",
+        "section": null
+      },
+      "output": [
+        "1906.11085:c0000",
+        "1906.11085:c0004",
+        "1906.11085:c0017",
+        "1906.11085:c0005",
+        "1906.11085:c0016"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1906.11085",
+        "dimension": "dataset",
+        "query": "who annotated the new dataset?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "dataset: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "For the former purpose, we build a new and improved dataset by investigating the shortcomings of previously released datasets."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1906.11085:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "[Insufficient evidence]",
+        "fallback": true,
+        "citation_mode": "Extractive answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1906.11085",
+      "dimension": "dataset",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 1.414,
+  "verification_enabled": true,
+  "trace_id": "aa6e2b828dcf",
+  "timestamp_utc": "2026-12-20T15:52:48.626934+00:00"
+}

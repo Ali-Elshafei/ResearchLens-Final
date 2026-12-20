@@ -1,0 +1,304 @@
+{
+  "answer": "Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data. [E1]",
+  "answer_body": "Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data.",
+  "answer_type": "Extractive answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "1909.00694:c0000",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1909.00694:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s0:p0": "Recognizing affective events that trigger positive or negative sentiment has a wide range of natural language processing applications but remains a challenging problem mainly because the polarity of an event is not necessarily predictable from its constituent words. In this paper, we propose to propagate affective polarity using discourse relations. Our method is simple and only requires a very small seed lexicon and a large raw corpus. Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data. It also improves supervised learning results when labeled data are small."
+      },
+      "page_number": null,
+      "token_count": 109,
+      "text": "Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data.",
+      "score": 0.02803379416282642,
+      "dense_score": 0.19889496266841888,
+      "bm25_score": 3.4607654750538686,
+      "method": "hybrid",
+      "quotes": [
+        "Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data."
+      ]
+    }
+  },
+  "raw_answer": "Japanese [E1]",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Extractive answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "context": [
+    {
+      "chunk_id": "1909.00694:c0031",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.00694:caption0"
+      ],
+      "paragraph_texts": {
+        "1909.00694:caption0": "Figure 1: An overview of our method. We focus on pairs of events, the former events and the latter events, which are connected with a discourse relation, CAUSE or CONCESSION. Dropped pronouns are indicated by brackets in English translations. We divide the event pairs into three types: AL, CA, and CO. In AL, the polarity of a latter event is automatically identified as either positive or negative, according to the seed lexicon (the positive word is colored red and the negative word blue). We propagate the latter event’s polarity to the former event. The same polarity as the latter event is used for the discourse relation CAUSE, and the reversed polarity for CONCESSION. In CA and CO, the latter event’s polarity is not known. Depending on the discourse relation, we encourage the two events’ polarities to be the same (CA) or reversed (CO). Details are given in Section 3.2."
+      },
+      "page_number": null,
+      "token_count": 193,
+      "text": "Figure 1: An overview of our method. We focus on pairs of events, the former events and the latter events, which are connected with a discourse relation, CAUSE or CONCESSION. Dropped pronouns are indicated by brackets in English translations. We divide the event pairs into three types: AL, CA, and CO. In AL, the polarity of a latter event is automatically identified as either positive or negative, according to the seed lexicon (the positive word is colored red and the negative word blue). We propagate the latter event’s polarity to the former event. The same polarity as the latter event is used for the discourse relation CAUSE, and the reversed polarity for CONCESSION. In CA and CO, the latter event’s polarity is not known. Depending on the discourse relation, we encourage the two events’ polarities to be the same (CA) or reversed (CO). Details are given in Section 3.2.",
+      "score": 0.031009615384615385,
+      "dense_score": 0.30162087082862854,
+      "bm25_score": 2.3865997524912714,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0002",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1909.00694:s1:p1",
+        "1909.00694:s1:p2"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s1:p1": "Learning affective events is challenging because, as the examples above suggest, the polarity of an event is not necessarily predictable from its constituent words. Combined with the unbounded combinatorial nature of language, the non-compositionality of affective polarity entails the need for large amounts of world knowledge, which can hardly be learned from small annotated data.",
+        "1909.00694:s1:p2": "In this paper, we propose a simple and effective method for learning affective events that only requires a very small seed lexicon and a large raw corpus. As illustrated in Figure FIGREF1, our key idea is that we can exploit discourse relations BIBREF4 to efficiently propagate polarity from seed predicates that directly report one's emotions (e.g., “to be glad” is positive). Suppose that events $x_1$ are $x_2$ are in the discourse relation of Cause (i.e., $x_1$ causes $x_2$). If the seed lexicon suggests $x_2$ is positive, $x_1$ is also likely to be positive because it triggers the positive emotion. The fact that $x_2$ is known to be negative indicates the negative polarity of $x_1$. Similarly, if $x_1$ and $x_2$ are in the discourse relation of Concession (i.e., $x_2$ in spite of $x_1$), the reverse of $x_2$'s polarity can be propagated to $x_1$. Even if $x_2$'s polarity is not known in advance, we can exploit the tendency of $x_1$ and $x_2$ to be of the same polarity (for Cause) or of the reverse polarity (for Concession) although the heuristic is not exempt from counterexamples. We transform this idea into objective functions and train neural network models that predict the polarity of a given event."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "need for large amounts of world knowledge, which can hardly be learned from small annotated data.\n\nIn this paper, we propose a simple and effective method for learning affective events that only requires a very small seed lexicon and a large raw corpus. As illustrated in Figure FIGREF1, our key idea is that we can exploit discourse relations BIBREF4 to efficiently propagate polarity from seed predicates that directly report one's emotions (e.g., “to be glad” is positive). Suppose that events $x_1$ are $x_2$ are in the discourse relation of Cause (i.e., $x_1$ causes $x_2$). If the seed lexicon suggests $x_2$ is positive, $x_1$ is also likely to be positive because it triggers the positive emotion. The fact that $x_2$ is known to be negative indicates the negative polarity of $x_1$. Similarly, if $x_1$ and $x_2$ are",
+      "score": 0.029513888888888888,
+      "dense_score": 0.23971235752105713,
+      "bm25_score": 2.578481617161038,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0017",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Experiments ::: Dataset ::: ACP (ACP Corpus)",
+      "paragraph_ids": [
+        "1909.00694:s13:p0",
+        "1909.00694:s13:p1",
+        "1909.00694:s13:p2",
+        "1909.00694:s13:p3",
+        "1909.00694:s13:p4",
+        "1909.00694:s13:p5",
+        "1909.00694:s13:p6",
+        "1909.00694:s13:p8",
+        "1909.00694:s13:p9"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s13:p0": "We used the latest version of the ACP Corpus BIBREF12 for evaluation. It was used for (semi-)supervised training as well. Extracted from Japanese websites using HTML layouts and linguistic patterns, the dataset covered various genres. For example, the following two sentences were labeled positive and negative, respectively:",
+        "1909.00694:s13:p1": ". 作業が楽だ。",
+        "1909.00694:s13:p2": "The work is easy.",
+        "1909.00694:s13:p3": ". 駐車場がない。",
+        "1909.00694:s13:p4": "There is no parking lot.",
+        "1909.00694:s13:p5": "Although the ACP corpus was originally constructed in the context of sentiment analysis, we found that it could roughly be regarded as a collection of affective events. We parsed each sentence and extracted the last clause in it. The train/dev/test split of the data is shown in Table TABREF19.",
+        "1909.00694:s13:p6": "The objective function for supervised training is:",
+        "1909.00694:s13:p8": "where $v_i$ is the $i$-th event, $R_i$ is the reference score of $v_i$, and $N_{\\rm ACP}$ is the number of the events of the ACP Corpus.",
+        "1909.00694:s13:p9": "To optimize the hyperparameters, we used the dev set of the ACP Corpus. For the evaluation, we used the test set of the ACP Corpus. The model output was classified as positive if $p(x) > 0$ and negative if $p(x) \\le 0$."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We used the latest version of the ACP Corpus BIBREF12 for evaluation. It was used for (semi-)supervised training as well. Extracted from Japanese websites using HTML layouts and linguistic patterns, the dataset covered various genres. For example, the following two sentences were labeled positive and negative, respectively:\n\n. 作業が楽だ。\n\nThe work is easy.\n\n. 駐車場がない。\n\nThere is no parking lot.\n\nAlthough the ACP corpus was originally constructed in the context of sentiment analysis, we found that it could roughly be regarded as a collection of affective events. We parsed each sentence and extracted the last clause in it. The train/dev/test split of the data is shown in Table TABREF19.\n\nThe objective function for supervised training is:\n\nwhere $v_i$ is the $i$-th event, $R_i$ is the reference score of $v_i$, and $N_{\\rm ACP}$ is the number of the events of the ACP Corpus.\n\nTo optimize the",
+      "score": 0.02919863597612958,
+      "dense_score": 0.25964170694351196,
+      "bm25_score": 1.2746954287451149,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0001",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1909.00694:s1:p0",
+        "1909.00694:s1:p1",
+        "1909.00694:s1:p2"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s1:p0": "Affective events BIBREF0 are events that typically affect people in positive or negative ways. For example, getting money and playing sports are usually positive to the experiencers; catching cold and losing one's wallet are negative. Understanding affective events is important to various natural language processing (NLP) applications such as dialogue systems BIBREF1, question-answering systems BIBREF2, and humor recognition BIBREF3. In this paper, we work on recognizing the polarity of an affective event that is represented by a score ranging from $-1$ (negative) to 1 (positive).",
+        "1909.00694:s1:p1": "Learning affective events is challenging because, as the examples above suggest, the polarity of an event is not necessarily predictable from its constituent words. Combined with the unbounded combinatorial nature of language, the non-compositionality of affective polarity entails the need for large amounts of world knowledge, which can hardly be learned from small annotated data.",
+        "1909.00694:s1:p2": "In this paper, we propose a simple and effective method for learning affective events that only requires a very small seed lexicon and a large raw corpus. As illustrated in Figure FIGREF1, our key idea is that we can exploit discourse relations BIBREF4 to efficiently propagate polarity from seed predicates that directly report one's emotions (e.g., “to be glad” is positive). Suppose that events $x_1$ are $x_2$ are in the discourse relation of Cause (i.e., $x_1$ causes $x_2$). If the seed lexicon suggests $x_2$ is positive, $x_1$ is also likely to be positive because it triggers the positive emotion. The fact that $x_2$ is known to be negative indicates the negative polarity of $x_1$. Similarly, if $x_1$ and $x_2$ are in the discourse relation of Concession (i.e., $x_2$ in spite of $x_1$), the reverse of $x_2$'s polarity can be propagated to $x_1$. Even if $x_2$'s polarity is not known in advance, we can exploit the tendency of $x_1$ and $x_2$ to be of the same polarity (for Cause) or of the reverse polarity (for Concession) although the heuristic is not exempt from counterexamples. We transform this idea into objective functions and train neural network models that predict the polarity of a given event."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Affective events BIBREF0 are events that typically affect people in positive or negative ways. For example, getting money and playing sports are usually positive to the experiencers; catching cold and losing one's wallet are negative. Understanding affective events is important to various natural language processing (NLP) applications such as dialogue systems BIBREF1, question-answering systems BIBREF2, and humor recognition BIBREF3. In this paper, we work on recognizing the polarity of an affective event that is represented by a score ranging from $-1$ (negative) to 1 (positive).\n\nLearning affective events is challenging because, as the examples above suggest, the polarity of an event is not necessarily predictable from its constituent words. Combined with the unbounded combinatorial nature of language, the non-compositionality of affective polarity entails the need for large amounts of world knowledge, which can hardly be learned from small annotated data.\n\nIn this paper, we propose a simple and effective method for learning affective events that only requires a",
+      "score": 0.02844163539403516,
+      "dense_score": 0.2002009004354477,
+      "bm25_score": 5.2960083082452245,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0000",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1909.00694:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s0:p0": "Recognizing affective events that trigger positive or negative sentiment has a wide range of natural language processing applications but remains a challenging problem mainly because the polarity of an event is not necessarily predictable from its constituent words. In this paper, we propose to propagate affective polarity using discourse relations. Our method is simple and only requires a very small seed lexicon and a large raw corpus. Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data. It also improves supervised learning results when labeled data are small."
+      },
+      "page_number": null,
+      "token_count": 109,
+      "text": "Recognizing affective events that trigger positive or negative sentiment has a wide range of natural language processing applications but remains a challenging problem mainly because the polarity of an event is not necessarily predictable from its constituent words. In this paper, we propose to propagate affective polarity using discourse relations. Our method is simple and only requires a very small seed lexicon and a large raw corpus. Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data. It also improves supervised learning results when labeled data are small.",
+      "score": 0.02803379416282642,
+      "dense_score": 0.19889496266841888,
+      "bm25_score": 3.4607654750538686,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "Which human language is studied?",
+    "jobs": [
+      {
+        "paper_id": "1909.00694",
+        "dimension": "language",
+        "query": "Which human language is studied?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Which human language is studied?",
+      "output": {
+        "task": "qa",
+        "question": "Which human language is studied?",
+        "jobs": [
+          {
+            "paper_id": "1909.00694",
+            "dimension": "language",
+            "query": "Which human language is studied?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "Which human language is studied?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1909.00694",
+        "section": null
+      },
+      "output": [
+        "1909.00694:c0031",
+        "1909.00694:c0002",
+        "1909.00694:c0017",
+        "1909.00694:c0001",
+        "1909.00694:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "language",
+        "query": "Which human language is studied?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1909.00694:c0031",
+          "1909.00694:c0002",
+          "1909.00694:c0001"
+        ],
+        "reason": "language: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1909.00694:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "Japanese [E1]",
+        "fallback": true,
+        "citation_mode": "Extractive answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1909.00694",
+      "dimension": "language",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 4.286,
+  "verification_enabled": true,
+  "trace_id": "2b38f27299f2",
+  "timestamp_utc": "2026-12-20T16:18:22.973967+00:00"
+}

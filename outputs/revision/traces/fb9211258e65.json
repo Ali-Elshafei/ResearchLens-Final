@@ -1,0 +1,282 @@
+{
+  "answer": "We carefully removed the bias present in the dataset (e.g., the speakers' reputations, popularity gained by publicity, etc.) by modeling the data generating process using a causal diagram. [E1]",
+  "answer_body": "We carefully removed the bias present in the dataset (e.g., the speakers' reputations, popularity gained by publicity, etc.) by modeling the data generating process using a causal diagram.",
+  "answer_type": "Extractive answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "1905.08392:c0000",
+      "paper_id": "1905.08392",
+      "paper_title": "A Causality-Guided Prediction of the TED Talk Ratings from the Speech-Transcripts using Neural Networks",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1905.08392:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1905.08392:s0:p0": "Automated prediction of public speaking performance enables novel systems for tutoring public speaking skills. We use the largest open repository---TED Talks---to predict the ratings provided by the online viewers. The dataset contains over 2200 talk transcripts and the associated meta information including over 5.5 million ratings from spontaneous visitors to the website. We carefully removed the bias present in the dataset (e.g., the speakers' reputations, popularity gained by publicity, etc.) by modeling the data generating process using a causal diagram. We use a word sequence based recurrent architecture and a dependency tree based recursive architecture as the neural networks for predicting the TED talk ratings. Our neural network models can predict the ratings with an average F-score of 0.77 which largely outperforms the competitive baseline method."
+      },
+      "page_number": null,
+      "token_count": 167,
+      "text": "We carefully removed the bias present in the dataset (e.g., the speakers' reputations, popularity gained by publicity, etc.) by modeling the data generating process using a causal diagram.",
+      "score": 0.0315136476426799,
+      "dense_score": 0.30717259645462036,
+      "bm25_score": 4.4837469760837045,
+      "method": "hybrid",
+      "quotes": [
+        "We carefully removed the bias present in the dataset (e.g., the speakers' reputations, popularity gained by publicity, etc.) by modeling the data generating process using a causal diagram."
+      ]
+    }
+  },
+  "raw_answer": "We carefully removed the bias present in the dataset (e.g., the speakers' reputations, popularity gained by publicity, etc.) by modeling the data generating process using a causal diagram.",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Extractive answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "context": [
+    {
+      "chunk_id": "1905.08392:c0003",
+      "paper_id": "1905.08392",
+      "paper_title": "A Causality-Guided Prediction of the TED Talk Ratings from the Speech-Transcripts using Neural Networks",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1905.08392:s1:p2",
+        "1905.08392:s1:p3"
+      ],
+      "paragraph_texts": {
+        "1905.08392:s1:p2": "We address the data bias issue as much as possible by carefully analyzing the relationships of different variables in the data generating process. We use a Causal Diagram BIBREF5 , BIBREF6 to analyze and remove the effects of the data bias (e.g., the speakers' reputations, popularity gained by publicity, etc.) in our prediction model. In order to make the prediction model less biased to the speakers' race and gender, we confine our analysis to the transcripts only. Besides, we normalize the ratings to remove the effects of the unwanted variables such as the speakers' reputations, publicity, contemporary hot topics, etc.",
+        "1905.08392:s1:p3": "For our analysis, we curate an observational dataset of public speech transcripts and other meta-data collected from the ted.com website. This website contains a large collection of high-quality public speeches that are freely available to watch, share, rate, and comment on. Every day, numerous people watch and annotate their perceptions about the talks. Our dataset contains 2231 public speech transcripts and over 5 million ratings from the spontaneous viewers of the talks. The viewers annotate each talk by 14 different labels—Beautiful, Confusing, Courageous, Fascinating, Funny, Informative, Ingenious, Inspiring, Jaw-Dropping, Long-winded, Obnoxious, OK, Persuasive, and Unconvincing."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "as much as possible by carefully analyzing the relationships of different variables in the data generating process. We use a Causal Diagram BIBREF5 , BIBREF6 to analyze and remove the effects of the data bias (e.g., the speakers' reputations, popularity gained by publicity, etc.) in our prediction model. In order to make the prediction model less biased to the speakers' race and gender, we confine our analysis to the transcripts only. Besides, we normalize the ratings to remove the effects of the unwanted variables such as the speakers' reputations, publicity, contemporary hot topics, etc.\n\nFor our analysis, we curate an observational dataset of public speech transcripts and other meta-data collected from the ted.com website. This website contains a large collection of high-quality public speeches that are freely available to watch, share, rate, and comment on. Every day, numerous people watch and annotate their perceptions about the talks. Our dataset contains 2231 public speech transcripts and over 5 million ratings from the spontaneous viewers of the talks",
+      "score": 0.03252247488101534,
+      "dense_score": 0.5326931476593018,
+      "bm25_score": 4.7550984142862225,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1905.08392:c0002",
+      "paper_id": "1905.08392",
+      "paper_title": "A Causality-Guided Prediction of the TED Talk Ratings from the Speech-Transcripts using Neural Networks",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1905.08392:s1:p1",
+        "1905.08392:s1:p2"
+      ],
+      "paragraph_texts": {
+        "1905.08392:s1:p1": "Predicting human behavior, however, is challenging due to its huge variability and the way the variables interact with each other. Running Randomized Control Trials (RCT) to decouple each variable is not always feasible and also expensive. It is possible to collect a large amount of observational data due to the advent of content sharing platforms such as YouTube, Massive Open Online Courses (MOOC), or ted.com. However, the uncontrolled variables in the observational dataset always keep a possibility of incorporating the effects of the “data bias” into the prediction model. Recently, the problems of using biased datasets are becoming apparent. BIBREF3 showed that the error rates in the commercial face-detectors for the dark-skinned females are 43 times higher than the light-skinned males due to the bias in the training dataset. The unfortunate incident of Google's photo app tagging African-American people as “Gorilla” BIBREF4 also highlights the severity of this issue.",
+        "1905.08392:s1:p2": "We address the data bias issue as much as possible by carefully analyzing the relationships of different variables in the data generating process. We use a Causal Diagram BIBREF5 , BIBREF6 to analyze and remove the effects of the data bias (e.g., the speakers' reputations, popularity gained by publicity, etc.) in our prediction model. In order to make the prediction model less biased to the speakers' race and gender, we confine our analysis to the transcripts only. Besides, we normalize the ratings to remove the effects of the unwanted variables such as the speakers' reputations, publicity, contemporary hot topics, etc."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "RCT) to decouple each variable is not always feasible and also expensive. It is possible to collect a large amount of observational data due to the advent of content sharing platforms such as YouTube, Massive Open Online Courses (MOOC), or ted.com. However, the uncontrolled variables in the observational dataset always keep a possibility of incorporating the effects of the “data bias” into the prediction model. Recently, the problems of using biased datasets are becoming apparent. BIBREF3 showed that the error rates in the commercial face-detectors for the dark-skinned females are 43 times higher than the light-skinned males due to the bias in the training dataset. The unfortunate incident of Google's photo app tagging African-American people as “Gorilla” BIBREF4 also highlights the severity of this issue.\n\nWe address the data bias issue as much as possible by carefully analyzing the relationships of different variables in the data generating process. We use a Causal Diagram BIBREF5 , BIBREF6 to analyze and remove the effects of the",
+      "score": 0.032266458495966696,
+      "dense_score": 0.5479376912117004,
+      "bm25_score": 3.6175824625871953,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1905.08392:c0000",
+      "paper_id": "1905.08392",
+      "paper_title": "A Causality-Guided Prediction of the TED Talk Ratings from the Speech-Transcripts using Neural Networks",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1905.08392:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1905.08392:s0:p0": "Automated prediction of public speaking performance enables novel systems for tutoring public speaking skills. We use the largest open repository---TED Talks---to predict the ratings provided by the online viewers. The dataset contains over 2200 talk transcripts and the associated meta information including over 5.5 million ratings from spontaneous visitors to the website. We carefully removed the bias present in the dataset (e.g., the speakers' reputations, popularity gained by publicity, etc.) by modeling the data generating process using a causal diagram. We use a word sequence based recurrent architecture and a dependency tree based recursive architecture as the neural networks for predicting the TED talk ratings. Our neural network models can predict the ratings with an average F-score of 0.77 which largely outperforms the competitive baseline method."
+      },
+      "page_number": null,
+      "token_count": 167,
+      "text": "Automated prediction of public speaking performance enables novel systems for tutoring public speaking skills. We use the largest open repository---TED Talks---to predict the ratings provided by the online viewers. The dataset contains over 2200 talk transcripts and the associated meta information including over 5.5 million ratings from spontaneous visitors to the website. We carefully removed the bias present in the dataset (e.g., the speakers' reputations, popularity gained by publicity, etc.) by modeling the data generating process using a causal diagram. We use a word sequence based recurrent architecture and a dependency tree based recursive architecture as the neural networks for predicting the TED talk ratings. Our neural network models can predict the ratings with an average F-score of 0.77 which largely outperforms the competitive baseline method.",
+      "score": 0.0315136476426799,
+      "dense_score": 0.30717259645462036,
+      "bm25_score": 4.4837469760837045,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1905.08392:c0008",
+      "paper_id": "1905.08392",
+      "paper_title": "A Causality-Guided Prediction of the TED Talk Ratings from the Speech-Transcripts using Neural Networks",
+      "section": "Predicting Human Behavior",
+      "paragraph_ids": [
+        "1905.08392:s3:p0"
+      ],
+      "paragraph_texts": {
+        "1905.08392:s3:p0": "An example of human behavioral prediction research is to automatically grade essays, which has a long history BIBREF9 . Recently, the use of deep neural network based solutions BIBREF10 , BIBREF11 are becoming popular in this field. BIBREF12 proposed an adversarial approach for their task. BIBREF13 proposed a two-stage deep neural network based solution. Predicting helpfulness BIBREF14 , BIBREF15 , BIBREF16 , BIBREF17 in the online reviews is another example of predicting human behavior. BIBREF18 proposed a combination of Convolutional Neural Network (CNN) and Long Short-Term Memory (LSTM) based framework to predict humor in the dialogues. Their method achieved an 8% improvement over a Conditional Random Field baseline. BIBREF19 analyzed the performance of phonological pun detection using various natural language processing techniques. In general, behavioral prediction encompasses numerous areas such as predicting outcomes in job interviews BIBREF20 , hirability BIBREF21 , presentation performance BIBREF22 , BIBREF23 , BIBREF24 etc. However, the practice of explicitly modeling the data generating process is relatively uncommon. In this paper, we expand the prior work by explicitly modeling the data generating process in order to remove the data bias."
+      },
+      "page_number": null,
+      "token_count": 90,
+      "text": "natural language processing techniques. In general, behavioral prediction encompasses numerous areas such as predicting outcomes in job interviews BIBREF20 , hirability BIBREF21 , presentation performance BIBREF22 , BIBREF23 , BIBREF24 etc. However, the practice of explicitly modeling the data generating process is relatively uncommon. In this paper, we expand the prior work by explicitly modeling the data generating process in order to remove the data bias.",
+      "score": 0.03149801587301587,
+      "dense_score": 0.3377147912979126,
+      "bm25_score": 2.4482006665358154,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1905.08392:c0013",
+      "paper_id": "1905.08392",
+      "paper_title": "A Causality-Guided Prediction of the TED Talk Ratings from the Speech-Transcripts using Neural Networks",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1905.08392:caption2"
+      ],
+      "paragraph_texts": {
+        "1905.08392:caption2": "Table 1: Dataset Properties"
+      },
+      "page_number": null,
+      "token_count": 6,
+      "text": "Table 1: Dataset Properties",
+      "score": 0.029631255487269532,
+      "dense_score": 0.2888677716255188,
+      "bm25_score": 1.393831288573388,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "How does publicity bias the dataset?",
+    "jobs": [
+      {
+        "paper_id": "1905.08392",
+        "dimension": "dataset",
+        "query": "How does publicity bias the dataset?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "How does publicity bias the dataset?",
+      "output": {
+        "task": "qa",
+        "question": "How does publicity bias the dataset?",
+        "jobs": [
+          {
+            "paper_id": "1905.08392",
+            "dimension": "dataset",
+            "query": "How does publicity bias the dataset?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "How does publicity bias the dataset?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1905.08392",
+        "section": null
+      },
+      "output": [
+        "1905.08392:c0003",
+        "1905.08392:c0002",
+        "1905.08392:c0000",
+        "1905.08392:c0008",
+        "1905.08392:c0013"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1905.08392",
+        "dimension": "dataset",
+        "query": "How does publicity bias the dataset?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1905.08392:c0013"
+        ],
+        "reason": "dataset: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "We carefully removed the bias present in the dataset (e.g., the speakers' reputations, popularity gained by publicity, etc.) by modeling the data generating process using a causal diagram."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1905.08392:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "We carefully removed the bias present in the dataset (e.g., the speakers' reputations, popularity gained by publicity, etc.) by modeling the data generating process using a causal diagram.",
+        "fallback": true,
+        "citation_mode": "Extractive answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1905.08392",
+      "dimension": "dataset",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 4.859,
+  "verification_enabled": true,
+  "trace_id": "fb9211258e65",
+  "timestamp_utc": "2026-12-20T15:53:12.040711+00:00"
+}

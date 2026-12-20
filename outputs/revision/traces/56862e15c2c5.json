@@ -1,0 +1,288 @@
+{
+  "answer": "We considered the following three models for our experiments, 1) the baseline Vanilla VQA model BIBREF0 which uses the VGG16 CNN architecture BIBREF2 and LSTMs BIBREF6, 2) the Stacked Attention Networks BIBREF11 architecture, and 3) the 2017 VQA challenge winner Teney et al. [E1]",
+  "answer_body": "We considered the following three models for our experiments, 1) the baseline Vanilla VQA model BIBREF0 which uses the VGG16 CNN architecture BIBREF2 and LSTMs BIBREF6, 2) the Stacked Attention Networks BIBREF11 architecture, and 3) the 2017 VQA challenge winner Teney et al.",
+  "answer_type": "Extractive answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "1909.01860:c0013",
+      "paper_id": "1909.01860",
+      "paper_title": "Visual Question Answering using Deep Learning: A Survey and Performance Analysis",
+      "section": "Experimental Results and Analysis",
+      "paragraph_ids": [
+        "1909.01860:s4:p1"
+      ],
+      "paragraph_texts": {
+        "1909.01860:s4:p0": "The reported results for different methods over different datasets are summarized in Table TABREF2 and Table TABREF6. It can be observed that VQA dataset is very commonly used by different methods to test the performance. Other datasets like Visual7W, Tally-QA and KVQA are also very challenging and recent datasets. It can be also seen that the Pythia v1.0 is one of the recent methods performing very well over VQA dataset. The Differentail Network is the very recent method proposed for VQA task and shows very promising performance over different datasets.",
+        "1909.01860:s4:p1": "As part of this survey, we also implemented different methods over different datasets and performed the experiments. We considered the following three models for our experiments, 1) the baseline Vanilla VQA model BIBREF0 which uses the VGG16 CNN architecture BIBREF2 and LSTMs BIBREF6, 2) the Stacked Attention Networks BIBREF11 architecture, and 3) the 2017 VQA challenge winner Teney et al. model BIBREF13. We considered the widely adapted datasets such as standard VQA dataset BIBREF0 and Visual7W dataset BIBREF8 for the experiments. We used the Adam Optimizer for all models with Cross-Entropy loss function. Each model is trained for 100 epochs for each dataset."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We considered the following three models for our experiments, 1) the baseline Vanilla VQA model BIBREF0 which uses the VGG16 CNN architecture BIBREF2 and LSTMs BIBREF6, 2) the Stacked Attention Networks BIBREF11 architecture, and 3) the 2017 VQA challenge winner Teney et al.",
+      "score": 0.03057889822595705,
+      "dense_score": 0.3134506344795227,
+      "bm25_score": 1.7237256950271451,
+      "method": "hybrid",
+      "quotes": [
+        "We considered the following three models for our experiments, 1) the baseline Vanilla VQA model BIBREF0 which uses the VGG16 CNN architecture BIBREF2 and LSTMs BIBREF6, 2) the Stacked Attention Networks BIBREF11 architecture, and 3) the 2017 VQA challenge winner Teney et al."
+      ]
+    }
+  },
+  "raw_answer": "The hybrid model is trained in 10 minutes [E1]",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Extractive answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "context": [
+    {
+      "chunk_id": "1909.01860:c0014",
+      "paper_id": "1909.01860",
+      "paper_title": "Visual Question Answering using Deep Learning: A Survey and Performance Analysis",
+      "section": "Experimental Results and Analysis",
+      "paragraph_ids": [
+        "1909.01860:s4:p1",
+        "1909.01860:s4:p2"
+      ],
+      "paragraph_texts": {
+        "1909.01860:s4:p1": "As part of this survey, we also implemented different methods over different datasets and performed the experiments. We considered the following three models for our experiments, 1) the baseline Vanilla VQA model BIBREF0 which uses the VGG16 CNN architecture BIBREF2 and LSTMs BIBREF6, 2) the Stacked Attention Networks BIBREF11 architecture, and 3) the 2017 VQA challenge winner Teney et al. model BIBREF13. We considered the widely adapted datasets such as standard VQA dataset BIBREF0 and Visual7W dataset BIBREF8 for the experiments. We used the Adam Optimizer for all models with Cross-Entropy loss function. Each model is trained for 100 epochs for each dataset.",
+        "1909.01860:s4:p2": "The experimental results are presented in Table TABREF7 in terms of the accuracy for three models over two datasets. In the experiments, we found that the Teney et al. BIBREF13 is the best performing model on both VQA and Visual7W Dataset. The accuracies obtained over the Teney et al. model are 67.23% and 65.82% over VQA and Visual7W datasets for the open-ended question-answering task, respectively. The above results re-affirmed that the Teney et al. model is the best performing model till 2018 which has been pushed by Pythia v1.0 BIBREF12, recently, where they have utilized the same model with more layers to boost the performance."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "F2 and LSTMs BIBREF6, 2) the Stacked Attention Networks BIBREF11 architecture, and 3) the 2017 VQA challenge winner Teney et al. model BIBREF13. We considered the widely adapted datasets such as standard VQA dataset BIBREF0 and Visual7W dataset BIBREF8 for the experiments. We used the Adam Optimizer for all models with Cross-Entropy loss function. Each model is trained for 100 epochs for each dataset.\n\nThe experimental results are presented in Table TABREF7 in terms of the accuracy for three models over two datasets. In the experiments, we found that the Teney et al. BIBREF13 is the best performing model on both VQA and Visual7W Dataset. The accuracies obtained over the Teney et al. model are 67.23% and 65.82% over VQA and Visual7W datasets for the open-ended question-answering task, respectively. The above results re-affirmed that the Teney et",
+      "score": 0.032018442622950824,
+      "dense_score": 0.31089603900909424,
+      "bm25_score": 3.567445337262863,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.01860:c0021",
+      "paper_id": "1909.01860",
+      "paper_title": "Visual Question Answering using Deep Learning: A Survey and Performance Analysis",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.01860:caption4"
+      ],
+      "paragraph_texts": {
+        "1909.01860:caption4": "TABLE II OVERVIEW OF MODELS DESCRIBED IN THIS PAPER. THE PYTHIA V0.1 IS THE BEST PERFORMING MODEL OVER VQA DATASET."
+      },
+      "page_number": null,
+      "token_count": 29,
+      "text": "TABLE II OVERVIEW OF MODELS DESCRIBED IN THIS PAPER. THE PYTHIA V0.1 IS THE BEST PERFORMING MODEL OVER VQA DATASET.",
+      "score": 0.03177805800756621,
+      "dense_score": 0.36080700159072876,
+      "bm25_score": 2.12035341569527,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.01860:c0022",
+      "paper_id": "1909.01860",
+      "paper_title": "Visual Question Answering using Deep Learning: A Survey and Performance Analysis",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.01860:caption5"
+      ],
+      "paragraph_texts": {
+        "1909.01860:caption5": "TABLE III THE ACCURACIES OBTAINED USING VANILLA VQA [1], STACKED ATTENTION NETWORKS [12] AND TENEY ET AL. [14] MODELS WHEN TRAINED ON VQA [1] AND VISUAL7W [9] DATASETS."
+      },
+      "page_number": null,
+      "token_count": 50,
+      "text": "TABLE III THE ACCURACIES OBTAINED USING VANILLA VQA [1], STACKED ATTENTION NETWORKS [12] AND TENEY ET AL. [14] MODELS WHEN TRAINED ON VQA [1] AND VISUAL7W [9] DATASETS.",
+      "score": 0.0315136476426799,
+      "dense_score": 0.29792240262031555,
+      "bm25_score": 3.222603895872495,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.01860:c0015",
+      "paper_id": "1909.01860",
+      "paper_title": "Visual Question Answering using Deep Learning: A Survey and Performance Analysis",
+      "section": "Experimental Results and Analysis",
+      "paragraph_ids": [
+        "1909.01860:s4:p2"
+      ],
+      "paragraph_texts": {
+        "1909.01860:s4:p2": "The experimental results are presented in Table TABREF7 in terms of the accuracy for three models over two datasets. In the experiments, we found that the Teney et al. BIBREF13 is the best performing model on both VQA and Visual7W Dataset. The accuracies obtained over the Teney et al. model are 67.23% and 65.82% over VQA and Visual7W datasets for the open-ended question-answering task, respectively. The above results re-affirmed that the Teney et al. model is the best performing model till 2018 which has been pushed by Pythia v1.0 BIBREF12, recently, where they have utilized the same model with more layers to boost the performance."
+      },
+      "page_number": null,
+      "token_count": 84,
+      "text": "23% and 65.82% over VQA and Visual7W datasets for the open-ended question-answering task, respectively. The above results re-affirmed that the Teney et al. model is the best performing model till 2018 which has been pushed by Pythia v1.0 BIBREF12, recently, where they have utilized the same model with more layers to boost the performance.",
+      "score": 0.031054405392392875,
+      "dense_score": 0.32408708333969116,
+      "bm25_score": 1.7432090573885366,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.01860:c0013",
+      "paper_id": "1909.01860",
+      "paper_title": "Visual Question Answering using Deep Learning: A Survey and Performance Analysis",
+      "section": "Experimental Results and Analysis",
+      "paragraph_ids": [
+        "1909.01860:s4:p0",
+        "1909.01860:s4:p1"
+      ],
+      "paragraph_texts": {
+        "1909.01860:s4:p0": "The reported results for different methods over different datasets are summarized in Table TABREF2 and Table TABREF6. It can be observed that VQA dataset is very commonly used by different methods to test the performance. Other datasets like Visual7W, Tally-QA and KVQA are also very challenging and recent datasets. It can be also seen that the Pythia v1.0 is one of the recent methods performing very well over VQA dataset. The Differentail Network is the very recent method proposed for VQA task and shows very promising performance over different datasets.",
+        "1909.01860:s4:p1": "As part of this survey, we also implemented different methods over different datasets and performed the experiments. We considered the following three models for our experiments, 1) the baseline Vanilla VQA model BIBREF0 which uses the VGG16 CNN architecture BIBREF2 and LSTMs BIBREF6, 2) the Stacked Attention Networks BIBREF11 architecture, and 3) the 2017 VQA challenge winner Teney et al. model BIBREF13. We considered the widely adapted datasets such as standard VQA dataset BIBREF0 and Visual7W dataset BIBREF8 for the experiments. We used the Adam Optimizer for all models with Cross-Entropy loss function. Each model is trained for 100 epochs for each dataset."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "The reported results for different methods over different datasets are summarized in Table TABREF2 and Table TABREF6. It can be observed that VQA dataset is very commonly used by different methods to test the performance. Other datasets like Visual7W, Tally-QA and KVQA are also very challenging and recent datasets. It can be also seen that the Pythia v1.0 is one of the recent methods performing very well over VQA dataset. The Differentail Network is the very recent method proposed for VQA task and shows very promising performance over different datasets.\n\nAs part of this survey, we also implemented different methods over different datasets and performed the experiments. We considered the following three models for our experiments, 1) the baseline Vanilla VQA model BIBREF0 which uses the VGG16 CNN architecture BIBREF2 and LSTMs BIBREF6, 2) the Stacked Attention Networks BIBREF11 architecture, and 3) the 2017 VQA challenge winner Teney et al. model BIBRE",
+      "score": 0.03057889822595705,
+      "dense_score": 0.3134506344795227,
+      "bm25_score": 1.7237256950271451,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "How quickly is this hybrid model trained?  ",
+    "jobs": [
+      {
+        "paper_id": "1909.01860",
+        "dimension": "model",
+        "query": "How quickly is this hybrid model trained?  ",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "How quickly is this hybrid model trained?  ",
+      "output": {
+        "task": "qa",
+        "question": "How quickly is this hybrid model trained?  ",
+        "jobs": [
+          {
+            "paper_id": "1909.01860",
+            "dimension": "model",
+            "query": "How quickly is this hybrid model trained?  ",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "How quickly is this hybrid model trained?  ",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1909.01860",
+        "section": null
+      },
+      "output": [
+        "1909.01860:c0014",
+        "1909.01860:c0021",
+        "1909.01860:c0022",
+        "1909.01860:c0015",
+        "1909.01860:c0013"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.01860",
+        "dimension": "model",
+        "query": "How quickly is this hybrid model trained?  ",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1909.01860:c0014",
+          "1909.01860:c0021",
+          "1909.01860:c0022",
+          "1909.01860:c0015"
+        ],
+        "reason": "model: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "We considered the following three models for our experiments, 1) the baseline Vanilla VQA model BIBREF0 which uses the VGG16 CNN architecture BIBREF2 and LSTMs BIBREF6, 2) the Stacked Attention Networks BIBREF11 architecture, and 3) the 2017 VQA challenge winner Teney et al."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1909.01860:c0013"
+        ]
+      },
+      "output": {
+        "raw_answer": "The hybrid model is trained in 10 minutes [E1]",
+        "fallback": true,
+        "citation_mode": "Extractive answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1909.01860",
+      "dimension": "model",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 2.793,
+  "verification_enabled": true,
+  "trace_id": "56862e15c2c5",
+  "timestamp_utc": "2026-12-20T15:50:59.821833+00:00"
+}

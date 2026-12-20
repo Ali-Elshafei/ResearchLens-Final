@@ -1,0 +1,2775 @@
+{
+  "answer": "In this paper, we propose to propagate affective polarity using discourse relations. [E1]\n\nOur experiments using Japanese data show that our method learns affective events effectively without manually labeled data. [E1]\n\nAs for ${\\rm Encoder}$, we compared two types of neural networks: BiGRU and BERT. [E2]\n\nFinally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. [E3]\n\nFinally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. [E4]\n\nWe train BERT for 10 epochs (with a batch size of 8), optimize with entropy loss, and report F1-micro on the test set. [E5]\n\nPrecision is mostly higher than recall. [E6]\n\nIn this paper, we present a question answering based clinical text structuring (QA-CTS) task to unify different specific tasks and make dataset shareable. [E7]\n\nTraditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation. [E7]\n\nThe main motivation of introducing pre-trained language model is to solve the shortage of labeled data and polysemy problem. [E8]\n\nEvidence not found for: 1909.00694 / metrics; 1909.00694 / reported_results; 1908.06606 / metrics; 1908.06606 / reported_results.",
+  "answer_body": "In this paper, we propose to propagate affective polarity using discourse relations.\nOur experiments using Japanese data show that our method learns affective events effectively without manually labeled data.\nAs for ${\\rm Encoder}$, we compared two types of neural networks: BiGRU and BERT.\nFinally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.\nWe train BERT for 10 epochs (with a batch size of 8), optimize with entropy loss, and report F1-micro on the test set.\nPrecision is mostly higher than recall.\nIn this paper, we present a question answering based clinical text structuring (QA-CTS) task to unify different specific tasks and make dataset shareable.\nTraditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation.\nThe main motivation of introducing pre-trained language model is to solve the shortage of labeled data and polysemy problem.",
+  "answer_type": "Extractive comparison",
+  "sources": {
+    "E1": {
+      "chunk_id": "1909.00694:c0000",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1909.00694:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s0:p0": "Recognizing affective events that trigger positive or negative sentiment has a wide range of natural language processing applications but remains a challenging problem mainly because the polarity of an event is not necessarily predictable from its constituent words. In this paper, we propose to propagate affective polarity using discourse relations. Our method is simple and only requires a very small seed lexicon and a large raw corpus. Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data. It also improves supervised learning results when labeled data are small."
+      },
+      "page_number": null,
+      "token_count": 109,
+      "text": "In this paper, we propose to propagate affective polarity using discourse relations.\nOur experiments using Japanese data show that our method learns affective events effectively without manually labeled data.",
+      "score": 0.023431077007399288,
+      "dense_score": -0.027528762817382812,
+      "bm25_score": 1.698356608347178,
+      "method": "hybrid",
+      "quotes": [
+        "In this paper, we propose to propagate affective polarity using discourse relations.",
+        "Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data."
+      ]
+    },
+    "E2": {
+      "chunk_id": "1909.00694:c0019",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Experiments ::: Model Configurations",
+      "paragraph_ids": [
+        "1909.00694:s14:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s14:p0": "As for ${\\rm Encoder}$, we compared two types of neural networks: BiGRU and BERT. GRU BIBREF16 is a recurrent neural network sequence encoder. BiGRU reads an input sequence forward and backward and the output is the concatenation of the final forward and backward hidden states.",
+        "1909.00694:s14:p1": "BERT BIBREF17 is a pre-trained multi-layer bidirectional Transformer BIBREF18 encoder. Its output is the final hidden state corresponding to the special classification tag ([CLS]). For the details of ${\\rm Encoder}$, see Sections SECREF30.",
+        "1909.00694:s14:p2": "We trained the model with the following four combinations of the datasets: AL, AL+CA+CO (two proposed models), ACP (supervised), and ACP+AL+CA+CO (semi-supervised). The corresponding objective functions were: $\\mathcal {L}_{\\rm AL}$, $\\mathcal {L}_{\\rm AL} + \\mathcal {L}_{\\rm CA} + \\mathcal {L}_{\\rm CO}$, $\\mathcal {L}_{\\rm ACP}$, and $\\mathcal {L}_{\\rm ACP} + \\mathcal {L}_{\\rm AL} + \\mathcal {L}_{\\rm CA} + \\mathcal {L}_{\\rm CO}$."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "As for ${\\rm Encoder}$, we compared two types of neural networks: BiGRU and BERT.",
+      "score": 0.03252247488101534,
+      "dense_score": 0.4373973309993744,
+      "bm25_score": 7.7504128099091165,
+      "method": "hybrid",
+      "quotes": [
+        "As for ${\\rm Encoder}$, we compared two types of neural networks: BiGRU and BERT."
+      ]
+    },
+    "E3": {
+      "chunk_id": "2003.07723:c0000",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "2003.07723:s0:p0"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s0:p0": "Most approaches to emotion analysis regarding social media, literature, news, and other domains focus exclusively on basic emotion categories as defined by Ekman or Plutchik. However, art (such as literature) enables engagement in a broader range of more complex and subtle emotions that have been shown to also include mixed emotional responses. We consider emotions as they are elicited in the reader, rather than what is expressed in the text or intended by the author. Thus, we conceptualize a set of aesthetic emotions that are predictive of aesthetic appreciation in the reader, and allow the annotation of multiple labels per line to capture mixed emotions within context. We evaluate this novel setting in an annotation experiment both with carefully trained experts and via crowdsourcing. Our annotation with experts leads to an acceptable agreement of kappa=.70, resulting in a consistent dataset for future large scale analysis. Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. Data and resources are available at https://github.com/tnhaider/poetry-emotion"
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+      "score": 0.0265113137453563,
+      "dense_score": 0.010541751980781555,
+      "bm25_score": 3.960802713943553,
+      "method": "hybrid",
+      "quotes": [
+        "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset."
+      ]
+    },
+    "E4": {
+      "chunk_id": "2003.07723:c0001",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "2003.07723:s0:p0"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s0:p0": "Most approaches to emotion analysis regarding social media, literature, news, and other domains focus exclusively on basic emotion categories as defined by Ekman or Plutchik. However, art (such as literature) enables engagement in a broader range of more complex and subtle emotions that have been shown to also include mixed emotional responses. We consider emotions as they are elicited in the reader, rather than what is expressed in the text or intended by the author. Thus, we conceptualize a set of aesthetic emotions that are predictive of aesthetic appreciation in the reader, and allow the annotation of multiple labels per line to capture mixed emotions within context. We evaluate this novel setting in an annotation experiment both with carefully trained experts and via crowdsourcing. Our annotation with experts leads to an acceptable agreement of kappa=.70, resulting in a consistent dataset for future large scale analysis. Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. Data and resources are available at https://github.com/tnhaider/poetry-emotion"
+      },
+      "page_number": null,
+      "token_count": 60,
+      "text": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+      "score": 0.027650648360030512,
+      "dense_score": 0.29971468448638916,
+      "bm25_score": 7.794815225945161,
+      "method": "hybrid",
+      "quotes": [
+        "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset."
+      ]
+    },
+    "E5": {
+      "chunk_id": "2003.07723:c0049",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Modeling",
+      "paragraph_ids": [
+        "2003.07723:s19:p2"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s19:p1": "We use the code and the pre-trained BERT models of Farm, provided by deepset.ai. We test the multilingual-uncased model (Multiling), the german-base-cased model (Base), the german-dbmdz-uncased model (Dbmdz), and we tune the Base model on 80k stanzas of the German Poetry Corpus DLK BIBREF30 for 2 epochs, both on token (masked words) and sequence (next line) prediction (Base$_{\\textsc {Tuned}}$).",
+        "2003.07723:s19:p2": "We split the randomized German dataset so that each label is at least 10 times in the validation set (63 instances, 113 labels), and at least 10 times in the test set (56 instances, 108 labels) and leave the rest for training (617 instances, 946 labels). We train BERT for 10 epochs (with a batch size of 8), optimize with entropy loss, and report F1-micro on the test set. See Table TABREF36 for the results.",
+        "2003.07723:s19:p3": "We find that the multilingual model cannot handle infrequent categories, i.e., Awe/Sublime, Suspense and Humor. However, increasing the dataset with English data improves the results, suggesting that the classification would largely benefit from more annotated data. The best model overall is DBMDZ (.520), showing a balanced response on both validation and test set. See Table TABREF37 for a breakdown of all emotions as predicted by the this model. Precision is mostly higher than recall. The labels Awe/Sublime, Suspense and Humor are harder to predict than the other labels."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We train BERT for 10 epochs (with a batch size of 8), optimize with entropy loss, and report F1-micro on the test set.",
+      "score": 0.032018442622950824,
+      "dense_score": 0.3901093006134033,
+      "bm25_score": 4.355817570941796,
+      "method": "hybrid",
+      "quotes": [
+        "We train BERT for 10 epochs (with a batch size of 8), optimize with entropy loss, and report F1-micro on the test set."
+      ]
+    },
+    "E6": {
+      "chunk_id": "2003.07723:c0050",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Modeling",
+      "paragraph_ids": [
+        "2003.07723:s19:p3"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s19:p2": "We split the randomized German dataset so that each label is at least 10 times in the validation set (63 instances, 113 labels), and at least 10 times in the test set (56 instances, 108 labels) and leave the rest for training (617 instances, 946 labels). We train BERT for 10 epochs (with a batch size of 8), optimize with entropy loss, and report F1-micro on the test set. See Table TABREF36 for the results.",
+        "2003.07723:s19:p3": "We find that the multilingual model cannot handle infrequent categories, i.e., Awe/Sublime, Suspense and Humor. However, increasing the dataset with English data improves the results, suggesting that the classification would largely benefit from more annotated data. The best model overall is DBMDZ (.520), showing a balanced response on both validation and test set. See Table TABREF37 for a breakdown of all emotions as predicted by the this model. Precision is mostly higher than recall. The labels Awe/Sublime, Suspense and Humor are harder to predict than the other labels.",
+        "2003.07723:s19:p4": "The BASE and BASE$_{\\textsc {TUNED}}$ models perform slightly worse than DBMDZ. The effect of tuning of the BASE model is questionable, probably because of the restricted vocabulary (30k). We found that tuning on poetry does not show obvious improvements. Lastly, we find that models that were trained on lines (instead of stanzas) do not achieve the same F1 (~.42 for the German models)."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Precision is mostly higher than recall.",
+      "score": 0.02928692699490662,
+      "dense_score": 0.35245460271835327,
+      "bm25_score": 4.8336203895558345,
+      "method": "hybrid",
+      "quotes": [
+        "Precision is mostly higher than recall."
+      ]
+    },
+    "E7": {
+      "chunk_id": "1908.06606:c0000",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1908.06606:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s0:p0": "Clinical text structuring is a critical and fundamental task for clinical research. Traditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation. In this paper, we present a question answering based clinical text structuring (QA-CTS) task to unify different specific tasks and make dataset shareable. A novel model that aims to introduce domain-specific features (e.g., clinical named entity information) into pre-trained language model is also proposed for QA-CTS task. Experimental results on Chinese pathology reports collected from Ruijing Hospital demonstrate our presented QA-CTS task is very effective to improve the performance on specific tasks. Our proposed model also competes favorably with strong baseline models in specific tasks."
+      },
+      "page_number": null,
+      "token_count": 166,
+      "text": "In this paper, we present a question answering based clinical text structuring (QA-CTS) task to unify different specific tasks and make dataset shareable.\nTraditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation.",
+      "score": 0.028850145288501453,
+      "dense_score": 0.16895484924316406,
+      "bm25_score": 5.566413064203525,
+      "method": "hybrid",
+      "quotes": [
+        "In this paper, we present a question answering based clinical text structuring (QA-CTS) task to unify different specific tasks and make dataset shareable.",
+        "Traditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation."
+      ]
+    },
+    "E8": {
+      "chunk_id": "1908.06606:c0010",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Related Work ::: Pre-trained Language Model",
+      "paragraph_ids": [
+        "1908.06606:s3:p1"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s3:p0": "Recently, some works focused on pre-trained language representation models to capture language information from text and then utilizing the information to improve the performance of specific natural language processing tasks BIBREF24, BIBREF25, BIBREF26, BIBREF27 which makes language model a shared model to all natural language processing tasks. Radford et al. BIBREF24 proposed a framework for fine-tuning pre-trained language model. Peters et al. BIBREF25 proposed ELMo which concatenates forward and backward language models in a shallow manner. Devlin et al. BIBREF26 used bidirectional Transformers to model deep interactions between the two directions. Yang et al. BIBREF27 replaced the fixed forward or backward factorization order with all possible permutations of the factorization order and avoided using the [MASK] tag which causes pretrain-finetune discrepancy that BERT is subject to.",
+        "1908.06606:s3:p1": "The main motivation of introducing pre-trained language model is to solve the shortage of labeled data and polysemy problem. Although polysemy problem is not a common phenomenon in biomedical domain, shortage of labeled data is always a non-trivial problem. Lee et al. BIBREF28 applied BERT on large-scale biomedical unannotated data and achieved improvement on biomedical named entity recognition, relation extraction and question answering. Kim et al. BIBREF29 adapted BioBERT into multi-type named entity recognition and discovered new entities. Both of them demonstrates the usefulness of introducing pre-trained language model into biomedical domain."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "The main motivation of introducing pre-trained language model is to solve the shortage of labeled data and polysemy problem.",
+      "score": 0.03278688524590164,
+      "dense_score": 0.47623977065086365,
+      "bm25_score": 12.717850982434431,
+      "method": "hybrid",
+      "quotes": [
+        "The main motivation of introducing pre-trained language model is to solve the shortage of labeled data and polysemy problem."
+      ]
+    }
+  },
+  "raw_answer": "[E1] Minimally Supervised Learning of Affective Events Using Discourse Relations: In this paper, we propose to propagate affective polarity using discourse relations.\n[E2] Minimally Supervised Learning of Affective Events Using Discourse Relations: As for ${\\rm Encoder}$, we compared two types of neural networks: BiGRU and BERT.\n[E3] PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Extractive comparison",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6",
+      "E7",
+      "E8"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "1909.00694:c0019",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Experiments ::: Model Configurations",
+      "paragraph_ids": [
+        "1909.00694:s14:p0",
+        "1909.00694:s14:p1",
+        "1909.00694:s14:p2"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s14:p0": "As for ${\\rm Encoder}$, we compared two types of neural networks: BiGRU and BERT. GRU BIBREF16 is a recurrent neural network sequence encoder. BiGRU reads an input sequence forward and backward and the output is the concatenation of the final forward and backward hidden states.",
+        "1909.00694:s14:p1": "BERT BIBREF17 is a pre-trained multi-layer bidirectional Transformer BIBREF18 encoder. Its output is the final hidden state corresponding to the special classification tag ([CLS]). For the details of ${\\rm Encoder}$, see Sections SECREF30.",
+        "1909.00694:s14:p2": "We trained the model with the following four combinations of the datasets: AL, AL+CA+CO (two proposed models), ACP (supervised), and ACP+AL+CA+CO (semi-supervised). The corresponding objective functions were: $\\mathcal {L}_{\\rm AL}$, $\\mathcal {L}_{\\rm AL} + \\mathcal {L}_{\\rm CA} + \\mathcal {L}_{\\rm CO}$, $\\mathcal {L}_{\\rm ACP}$, and $\\mathcal {L}_{\\rm ACP} + \\mathcal {L}_{\\rm AL} + \\mathcal {L}_{\\rm CA} + \\mathcal {L}_{\\rm CO}$."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "As for ${\\rm Encoder}$, we compared two types of neural networks: BiGRU and BERT. GRU BIBREF16 is a recurrent neural network sequence encoder. BiGRU reads an input sequence forward and backward and the output is the concatenation of the final forward and backward hidden states.\n\nBERT BIBREF17 is a pre-trained multi-layer bidirectional Transformer BIBREF18 encoder. Its output is the final hidden state corresponding to the special classification tag ([CLS]). For the details of ${\\rm Encoder}$, see Sections SECREF30.\n\nWe trained the model with the following four combinations of the datasets: AL, AL+CA+CO (two proposed models), ACP (supervised), and ACP+AL+CA+CO (semi-supervised). The corresponding objective functions were: $\\mathcal {L}_{\\rm AL}$, $\\mathcal {L}_{\\rm AL} + \\mathcal",
+      "score": 0.03252247488101534,
+      "dense_score": 0.4373973309993744,
+      "bm25_score": 7.7504128099091165,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0023",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Experiments ::: Results and Discussion",
+      "paragraph_ids": [
+        "1909.00694:s15:p6",
+        "1909.00694:s15:p7",
+        "1909.00694:s15:p8",
+        "1909.00694:s15:p9",
+        "1909.00694:s15:p10"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s15:p6": "As the CA and CO pairs were equal in size (Table TABREF16), $\\lambda _{\\rm CA}$ and $\\lambda _{\\rm CO}$ were comparable values. $\\lambda _{\\rm CA}$ was about one-third of $\\lambda _{\\rm CO}$, and this indicated that the CA pairs were noisier than the CO pairs. A major type of CA pairs that violates our assumption was in the form of “$\\textit {problem}_{\\text{negative}}$ causes $\\textit {solution}_{\\text{positive}}$”:",
+        "1909.00694:s15:p7": ". (悪いところがある, よくなるように努力する)",
+        "1909.00694:s15:p8": "(there is a bad point, [I] try to improve [it])",
+        "1909.00694:s15:p9": "The polarities of the two events were reversed in spite of the Cause relation, and this lowered the value of $\\lambda _{\\rm CA}$.",
+        "1909.00694:s15:p10": "Some examples of model outputs are shown in Table TABREF26. The first two examples suggest that our model successfully learned negation without explicit supervision. Similarly, the next two examples differ only in voice but the model correctly recognized that they had opposite polarities. The last two examples share the predicate “落とす\" (drop) and only the objects are different. The second event “肩を落とす\" (lit. drop one's shoulders) is an idiom that expresses a disappointed feeling. The examples demonstrate that our model correctly learned non-compositional expressions."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "about one-third of $\\lambda _{\\rm CO}$, and this indicated that the CA pairs were noisier than the CO pairs. A major type of CA pairs that violates our assumption was in the form of “$\\textit {problem}_{\\text{negative}}$ causes $\\textit {solution}_{\\text{positive}}$”:\n\n. (悪いところがある, よくなるように努力する)\n\n(there is a bad point, [I] try to improve [it])\n\nThe polarities of the two events were reversed in spite of the Cause relation, and this lowered the value of $\\lambda _{\\rm CA}$.\n\nSome examples of model outputs are shown in Table TABREF26. The first two examples suggest that our model successfully learned negation without explicit supervision. Similarly, the next two examples differ only in voice but the model correctly recognized that they had opposite polarities. The last two examples share the predicate “落と",
+      "score": 0.027071520029266508,
+      "dense_score": 0.17360380291938782,
+      "bm25_score": 8.96527868806155,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0015",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Experiments ::: Dataset ::: AL, CA, and CO",
+      "paragraph_ids": [
+        "1909.00694:s12:p0",
+        "1909.00694:s12:p1",
+        "1909.00694:s12:p2",
+        "1909.00694:s12:p3"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s12:p0": "As a raw corpus, we used a Japanese web corpus that was compiled through the procedures proposed by BIBREF13. To extract event pairs tagged with discourse relations, we used the Japanese dependency parser KNP and in-house postprocessing scripts BIBREF14. KNP used hand-written rules to segment each sentence into what we conventionally called clauses (mostly consecutive text chunks), each of which contained one main predicate. KNP also identified the discourse relations of event pairs if explicit discourse connectives BIBREF4 such as “ので” (because) and “のに” (in spite of) were present. We treated Cause/Reason (原因・理由) and Condition (条件) in the original tagset BIBREF15 as Cause and Concession (逆接) as Concession, respectively. Here is an example of event pair extraction.",
+        "1909.00694:s12:p1": ". 重大な失敗を犯したので、仕事をクビになった。",
+        "1909.00694:s12:p2": "Because [I] made a serious mistake, [I] got fired.",
+        "1909.00694:s12:p3": "From this sentence, we extracted the event pair of “重大な失敗を犯す” ([I] make a serious mistake) and “仕事をクビになる” ([I] get fired), and tagged it with Cause."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "As a raw corpus, we used a Japanese web corpus that was compiled through the procedures proposed by BIBREF13. To extract event pairs tagged with discourse relations, we used the Japanese dependency parser KNP and in-house postprocessing scripts BIBREF14. KNP used hand-written rules to segment each sentence into what we conventionally called clauses (mostly consecutive text chunks), each of which contained one main predicate. KNP also identified the discourse relations of event pairs if explicit discourse connectives BIBREF4 such as “ので” (because) and “のに” (in spite of) were present. We treated Cause/Reason (原因・理由) and Condition (条件) in the original tagset BIBREF15 as Cause and Concession (逆接) as Concession, respectively. Here is an example of event pair extraction.\n\n. 重大な失敗を犯したので、仕事をクビになった。\n\nBecause [I] made a serious mistake, [I] got fired.\n\nFrom this",
+      "score": 0.029906956136464335,
+      "dense_score": 0.2645108997821808,
+      "bm25_score": 8.578466070310588,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0007",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Related Work",
+      "paragraph_ids": [
+        "1909.00694:s2:p3"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s2:p3": "Some previous studies made use of document structure to understand the sentiment. BIBREF11 proposed a sentiment-specific pre-training strategy using unlabeled dialog data (tweet-reply pairs). BIBREF12 proposed a method of building a polarity-tagged corpus (ACP Corpus). They automatically gathered sentences that had positive or negative opinions utilizing HTML layout structures in addition to linguistic patterns. Our method depends only on raw texts and thus has wider applicability."
+      },
+      "page_number": null,
+      "token_count": 53,
+      "text": "12 proposed a method of building a polarity-tagged corpus (ACP Corpus). They automatically gathered sentences that had positive or negative opinions utilizing HTML layout structures in addition to linguistic patterns. Our method depends only on raw texts and thus has wider applicability.",
+      "score": 0.029083245521601686,
+      "dense_score": 0.09062869101762772,
+      "bm25_score": 3.5269253344860045,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0000",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1909.00694:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s0:p0": "Recognizing affective events that trigger positive or negative sentiment has a wide range of natural language processing applications but remains a challenging problem mainly because the polarity of an event is not necessarily predictable from its constituent words. In this paper, we propose to propagate affective polarity using discourse relations. Our method is simple and only requires a very small seed lexicon and a large raw corpus. Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data. It also improves supervised learning results when labeled data are small."
+      },
+      "page_number": null,
+      "token_count": 109,
+      "text": "Recognizing affective events that trigger positive or negative sentiment has a wide range of natural language processing applications but remains a challenging problem mainly because the polarity of an event is not necessarily predictable from its constituent words. In this paper, we propose to propagate affective polarity using discourse relations. Our method is simple and only requires a very small seed lexicon and a large raw corpus. Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data. It also improves supervised learning results when labeled data are small.",
+      "score": 0.02513105149552883,
+      "dense_score": 0.023836638778448105,
+      "bm25_score": 7.968212643295621,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0032",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.00694:caption1"
+      ],
+      "paragraph_texts": {
+        "1909.00694:caption1": "Table 1: Statistics of the AL, CA, and CO datasets."
+      },
+      "page_number": null,
+      "token_count": 16,
+      "text": "Table 1: Statistics of the AL, CA, and CO datasets.",
+      "score": 0.02815814850530376,
+      "dense_score": 0.33912330865859985,
+      "bm25_score": 5.049109395534108,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0017",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Experiments ::: Dataset ::: ACP (ACP Corpus)",
+      "paragraph_ids": [
+        "1909.00694:s13:p0",
+        "1909.00694:s13:p1",
+        "1909.00694:s13:p2",
+        "1909.00694:s13:p3",
+        "1909.00694:s13:p4",
+        "1909.00694:s13:p5",
+        "1909.00694:s13:p6",
+        "1909.00694:s13:p8",
+        "1909.00694:s13:p9"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s13:p0": "We used the latest version of the ACP Corpus BIBREF12 for evaluation. It was used for (semi-)supervised training as well. Extracted from Japanese websites using HTML layouts and linguistic patterns, the dataset covered various genres. For example, the following two sentences were labeled positive and negative, respectively:",
+        "1909.00694:s13:p1": ". 作業が楽だ。",
+        "1909.00694:s13:p2": "The work is easy.",
+        "1909.00694:s13:p3": ". 駐車場がない。",
+        "1909.00694:s13:p4": "There is no parking lot.",
+        "1909.00694:s13:p5": "Although the ACP corpus was originally constructed in the context of sentiment analysis, we found that it could roughly be regarded as a collection of affective events. We parsed each sentence and extracted the last clause in it. The train/dev/test split of the data is shown in Table TABREF19.",
+        "1909.00694:s13:p6": "The objective function for supervised training is:",
+        "1909.00694:s13:p8": "where $v_i$ is the $i$-th event, $R_i$ is the reference score of $v_i$, and $N_{\\rm ACP}$ is the number of the events of the ACP Corpus.",
+        "1909.00694:s13:p9": "To optimize the hyperparameters, we used the dev set of the ACP Corpus. For the evaluation, we used the test set of the ACP Corpus. The model output was classified as positive if $p(x) > 0$ and negative if $p(x) \\le 0$."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We used the latest version of the ACP Corpus BIBREF12 for evaluation. It was used for (semi-)supervised training as well. Extracted from Japanese websites using HTML layouts and linguistic patterns, the dataset covered various genres. For example, the following two sentences were labeled positive and negative, respectively:\n\n. 作業が楽だ。\n\nThe work is easy.\n\n. 駐車場がない。\n\nThere is no parking lot.\n\nAlthough the ACP corpus was originally constructed in the context of sentiment analysis, we found that it could roughly be regarded as a collection of affective events. We parsed each sentence and extracted the last clause in it. The train/dev/test split of the data is shown in Table TABREF19.\n\nThe objective function for supervised training is:\n\nwhere $v_i$ is the $i$-th event, $R_i$ is the reference score of $v_i$, and $N_{\\rm ACP}$ is the number of the events of the ACP Corpus.\n\nTo optimize the",
+      "score": 0.030834914611005692,
+      "dense_score": 0.23801611363887787,
+      "bm25_score": 12.987501911838702,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0021",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Experiments ::: Results and Discussion",
+      "paragraph_ids": [
+        "1909.00694:s15:p1",
+        "1909.00694:s15:p2",
+        "1909.00694:s15:p3",
+        "1909.00694:s15:p4"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s15:p1": "Table TABREF23 shows accuracy. As the Random baseline suggests, positive and negative labels were distributed evenly. The Random+Seed baseline made use of the seed lexicon and output the corresponding label (or the reverse of it for negation) if the event's predicate is in the seed lexicon. We can see that the seed lexicon itself had practically no impact on prediction.",
+        "1909.00694:s15:p2": "The models in the top block performed considerably better than the random baselines. The performance gaps with their (semi-)supervised counterparts, shown in the middle block, were less than 7%. This demonstrates the effectiveness of discourse relation-based label propagation.",
+        "1909.00694:s15:p3": "Comparing the model variants, we obtained the highest score with the BiGRU encoder trained with the AL+CA+CO dataset. BERT was competitive but its performance went down if CA and CO were used in addition to AL. We conjecture that BERT was more sensitive to noises found more frequently in CA and CO.",
+        "1909.00694:s15:p4": "Contrary to our expectations, supervised models (ACP) outperformed semi-supervised models (ACP+AL+CA+CO). This suggests that the training set of 0.6 million events is sufficiently large for training the models. For comparison, we trained the models with a subset (6,000 events) of the ACP dataset. As the results shown in Table TABREF24 demonstrate, our method is effective when labeled data are small."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Table TABREF23 shows accuracy. As the Random baseline suggests, positive and negative labels were distributed evenly. The Random+Seed baseline made use of the seed lexicon and output the corresponding label (or the reverse of it for negation) if the event's predicate is in the seed lexicon. We can see that the seed lexicon itself had practically no impact on prediction.\n\nThe models in the top block performed considerably better than the random baselines. The performance gaps with their (semi-)supervised counterparts, shown in the middle block, were less than 7%. This demonstrates the effectiveness of discourse relation-based label propagation.\n\nComparing the model variants, we obtained the highest score with the BiGRU encoder trained with the AL+CA+CO dataset. BERT was competitive but its performance went down if CA and CO were used in addition to AL. We conjecture that BERT was more sensitive to noises found more frequently in CA and CO.\n\nContrary to our expectations, supervised models (ACP) outperformed semi-supervised models (ACP+AL+CA+",
+      "score": 0.029273504273504274,
+      "dense_score": 0.19142578542232513,
+      "bm25_score": 10.988625253519881,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0008",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Proposed Method ::: Polarity Function",
+      "paragraph_ids": [
+        "1909.00694:s4:p1",
+        "1909.00694:s4:p2"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s4:p1": "Our goal is to learn the polarity function $p(x)$, which predicts the sentiment polarity score of an event $x$. We approximate $p(x)$ by a neural network with the following form:",
+        "1909.00694:s4:p2": "${\\rm Encoder}$ outputs a vector representation of the event $x$. ${\\rm Linear}$ is a fully-connected layer and transforms the representation into a scalar. ${\\rm tanh}$ is the hyperbolic tangent and transforms the scalar into a score ranging from $-1$ to 1. In Section SECREF21, we consider two specific implementations of ${\\rm Encoder}$."
+      },
+      "page_number": null,
+      "token_count": 143,
+      "text": "Our goal is to learn the polarity function $p(x)$, which predicts the sentiment polarity score of an event $x$. We approximate $p(x)$ by a neural network with the following form:\n\n${\\rm Encoder}$ outputs a vector representation of the event $x$. ${\\rm Linear}$ is a fully-connected layer and transforms the representation into a scalar. ${\\rm tanh}$ is the hyperbolic tangent and transforms the scalar into a score ranging from $-1$ to 1. In Section SECREF21, we consider two specific implementations of ${\\rm Encoder}$.",
+      "score": 0.029631255487269532,
+      "dense_score": 0.23025083541870117,
+      "bm25_score": 4.855586185492484,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0030",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Appendices ::: Settings of Encoder ::: BERT",
+      "paragraph_ids": [
+        "1909.00694:s21:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s21:p0": "We used a Japanese BERT model pretrained with Japanese Wikipedia. The input sentences were segmented into words by Juman++, and words were broken into subwords by applying BPE BIBREF20. The vocabulary size was 32,000. The maximum length of an input sequence was 128. The number of hidden layers was 12. The dimension of hidden units was 768. The number of self-attention heads was 12. The optimizer was Adam BIBREF19. The mini-batch size was 32. We ran 1 epoch."
+      },
+      "page_number": null,
+      "token_count": 112,
+      "text": "We used a Japanese BERT model pretrained with Japanese Wikipedia. The input sentences were segmented into words by Juman++, and words were broken into subwords by applying BPE BIBREF20. The vocabulary size was 32,000. The maximum length of an input sequence was 128. The number of hidden layers was 12. The dimension of hidden units was 768. The number of self-attention heads was 12. The optimizer was Adam BIBREF19. The mini-batch size was 32. We ran 1 epoch.",
+      "score": 0.02821939586645469,
+      "dense_score": 0.18634507060050964,
+      "bm25_score": 9.852567887517038,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0003",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1909.00694:s1:p2",
+        "1909.00694:s1:p3"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s1:p2": "In this paper, we propose a simple and effective method for learning affective events that only requires a very small seed lexicon and a large raw corpus. As illustrated in Figure FIGREF1, our key idea is that we can exploit discourse relations BIBREF4 to efficiently propagate polarity from seed predicates that directly report one's emotions (e.g., “to be glad” is positive). Suppose that events $x_1$ are $x_2$ are in the discourse relation of Cause (i.e., $x_1$ causes $x_2$). If the seed lexicon suggests $x_2$ is positive, $x_1$ is also likely to be positive because it triggers the positive emotion. The fact that $x_2$ is known to be negative indicates the negative polarity of $x_1$. Similarly, if $x_1$ and $x_2$ are in the discourse relation of Concession (i.e., $x_2$ in spite of $x_1$), the reverse of $x_2$'s polarity can be propagated to $x_1$. Even if $x_2$'s polarity is not known in advance, we can exploit the tendency of $x_1$ and $x_2$ to be of the same polarity (for Cause) or of the reverse polarity (for Concession) although the heuristic is not exempt from counterexamples. We transform this idea into objective functions and train neural network models that predict the polarity of a given event.",
+        "1909.00694:s1:p3": "We trained the models using a Japanese web corpus. Given the minimum amount of supervision, they performed well. In addition, the combination of annotated and unannotated data yielded a gain over a purely supervised baseline when labeled data were small."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "The fact that $x_2$ is known to be negative indicates the negative polarity of $x_1$. Similarly, if $x_1$ and $x_2$ are in the discourse relation of Concession (i.e., $x_2$ in spite of $x_1$), the reverse of $x_2$'s polarity can be propagated to $x_1$. Even if $x_2$'s polarity is not known in advance, we can exploit the tendency of $x_1$ and $x_2$ to be of the same polarity (for Cause) or of the reverse polarity (for Concession) although the heuristic is not exempt from counterexamples. We transform this idea into objective functions and train neural network models that predict the polarity of a given event.\n\nWe trained the models using a Japanese web corpus. Given the minimum amount of supervision, they performed well. In addition, the combination of annotated and unannotated data yielded a",
+      "score": 0.03007688828584351,
+      "dense_score": 0.33512812852859497,
+      "bm25_score": 4.9921835324748525,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0018",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Experiments ::: Dataset ::: ACP (ACP Corpus)",
+      "paragraph_ids": [
+        "1909.00694:s13:p8",
+        "1909.00694:s13:p9"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s13:p8": "where $v_i$ is the $i$-th event, $R_i$ is the reference score of $v_i$, and $N_{\\rm ACP}$ is the number of the events of the ACP Corpus.",
+        "1909.00694:s13:p9": "To optimize the hyperparameters, we used the dev set of the ACP Corpus. For the evaluation, we used the test set of the ACP Corpus. The model output was classified as positive if $p(x) > 0$ and negative if $p(x) \\le 0$."
+      },
+      "page_number": null,
+      "token_count": 100,
+      "text": "$ is the reference score of $v_i$, and $N_{\\rm ACP}$ is the number of the events of the ACP Corpus.\n\nTo optimize the hyperparameters, we used the dev set of the ACP Corpus. For the evaluation, we used the test set of the ACP Corpus. The model output was classified as positive if $p(x) > 0$ and negative if $p(x) \\le 0$.",
+      "score": 0.028205128205128206,
+      "dense_score": 0.23610079288482666,
+      "bm25_score": 6.0832287055930045,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0013",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Proposed Method ::: Loss Functions",
+      "paragraph_ids": [
+        "1909.00694:s9:p0",
+        "1909.00694:s9:p1",
+        "1909.00694:s9:p2",
+        "1909.00694:s9:p3",
+        "1909.00694:s9:p4"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s9:p0": "Using AL, CA, and CO data, we optimize the parameters of the polarity function $p(x)$. We define a loss function for each of the three types of event pairs and sum up the multiple loss functions.",
+        "1909.00694:s9:p1": "We use mean squared error to construct loss functions. For the AL data, the loss function is defined as:",
+        "1909.00694:s9:p2": "where $x_{i1}$ and $x_{i2}$ are the $i$-th pair of the AL data. $r_{i1}$ and $r_{i2}$ are the automatically-assigned scores of $x_{i1}$ and $x_{i2}$, respectively. $N_{\\rm AL}$ is the total number of AL pairs, and $\\lambda _{\\rm AL}$ is a hyperparameter.",
+        "1909.00694:s9:p3": "For the CA data, the loss function is defined as:",
+        "1909.00694:s9:p4": "$y_{i1}$ and $y_{i2}$ are the $i$-th pair of the CA pairs. $N_{\\rm CA}$ is the total number of CA pairs. $\\lambda _{\\rm CA}$ and $\\mu $ are hyperparameters. The first term makes the scores of the two events closer while the second term prevents the scores from shrinking to zero."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Using AL, CA, and CO data, we optimize the parameters of the polarity function $p(x)$. We define a loss function for each of the three types of event pairs and sum up the multiple loss functions.\n\nWe use mean squared error to construct loss functions. For the AL data, the loss function is defined as:\n\nwhere $x_{i1}$ and $x_{i2}$ are the $i$-th pair of the AL data. $r_{i1}$ and $r_{i2}$ are the automatically-assigned scores of $x_{i1}$ and $x_{i2}$, respectively. $N_{\\rm AL}$ is the total number of AL pairs, and $\\lambda _{\\rm AL}$ is a hyperparameter.\n\nFor the CA data, the loss function is defined as:\n\n$y_{i1}$ and $y_{i2}$ are the $i$-th pair of the CA",
+      "score": 0.03036576949620428,
+      "dense_score": 0.19902794063091278,
+      "bm25_score": 10.767610265164052,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0036",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.00694:caption5"
+      ],
+      "paragraph_texts": {
+        "1909.00694:caption5": "Table 4: Results for small labeled training data. Given the performance with the full dataset, we show BERT trained only with the AL data."
+      },
+      "page_number": null,
+      "token_count": 29,
+      "text": "Table 4: Results for small labeled training data. Given the performance with the full dataset, we show BERT trained only with the AL data.",
+      "score": 0.029437229437229435,
+      "dense_score": 0.2336426079273224,
+      "bm25_score": 7.423029351530139,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0009",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Proposed Method ::: Discourse Relation-Based Event Pairs",
+      "paragraph_ids": [
+        "1909.00694:s5:p0",
+        "1909.00694:s5:p1"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s5:p0": "Our method requires a very small seed lexicon and a large raw corpus. We assume that we can automatically extract discourse-tagged event pairs, $(x_{i1}, x_{i2})$ ($i=1, \\cdots $) from the raw corpus. We refer to $x_{i1}$ and $x_{i2}$ as former and latter events, respectively. As shown in Figure FIGREF1, we limit our scope to two discourse relations: Cause and Concession.",
+        "1909.00694:s5:p1": "The seed lexicon consists of positive and negative predicates. If the predicate of an extracted event is in the seed lexicon and does not involve complex phenomena like negation, we assign the corresponding polarity score ($+1$ for positive events and $-1$ for negative events) to the event. We expect the model to automatically learn complex phenomena through label propagation. Based on the availability of scores and the types of discourse relations, we classify the extracted event pairs into the following three types."
+      },
+      "page_number": null,
+      "token_count": 214,
+      "text": "Our method requires a very small seed lexicon and a large raw corpus. We assume that we can automatically extract discourse-tagged event pairs, $(x_{i1}, x_{i2})$ ($i=1, \\cdots $) from the raw corpus. We refer to $x_{i1}$ and $x_{i2}$ as former and latter events, respectively. As shown in Figure FIGREF1, we limit our scope to two discourse relations: Cause and Concession.\n\nThe seed lexicon consists of positive and negative predicates. If the predicate of an extracted event is in the seed lexicon and does not involve complex phenomena like negation, we assign the corresponding polarity score ($+1$ for positive events and $-1$ for negative events) to the event. We expect the model to automatically learn complex phenomena through label propagation. Based on the availability of scores and the types of discourse relations, we classify the extracted event pairs into the following three types.",
+      "score": 0.028021349599695006,
+      "dense_score": 0.09836563467979431,
+      "bm25_score": 10.961487203200225,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0035",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.00694:caption4"
+      ],
+      "paragraph_texts": {
+        "1909.00694:caption4": "Table 3: Performance of various models on the ACP test set."
+      },
+      "page_number": null,
+      "token_count": 14,
+      "text": "Table 3: Performance of various models on the ACP test set.",
+      "score": 0.026702720973466286,
+      "dense_score": 0.3494257926940918,
+      "bm25_score": 1.6701630957061253,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0034",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.00694:caption3"
+      ],
+      "paragraph_texts": {
+        "1909.00694:caption3": "Table 5: Examples of polarity scores predicted by the BiGRU model trained with AL+CA+CO."
+      },
+      "page_number": null,
+      "token_count": 22,
+      "text": "Table 5: Examples of polarity scores predicted by the BiGRU model trained with AL+CA+CO.",
+      "score": 0.028814262023217248,
+      "dense_score": 0.23144397139549255,
+      "bm25_score": 7.093265591807191,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0014",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Proposed Method ::: Loss Functions",
+      "paragraph_ids": [
+        "1909.00694:s9:p3",
+        "1909.00694:s9:p4",
+        "1909.00694:s9:p5",
+        "1909.00694:s9:p6"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s9:p3": "For the CA data, the loss function is defined as:",
+        "1909.00694:s9:p4": "$y_{i1}$ and $y_{i2}$ are the $i$-th pair of the CA pairs. $N_{\\rm CA}$ is the total number of CA pairs. $\\lambda _{\\rm CA}$ and $\\mu $ are hyperparameters. The first term makes the scores of the two events closer while the second term prevents the scores from shrinking to zero.",
+        "1909.00694:s9:p5": "The loss function for the CO data is defined analogously:",
+        "1909.00694:s9:p6": "The difference is that the first term makes the scores of the two events distant from each other."
+      },
+      "page_number": null,
+      "token_count": 134,
+      "text": "For the CA data, the loss function is defined as:\n\n$y_{i1}$ and $y_{i2}$ are the $i$-th pair of the CA pairs. $N_{\\rm CA}$ is the total number of CA pairs. $\\lambda _{\\rm CA}$ and $\\mu $ are hyperparameters. The first term makes the scores of the two events closer while the second term prevents the scores from shrinking to zero.\n\nThe loss function for the CO data is defined analogously:\n\nThe difference is that the first term makes the scores of the two events distant from each other.",
+      "score": 0.027884615384615386,
+      "dense_score": 0.13287964463233948,
+      "bm25_score": 9.171361310879114,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0010",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Proposed Method ::: Discourse Relation-Based Event Pairs ::: AL (Automatically Labeled Pairs)",
+      "paragraph_ids": [
+        "1909.00694:s6:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s6:p0": "The seed lexicon matches (1) the latter event but (2) not the former event, and (3) their discourse relation type is Cause or Concession. If the discourse relation type is Cause, the former event is given the same score as the latter. Likewise, if the discourse relation type is Concession, the former event is given the opposite of the latter's score. They are used as reference scores during training."
+      },
+      "page_number": null,
+      "token_count": 86,
+      "text": "The seed lexicon matches (1) the latter event but (2) not the former event, and (3) their discourse relation type is Cause or Concession. If the discourse relation type is Cause, the former event is given the same score as the latter. Likewise, if the discourse relation type is Concession, the former event is given the opposite of the latter's score. They are used as reference scores during training.",
+      "score": 0.029513888888888888,
+      "dense_score": 0.11079523712396622,
+      "bm25_score": 4.435795692736431,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0016",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Experiments ::: Dataset ::: AL, CA, and CO",
+      "paragraph_ids": [
+        "1909.00694:s12:p1",
+        "1909.00694:s12:p2",
+        "1909.00694:s12:p3",
+        "1909.00694:s12:p4"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s12:p1": ". 重大な失敗を犯したので、仕事をクビになった。",
+        "1909.00694:s12:p2": "Because [I] made a serious mistake, [I] got fired.",
+        "1909.00694:s12:p3": "From this sentence, we extracted the event pair of “重大な失敗を犯す” ([I] make a serious mistake) and “仕事をクビになる” ([I] get fired), and tagged it with Cause.",
+        "1909.00694:s12:p4": "We constructed our seed lexicon consisting of 15 positive words and 15 negative words, as shown in Section SECREF27. From the corpus of about 100 million sentences, we obtained 1.4 millions event pairs for AL, 41 millions for CA, and 6 millions for CO. We randomly selected subsets of AL event pairs such that positive and negative latter events were equal in size. We also sampled event pairs for each of CA and CO such that it was five times larger than AL. The results are shown in Table TABREF16."
+      },
+      "page_number": null,
+      "token_count": 201,
+      "text": ". 重大な失敗を犯したので、仕事をクビになった。\n\nBecause [I] made a serious mistake, [I] got fired.\n\nFrom this sentence, we extracted the event pair of “重大な失敗を犯す” ([I] make a serious mistake) and “仕事をクビになる” ([I] get fired), and tagged it with Cause.\n\nWe constructed our seed lexicon consisting of 15 positive words and 15 negative words, as shown in Section SECREF27. From the corpus of about 100 million sentences, we obtained 1.4 millions event pairs for AL, 41 millions for CA, and 6 millions for CO. We randomly selected subsets of AL event pairs such that positive and negative latter events were equal in size. We also sampled event pairs for each of CA and CO such that it was five times larger than AL. The results are shown in Table TABREF16.",
+      "score": 0.029437229437229435,
+      "dense_score": 0.19142286479473114,
+      "bm25_score": 8.940069422494272,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0022",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Experiments ::: Results and Discussion",
+      "paragraph_ids": [
+        "1909.00694:s15:p3",
+        "1909.00694:s15:p4",
+        "1909.00694:s15:p5",
+        "1909.00694:s15:p6"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s15:p3": "Comparing the model variants, we obtained the highest score with the BiGRU encoder trained with the AL+CA+CO dataset. BERT was competitive but its performance went down if CA and CO were used in addition to AL. We conjecture that BERT was more sensitive to noises found more frequently in CA and CO.",
+        "1909.00694:s15:p4": "Contrary to our expectations, supervised models (ACP) outperformed semi-supervised models (ACP+AL+CA+CO). This suggests that the training set of 0.6 million events is sufficiently large for training the models. For comparison, we trained the models with a subset (6,000 events) of the ACP dataset. As the results shown in Table TABREF24 demonstrate, our method is effective when labeled data are small.",
+        "1909.00694:s15:p5": "The result of hyperparameter optimization for the BiGRU encoder was as follows:",
+        "1909.00694:s15:p6": "As the CA and CO pairs were equal in size (Table TABREF16), $\\lambda _{\\rm CA}$ and $\\lambda _{\\rm CO}$ were comparable values. $\\lambda _{\\rm CA}$ was about one-third of $\\lambda _{\\rm CO}$, and this indicated that the CA pairs were noisier than the CO pairs. A major type of CA pairs that violates our assumption was in the form of “$\\textit {problem}_{\\text{negative}}$ causes $\\textit {solution}_{\\text{positive}}$”:"
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "BERT was more sensitive to noises found more frequently in CA and CO.\n\nContrary to our expectations, supervised models (ACP) outperformed semi-supervised models (ACP+AL+CA+CO). This suggests that the training set of 0.6 million events is sufficiently large for training the models. For comparison, we trained the models with a subset (6,000 events) of the ACP dataset. As the results shown in Table TABREF24 demonstrate, our method is effective when labeled data are small.\n\nThe result of hyperparameter optimization for the BiGRU encoder was as follows:\n\nAs the CA and CO pairs were equal in size (Table TABREF16), $\\lambda _{\\rm CA}$ and $\\lambda _{\\rm CO}$ were comparable values. $\\lambda _{\\rm CA}$ was about one-third of $\\lambda _{\\rm CO}$, and this indicated that the CA pairs were noisier than the CO pairs. A major type of CA pairs that violate",
+      "score": 0.027673192771084338,
+      "dense_score": 0.12472400069236755,
+      "bm25_score": 9.190457681894314,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0007",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "2003.07723:s4:p0",
+        "2003.07723:s4:p1"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s4:p0": "Emotions are central to human experience, creativity and behavior. Models of affect and emotion, both in psychology and natural language processing, commonly operate on predefined categories, designated either by continuous scales of, e.g., Valence, Arousal and Dominance BIBREF0 or discrete emotion labels (which can also vary in intensity). Discrete sets of emotions often have been motivated by theories of basic emotions, as proposed by Ekman1992—Anger, Fear, Joy, Disgust, Surprise, Sadness—and Plutchik1991, who added Trust and Anticipation. These categories are likely to have evolved as they motivate behavior that is directly relevant for survival. However, art reception typically presupposes a situation of safety and therefore offers special opportunities to engage in a broader range of more complex and subtle emotions. These differences between real-life and art contexts have not been considered in natural language processing work so far.",
+        "2003.07723:s4:p1": "To emotionally move readers is considered a prime goal of literature since Latin antiquity BIBREF1, BIBREF2, BIBREF3. Deeply moved readers shed tears or get chills and goosebumps even in lab settings BIBREF4. In cases like these, the emotional response actually implies an aesthetic evaluation: narratives that have the capacity to move readers are evaluated as good and powerful texts for this very reason. Similarly, feelings of suspense experienced in narratives not only respond to the trajectory of the plot's content, but are also directly predictive of aesthetic liking (or disliking). Emotions that exhibit this dual capacity have been defined as “aesthetic emotions” BIBREF2. Contrary to the negativity bias of classical emotion catalogues, emotion terms used for aesthetic evaluation purposes include far more positive than negative emotions. At the same time, many overall positive aesthetic emotions encompass negative or mixed emotional ingredients BIBREF2, e.g., feelings of suspense include both hopeful and fearful anticipations."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Emotions are central to human experience, creativity and behavior. Models of affect and emotion, both in psychology and natural language processing, commonly operate on predefined categories, designated either by continuous scales of, e.g., Valence, Arousal and Dominance BIBREF0 or discrete emotion labels (which can also vary in intensity). Discrete sets of emotions often have been motivated by theories of basic emotions, as proposed by Ekman1992—Anger, Fear, Joy, Disgust, Surprise, Sadness—and Plutchik1991, who added Trust and Anticipation. These categories are likely to have evolved as they motivate behavior that is directly relevant for survival. However, art reception typically presupposes a situation of safety and therefore offers special opportunities to engage in a broader range of more complex and subtle emotions. These differences between real-life and art contexts have not been considered in natural language processing work so far.\n\nTo emotionally move readers is considered a prime goal of literature since Latin antiquity BIBREF1, BIBREF2, BIBREF3.",
+      "score": 0.03009207275993712,
+      "dense_score": 0.2326897382736206,
+      "bm25_score": 5.045132231771348,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0050",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Modeling",
+      "paragraph_ids": [
+        "2003.07723:s19:p2",
+        "2003.07723:s19:p3",
+        "2003.07723:s19:p4"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s19:p2": "We split the randomized German dataset so that each label is at least 10 times in the validation set (63 instances, 113 labels), and at least 10 times in the test set (56 instances, 108 labels) and leave the rest for training (617 instances, 946 labels). We train BERT for 10 epochs (with a batch size of 8), optimize with entropy loss, and report F1-micro on the test set. See Table TABREF36 for the results.",
+        "2003.07723:s19:p3": "We find that the multilingual model cannot handle infrequent categories, i.e., Awe/Sublime, Suspense and Humor. However, increasing the dataset with English data improves the results, suggesting that the classification would largely benefit from more annotated data. The best model overall is DBMDZ (.520), showing a balanced response on both validation and test set. See Table TABREF37 for a breakdown of all emotions as predicted by the this model. Precision is mostly higher than recall. The labels Awe/Sublime, Suspense and Humor are harder to predict than the other labels.",
+        "2003.07723:s19:p4": "The BASE and BASE$_{\\textsc {TUNED}}$ models perform slightly worse than DBMDZ. The effect of tuning of the BASE model is questionable, probably because of the restricted vocabulary (30k). We found that tuning on poetry does not show obvious improvements. Lastly, we find that models that were trained on lines (instead of stanzas) do not achieve the same F1 (~.42 for the German models)."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Table TABREF36 for the results.\n\nWe find that the multilingual model cannot handle infrequent categories, i.e., Awe/Sublime, Suspense and Humor. However, increasing the dataset with English data improves the results, suggesting that the classification would largely benefit from more annotated data. The best model overall is DBMDZ (.520), showing a balanced response on both validation and test set. See Table TABREF37 for a breakdown of all emotions as predicted by the this model. Precision is mostly higher than recall. The labels Awe/Sublime, Suspense and Humor are harder to predict than the other labels.\n\nThe BASE and BASE$_{\\textsc {TUNED}}$ models perform slightly worse than DBMDZ. The effect of tuning of the BASE model is questionable, probably because of the restricted vocabulary (30k). We found that tuning on poetry does not show obvious improvements. Lastly, we find that models that were trained on lines (instead of stanzas) do not achieve the same F1 (~.42 for the",
+      "score": 0.02928692699490662,
+      "dense_score": 0.35245460271835327,
+      "bm25_score": 4.8336203895558345,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0066",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2003.07723:caption10"
+      ],
+      "paragraph_texts": {
+        "2003.07723:caption10": "Table 7: Recall and precision scores of the best model (dbmdz) for each emotion on the test set. ‘Support’ signifies the number of labels."
+      },
+      "page_number": null,
+      "token_count": 33,
+      "text": "Table 7: Recall and precision scores of the best model (dbmdz) for each emotion on the test set. ‘Support’ signifies the number of labels.",
+      "score": 0.031746031746031744,
+      "dense_score": 0.3032565116882324,
+      "bm25_score": 5.479724462692218,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0049",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Modeling",
+      "paragraph_ids": [
+        "2003.07723:s19:p1",
+        "2003.07723:s19:p2",
+        "2003.07723:s19:p3"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s19:p1": "We use the code and the pre-trained BERT models of Farm, provided by deepset.ai. We test the multilingual-uncased model (Multiling), the german-base-cased model (Base), the german-dbmdz-uncased model (Dbmdz), and we tune the Base model on 80k stanzas of the German Poetry Corpus DLK BIBREF30 for 2 epochs, both on token (masked words) and sequence (next line) prediction (Base$_{\\textsc {Tuned}}$).",
+        "2003.07723:s19:p2": "We split the randomized German dataset so that each label is at least 10 times in the validation set (63 instances, 113 labels), and at least 10 times in the test set (56 instances, 108 labels) and leave the rest for training (617 instances, 946 labels). We train BERT for 10 epochs (with a batch size of 8), optimize with entropy loss, and report F1-micro on the test set. See Table TABREF36 for the results.",
+        "2003.07723:s19:p3": "We find that the multilingual model cannot handle infrequent categories, i.e., Awe/Sublime, Suspense and Humor. However, increasing the dataset with English data improves the results, suggesting that the classification would largely benefit from more annotated data. The best model overall is DBMDZ (.520), showing a balanced response on both validation and test set. See Table TABREF37 for a breakdown of all emotions as predicted by the this model. Precision is mostly higher than recall. The labels Awe/Sublime, Suspense and Humor are harder to predict than the other labels."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": ", the german-base-cased model (Base), the german-dbmdz-uncased model (Dbmdz), and we tune the Base model on 80k stanzas of the German Poetry Corpus DLK BIBREF30 for 2 epochs, both on token (masked words) and sequence (next line) prediction (Base$_{\\textsc {Tuned}}$).\n\nWe split the randomized German dataset so that each label is at least 10 times in the validation set (63 instances, 113 labels), and at least 10 times in the test set (56 instances, 108 labels) and leave the rest for training (617 instances, 946 labels). We train BERT for 10 epochs (with a batch size of 8), optimize with entropy loss, and report F1-micro on the test set. See Table TABREF36 for the results.\n\nWe find that the multilingual model cannot handle infrequent categories, i.e., Awe/Sublime, Suspense and Humor. However,",
+      "score": 0.032018442622950824,
+      "dense_score": 0.3901093006134033,
+      "bm25_score": 4.355817570941796,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0000",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "2003.07723:s0:p0"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s0:p0": "Most approaches to emotion analysis regarding social media, literature, news, and other domains focus exclusively on basic emotion categories as defined by Ekman or Plutchik. However, art (such as literature) enables engagement in a broader range of more complex and subtle emotions that have been shown to also include mixed emotional responses. We consider emotions as they are elicited in the reader, rather than what is expressed in the text or intended by the author. Thus, we conceptualize a set of aesthetic emotions that are predictive of aesthetic appreciation in the reader, and allow the annotation of multiple labels per line to capture mixed emotions within context. We evaluate this novel setting in an annotation experiment both with carefully trained experts and via crowdsourcing. Our annotation with experts leads to an acceptable agreement of kappa=.70, resulting in a consistent dataset for future large scale analysis. Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. Data and resources are available at https://github.com/tnhaider/poetry-emotion"
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Most approaches to emotion analysis regarding social media, literature, news, and other domains focus exclusively on basic emotion categories as defined by Ekman or Plutchik. However, art (such as literature) enables engagement in a broader range of more complex and subtle emotions that have been shown to also include mixed emotional responses. We consider emotions as they are elicited in the reader, rather than what is expressed in the text or intended by the author. Thus, we conceptualize a set of aesthetic emotions that are predictive of aesthetic appreciation in the reader, and allow the annotation of multiple labels per line to capture mixed emotions within context. We evaluate this novel setting in an annotation experiment both with carefully trained experts and via crowdsourcing. Our annotation with experts leads to an acceptable agreement of kappa=.70, resulting in a consistent dataset for future large scale analysis. Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. Data and resources",
+      "score": 0.02792120864410021,
+      "dense_score": 0.18251506984233856,
+      "bm25_score": 6.167379738150691,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0020",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Data Collection",
+      "paragraph_ids": [
+        "2003.07723:s8:p0"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s8:p0": "For our annotation and modeling studies, we build on top of two poetry corpora (in English and German), which we refer to as PO-EMO. This collection represents important contributions to the literary canon over the last 400 years. We make this resource available in TEI P5 XML and an easy-to-use tab separated format. Table TABREF9 shows a size overview of these data sets. Figure FIGREF8 shows the distribution of our data over time via density plots. Note that both corpora show a relative underrepresentation before the onset of the romantic period (around 1750)."
+      },
+      "page_number": null,
+      "token_count": 127,
+      "text": "For our annotation and modeling studies, we build on top of two poetry corpora (in English and German), which we refer to as PO-EMO. This collection represents important contributions to the literary canon over the last 400 years. We make this resource available in TEI P5 XML and an easy-to-use tab separated format. Table TABREF9 shows a size overview of these data sets. Figure FIGREF8 shows the distribution of our data over time via density plots. Note that both corpora show a relative underrepresentation before the onset of the romantic period (around 1750).",
+      "score": 0.0315136476426799,
+      "dense_score": 0.3557547926902771,
+      "bm25_score": 10.825890923711743,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0006",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": " :::  ::: ",
+      "paragraph_ids": [
+        "2003.07723:s3:p7",
+        "2003.07723:s3:p8"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s3:p7": "Most approaches to emotion analysis regarding social media, literature, news, and other domains focus exclusively on basic emotion categories as defined by Ekman or Plutchik. However, art (such as literature) enables engagement in a broader range of more complex and subtle emotions that have been shown to also include mixed emotional responses. We consider emotions as they are elicited in the reader, rather than what is expressed in the text or intended by the author. Thus, we conceptualize a set of aesthetic emotions that are predictive of aesthetic appreciation in the reader, and allow the annotation of multiple labels per line to capture mixed emotions within context. We evaluate this novel setting in an annotation experiment both with carefully trained experts and via crowdsourcing. Our annotation with experts leads to an acceptable agreement of $\\kappa =.70$, resulting in a consistent dataset for future large scale analysis. Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. Data and resources are available at https://github.com/tnhaider/poetry-emotion.",
+        "2003.07723:s3:p8": "Emotion, Aesthetic Emotions, Literature, Poetry, Annotation, Corpora, Emotion Recognition, Multi-Label"
+      },
+      "page_number": null,
+      "token_count": 75,
+      "text": "experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. Data and resources are available at https://github.com/tnhaider/poetry-emotion.\n\nEmotion, Aesthetic Emotions, Literature, Poetry, Annotation, Corpora, Emotion Recognition, Multi-Label",
+      "score": 0.03131881575727918,
+      "dense_score": 0.33825063705444336,
+      "bm25_score": 11.779763736272375,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0017",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Related Work ::: Emotion Annotation",
+      "paragraph_ids": [
+        "2003.07723:s6:p0",
+        "2003.07723:s6:p1"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s6:p0": "Emotion corpora have been created for different tasks and with different annotation strategies, with different units of analysis and different foci of emotion perspective (reader, writer, text). Examples include the ISEAR dataset BIBREF34 (document-level); emotion annotation in children stories BIBREF10 and news headlines BIBREF35 (sentence-level); and fine-grained emotion annotation in literature by Kim2018 (phrase- and word-level). We refer the interested reader to an overview paper on existing corpora BIBREF36.",
+        "2003.07723:s6:p1": "We are only aware of a limited number of publications which look in more depth into the emotion perspective. buechel-hahn-2017-emobank report on an annotation study that focuses both on writer's and reader's emotions associated with English sentences. The results show that the reader perspective yields better inter-annotator agreement. Yang2009 also study the difference between writer and reader emotions, but not with a modeling perspective. The authors find that positive reader emotions tend to be linked to positive writer emotions in online blogs."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Emotion corpora have been created for different tasks and with different annotation strategies, with different units of analysis and different foci of emotion perspective (reader, writer, text). Examples include the ISEAR dataset BIBREF34 (document-level); emotion annotation in children stories BIBREF10 and news headlines BIBREF35 (sentence-level); and fine-grained emotion annotation in literature by Kim2018 (phrase- and word-level). We refer the interested reader to an overview paper on existing corpora BIBREF36.\n\nWe are only aware of a limited number of publications which look in more depth into the emotion perspective. buechel-hahn-2017-emobank report on an annotation study that focuses both on writer's and reader's emotions associated with English sentences. The results show that the reader perspective yields better inter-annotator agreement. Yang2009 also study the difference between writer and reader emotions, but not with a modeling perspective. The authors find that positive reader emotions",
+      "score": 0.03057889822595705,
+      "dense_score": 0.3323005437850952,
+      "bm25_score": 10.476561642515685,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0061",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2003.07723:caption5"
+      ],
+      "paragraph_texts": {
+        "2003.07723:caption5": "Figure 2: Emotion cooccurrence matrices for the German and English expert annotation experiments and the English crowdsourcing experiment."
+      },
+      "page_number": null,
+      "token_count": 28,
+      "text": "Figure 2: Emotion cooccurrence matrices for the German and English expert annotation experiments and the English crowdsourcing experiment.",
+      "score": 0.030158730158730156,
+      "dense_score": 0.3748539090156555,
+      "bm25_score": 7.720330547380048,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0001",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "2003.07723:s0:p0"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s0:p0": "Most approaches to emotion analysis regarding social media, literature, news, and other domains focus exclusively on basic emotion categories as defined by Ekman or Plutchik. However, art (such as literature) enables engagement in a broader range of more complex and subtle emotions that have been shown to also include mixed emotional responses. We consider emotions as they are elicited in the reader, rather than what is expressed in the text or intended by the author. Thus, we conceptualize a set of aesthetic emotions that are predictive of aesthetic appreciation in the reader, and allow the annotation of multiple labels per line to capture mixed emotions within context. We evaluate this novel setting in an annotation experiment both with carefully trained experts and via crowdsourcing. Our annotation with experts leads to an acceptable agreement of kappa=.70, resulting in a consistent dataset for future large scale analysis. Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. Data and resources are available at https://github.com/tnhaider/poetry-emotion"
+      },
+      "page_number": null,
+      "token_count": 60,
+      "text": ". Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. Data and resources are available at https://github.com/tnhaider/poetry-emotion",
+      "score": 0.022054416876423347,
+      "dense_score": 0.15303045511245728,
+      "bm25_score": 1.7157097226023312,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0019",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Related Work ::: Emotion Classification",
+      "paragraph_ids": [
+        "2003.07723:s7:p0",
+        "2003.07723:s7:p1"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s7:p0": "The task of emotion classification has been tackled before using rule-based and machine learning approaches. Rule-based emotion classification typically relies on lexical resources of emotionally charged words BIBREF9, BIBREF37, BIBREF8 and offers a straightforward and transparent way to detect emotions in text.",
+        "2003.07723:s7:p1": "In contrast to rule-based approaches, current models for emotion classification are often based on neural networks and commonly use word embeddings as features. Schuff2017 applied models from the classes of CNN, BiLSTM, and LSTM and compare them to linear classifiers (SVM and MaxEnt), where the BiLSTM shows best results with the most balanced precision and recall. AbdulMageed2017 claim the highest F$_1$ with gated recurrent unit networks BIBREF38 for Plutchik's emotion model. More recently, shared tasks on emotion analysis BIBREF39, BIBREF40 triggered a set of more advanced deep learning approaches, including BERT BIBREF41 and other transfer learning methods BIBREF42."
+      },
+      "page_number": null,
+      "token_count": 219,
+      "text": "The task of emotion classification has been tackled before using rule-based and machine learning approaches. Rule-based emotion classification typically relies on lexical resources of emotionally charged words BIBREF9, BIBREF37, BIBREF8 and offers a straightforward and transparent way to detect emotions in text.\n\nIn contrast to rule-based approaches, current models for emotion classification are often based on neural networks and commonly use word embeddings as features. Schuff2017 applied models from the classes of CNN, BiLSTM, and LSTM and compare them to linear classifiers (SVM and MaxEnt), where the BiLSTM shows best results with the most balanced precision and recall. AbdulMageed2017 claim the highest F$_1$ with gated recurrent unit networks BIBREF38 for Plutchik's emotion model. More recently, shared tasks on emotion analysis BIBREF39, BIBREF40 triggered a set of more advanced deep learning approaches, including BERT BIBREF41 and other transfer learning methods BIBREF42.",
+      "score": 0.03125763125763126,
+      "dense_score": 0.3667595386505127,
+      "bm25_score": 4.311076601702698,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0048",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Modeling",
+      "paragraph_ids": [
+        "2003.07723:s19:p0",
+        "2003.07723:s19:p1"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s19:p0": "To estimate the difficulty of automatic classification of our data set, we perform multi-label document classification (of stanzas) with BERT BIBREF41. For this experiment we aggregate all labels for a stanza and sort them by frequency, both for the gold standard and the raw expert annotations. As can be seen in Figure FIGREF23, a stanza bears a minimum of one and a maximum of four emotions. Unfortunately, the label Nostalgia is only available 16 times in the German data (the gold standard) as a second label (as discussed in Section SECREF19). None of our models was able to learn this label for German. Therefore we omit it, leaving us with eight proper labels.",
+        "2003.07723:s19:p1": "We use the code and the pre-trained BERT models of Farm, provided by deepset.ai. We test the multilingual-uncased model (Multiling), the german-base-cased model (Base), the german-dbmdz-uncased model (Dbmdz), and we tune the Base model on 80k stanzas of the German Poetry Corpus DLK BIBREF30 for 2 epochs, both on token (masked words) and sequence (next line) prediction (Base$_{\\textsc {Tuned}}$)."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "To estimate the difficulty of automatic classification of our data set, we perform multi-label document classification (of stanzas) with BERT BIBREF41. For this experiment we aggregate all labels for a stanza and sort them by frequency, both for the gold standard and the raw expert annotations. As can be seen in Figure FIGREF23, a stanza bears a minimum of one and a maximum of four emotions. Unfortunately, the label Nostalgia is only available 16 times in the German data (the gold standard) as a second label (as discussed in Section SECREF19). None of our models was able to learn this label for German. Therefore we omit it, leaving us with eight proper labels.\n\nWe use the code and the pre-trained BERT models of Farm, provided by deepset.ai. We test the multilingual-uncased model (Multiling), the german-base-cased model (Base), the german-dbmdz-uncased model (Dbmdz), and we tune the Base model on 80k stanzas",
+      "score": 0.03055037313432836,
+      "dense_score": 0.3531675934791565,
+      "bm25_score": 4.189572035025156,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0040",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Crowdsourcing Annotation ::: Results",
+      "paragraph_ids": [
+        "2003.07723:s17:p0",
+        "2003.07723:s17:p1"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s17:p0": "In the following, we determine the best aggregation strategy regarding the 10 annotators with bootstrap resampling. For instance, one could assign the label of a specific emotion to an instance if just one annotators picks it, or one could assign the label only if all annotators agree on this emotion. To evaluate this, we repeatedly pick two sets of 5 annotators each out of the 10 annotators for each of the 59 stanzas, 1000 times overall (i.e., 1000$\\times $59 times, bootstrap resampling). For each of these repetitions, we compare the agreement of these two groups of 5 annotators. Each group gets assigned with an adjudicated emotion which is accepted if at least one annotator picks it, at least two annotators pick it, etc. up to all five pick it.",
+        "2003.07723:s17:p1": "We show the results in Table TABREF27. The $\\kappa $ scores show the average agreement between the two groups of five annotators, when the adjudicated class is picked based on the particular threshold of annotators with the same label choice. We see that some emotions tend to have higher agreement scores than others, namely Annoyance (.66), Sadness (up to .52), and Awe/Sublime, Beauty/Joy, Humor (all .46). The maximum agreement is reached mostly with a threshold of 2 (4 times) or 3 (3 times)."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "In the following, we determine the best aggregation strategy regarding the 10 annotators with bootstrap resampling. For instance, one could assign the label of a specific emotion to an instance if just one annotators picks it, or one could assign the label only if all annotators agree on this emotion. To evaluate this, we repeatedly pick two sets of 5 annotators each out of the 10 annotators for each of the 59 stanzas, 1000 times overall (i.e., 1000$\\times $59 times, bootstrap resampling). For each of these repetitions, we compare the agreement of these two groups of 5 annotators. Each group gets assigned with an adjudicated emotion which is accepted if at least one annotator picks it, at least two annotators pick it, etc. up to all five pick it.\n\nWe show the results in Table TABREF27. The $\\kappa $ scores show the average agreement between the two groups of five annotators, when the adjudicated class is",
+      "score": 0.03128054740957967,
+      "dense_score": 0.2968464195728302,
+      "bm25_score": 7.130534301183749,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0042",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Crowdsourcing Annotation ::: Results",
+      "paragraph_ids": [
+        "2003.07723:s17:p2",
+        "2003.07723:s17:p3",
+        "2003.07723:s17:p4"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s17:p2": "We further show in the same table the average numbers of labels from each strategy. Obviously, a lower threshold leads to higher numbers (corresponding to a disjunction of annotations for each emotion). The drop in label counts is comparably drastic, with on average 18 labels per class. Overall, the best average $\\kappa $ agreement (.32) is less than half of what we saw for the expert annotators (roughly .70). Crowds especially disagree on many more intricate emotion labels (Uneasiness, Vitality, Nostalgia, Suspense).",
+        "2003.07723:s17:p3": "We visualize how often two emotions are used to label an instance in a confusion table in Figure FIGREF18. Sadness is used most often to annotate a stanza, and it is often confused with Suspense, Uneasiness, and Nostalgia. Further, Beauty/Joy partially overlaps with Awe/Sublime, Nostalgia, and Sadness.",
+        "2003.07723:s17:p4": "On average, each crowd annotator uses two emotion labels per stanza (56% of cases); only in 36% of the cases the annotators use one label, and in 6% and 1% of the cases three and four labels, respectively. This contrasts with the expert annotators, who use one label in about 70% of the cases and two labels in 30% of the cases for the same 59 four-liners. Concerning frequency distribution for emotion labels, both experts and crowds name Sadness and Beauty/Joy as the most frequent emotions (for the `best' threshold of 3) and Nostalgia as one of the least frequent emotions. The Spearman rank correlation between experts and crowds is about 0.55 with respect to the label frequency distribution, indicating that crowds could replace experts to a moderate degree when it comes to extracting, e.g., emotion distributions for an author or time period. Now, we further compare crowds and experts in terms of whether crowds could replicate expert annotations also on a finer stanza level (rather than only on a distributional level)."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "labels per class. Overall, the best average $\\kappa $ agreement (.32) is less than half of what we saw for the expert annotators (roughly .70). Crowds especially disagree on many more intricate emotion labels (Uneasiness, Vitality, Nostalgia, Suspense).\n\nWe visualize how often two emotions are used to label an instance in a confusion table in Figure FIGREF18. Sadness is used most often to annotate a stanza, and it is often confused with Suspense, Uneasiness, and Nostalgia. Further, Beauty/Joy partially overlaps with Awe/Sublime, Nostalgia, and Sadness.\n\nOn average, each crowd annotator uses two emotion labels per stanza (56% of cases); only in 36% of the cases the annotators use one label, and in 6% and 1% of the cases three and four labels, respectively. This contrasts with the expert annotators, who use one label in about 70% of the cases and two labels in 30% of the cases for the same 59 four-liners.",
+      "score": 0.0293236301369863,
+      "dense_score": 0.18709886074066162,
+      "bm25_score": 4.29277387643352,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0028",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Expert Annotation ::: Emotion Labels",
+      "paragraph_ids": [
+        "2003.07723:s13:p0",
+        "2003.07723:s13:p1"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s13:p0": "We opt for measuring the reader perspective rather than the text surface or author's intent. To closer define and support conceptualizing our labels, we use particular `items', as they are used in psychological self-evaluations. These items consist of adjectives, verbs or short phrases. We build on top of schindler2017measuring who proposed 43 items that were then grouped by a factor analysis based on self-evaluations of participants. The resulting factors are shown in Table TABREF17. We attempt to cover all identified factors and supplement with basic emotions BIBREF46, BIBREF47, where possible.",
+        "2003.07723:s13:p1": "We started with a larger set of labels to then delete and substitute (tone down) labels during the initial annotation process to avoid infrequent classes and inconsistencies. Further, we conflate labels if they show considerable confusion with each other. These iterative improvements particularly affected Confusion, Boredom and Other that were very infrequently annotated and had little agreement among annotators ($\\kappa <.2$). For German, we also removed Nostalgia ($\\kappa =.218$) after gold standard creation, but after consideration, added it back for English, then achieving agreement. Nostalgia is still available in the gold standard (then with a second label Beauty/Joy or Sadness to keep consistency). However, Confusion, Boredom and Other are not available in any sub-corpus."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We opt for measuring the reader perspective rather than the text surface or author's intent. To closer define and support conceptualizing our labels, we use particular `items', as they are used in psychological self-evaluations. These items consist of adjectives, verbs or short phrases. We build on top of schindler2017measuring who proposed 43 items that were then grouped by a factor analysis based on self-evaluations of participants. The resulting factors are shown in Table TABREF17. We attempt to cover all identified factors and supplement with basic emotions BIBREF46, BIBREF47, where possible.\n\nWe started with a larger set of labels to then delete and substitute (tone down) labels during the initial annotation process to avoid infrequent classes and inconsistencies. Further, we conflate labels if they show considerable confusion with each other. These iterative improvements particularly affected Confusion, Boredom and Other that were very infrequently annotated and had little agreement among annotators ($\\kappa <.",
+      "score": 0.02819138376017471,
+      "dense_score": 0.2630959153175354,
+      "bm25_score": 5.09206431862734,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0060",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2003.07723:caption4"
+      ],
+      "paragraph_texts": {
+        "2003.07723:caption4": "Table 4: Top: averaged kappa scores and micro-F1 agreement scores, taking one annotator as gold. Bottom: Baselines."
+      },
+      "page_number": null,
+      "token_count": 28,
+      "text": "Table 4: Top: averaged kappa scores and micro-F1 agreement scores, taking one annotator as gold. Bottom: Baselines.",
+      "score": 0.03252247488101534,
+      "dense_score": 0.36203378438949585,
+      "bm25_score": 6.683915587041545,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0041",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Crowdsourcing Annotation ::: Results",
+      "paragraph_ids": [
+        "2003.07723:s17:p0",
+        "2003.07723:s17:p1",
+        "2003.07723:s17:p2"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s17:p0": "In the following, we determine the best aggregation strategy regarding the 10 annotators with bootstrap resampling. For instance, one could assign the label of a specific emotion to an instance if just one annotators picks it, or one could assign the label only if all annotators agree on this emotion. To evaluate this, we repeatedly pick two sets of 5 annotators each out of the 10 annotators for each of the 59 stanzas, 1000 times overall (i.e., 1000$\\times $59 times, bootstrap resampling). For each of these repetitions, we compare the agreement of these two groups of 5 annotators. Each group gets assigned with an adjudicated emotion which is accepted if at least one annotator picks it, at least two annotators pick it, etc. up to all five pick it.",
+        "2003.07723:s17:p1": "We show the results in Table TABREF27. The $\\kappa $ scores show the average agreement between the two groups of five annotators, when the adjudicated class is picked based on the particular threshold of annotators with the same label choice. We see that some emotions tend to have higher agreement scores than others, namely Annoyance (.66), Sadness (up to .52), and Awe/Sublime, Beauty/Joy, Humor (all .46). The maximum agreement is reached mostly with a threshold of 2 (4 times) or 3 (3 times).",
+        "2003.07723:s17:p2": "We further show in the same table the average numbers of labels from each strategy. Obviously, a lower threshold leads to higher numbers (corresponding to a disjunction of annotations for each emotion). The drop in label counts is comparably drastic, with on average 18 labels per class. Overall, the best average $\\kappa $ agreement (.32) is less than half of what we saw for the expert annotators (roughly .70). Crowds especially disagree on many more intricate emotion labels (Uneasiness, Vitality, Nostalgia, Suspense)."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "it.\n\nWe show the results in Table TABREF27. The $\\kappa $ scores show the average agreement between the two groups of five annotators, when the adjudicated class is picked based on the particular threshold of annotators with the same label choice. We see that some emotions tend to have higher agreement scores than others, namely Annoyance (.66), Sadness (up to .52), and Awe/Sublime, Beauty/Joy, Humor (all .46). The maximum agreement is reached mostly with a threshold of 2 (4 times) or 3 (3 times).\n\nWe further show in the same table the average numbers of labels from each strategy. Obviously, a lower threshold leads to higher numbers (corresponding to a disjunction of annotations for each emotion). The drop in label counts is comparably drastic, with on average 18 labels per class. Overall, the best average $\\kappa $ agreement (.32) is less than half of what we saw for the expert annotators (roughly .70). Crowds especially",
+      "score": 0.03177805800756621,
+      "dense_score": 0.2650470435619354,
+      "bm25_score": 7.417887342434003,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0042",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1908.06606:caption2"
+      ],
+      "paragraph_texts": {
+        "1908.06606:caption2": "Fig. 2. The architecture of our proposed model for QA-CTS task"
+      },
+      "page_number": null,
+      "token_count": 17,
+      "text": "Fig. 2. The architecture of our proposed model for QA-CTS task",
+      "score": 0.03278688524590164,
+      "dense_score": 0.3356541395187378,
+      "bm25_score": 12.105117936848599,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0036",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Experimental Studies ::: Data Integration Analysis",
+      "paragraph_ids": [
+        "1908.06606:s17:p3"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s17:p3": "Lastly, we fine tune the model for each task with a pre-trained parameter. Table TABREF32 summarizes the result. (Add some explanations for the Table TABREF32). Comparing Table TABREF32 with Table TABREF31, using mixed-data pre-trained parameters can significantly improve the model performance than task-specific data trained model. Except tumor size, the result was improved by 0.52% score in EM-score, 1.39% score in F$_1$-score for proximal resection margin and 2.6% score in EM-score, 2.96% score in F$_1$-score for distal resection margin. This proves mixed-data pre-trained parameters can lead to a great benefit for specific task. Meanwhile, the model performance on other tasks which are not trained in the final stage was also improved from around 0 to 60 or 70 percent. This proves that there is commonality between different tasks and our proposed QA-CTS task make this learnable. In conclusion, to achieve the best performance for a specific dataset, pre-training the model in multiple datasets and then fine tuning the model on the specific dataset is the best way."
+      },
+      "page_number": null,
+      "token_count": 93,
+      "text": ". Meanwhile, the model performance on other tasks which are not trained in the final stage was also improved from around 0 to 60 or 70 percent. This proves that there is commonality between different tasks and our proposed QA-CTS task make this learnable. In conclusion, to achieve the best performance for a specific dataset, pre-training the model in multiple datasets and then fine tuning the model on the specific dataset is the best way.",
+      "score": 0.029273504273504274,
+      "dense_score": 0.3444119691848755,
+      "bm25_score": 12.496679114904245,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0044",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1908.06606:caption4"
+      ],
+      "paragraph_texts": {
+        "1908.06606:caption4": "TABLE V COMPARATIVE RESULTS FOR DIFFERENT INTEGRATION METHOD OF OUR PROPOSED MODEL"
+      },
+      "page_number": null,
+      "token_count": 12,
+      "text": "TABLE V COMPARATIVE RESULTS FOR DIFFERENT INTEGRATION METHOD OF OUR PROPOSED MODEL",
+      "score": 0.029083245521601686,
+      "dense_score": 0.2552793323993683,
+      "bm25_score": 2.7515312721878016,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0000",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1908.06606:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s0:p0": "Clinical text structuring is a critical and fundamental task for clinical research. Traditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation. In this paper, we present a question answering based clinical text structuring (QA-CTS) task to unify different specific tasks and make dataset shareable. A novel model that aims to introduce domain-specific features (e.g., clinical named entity information) into pre-trained language model is also proposed for QA-CTS task. Experimental results on Chinese pathology reports collected from Ruijing Hospital demonstrate our presented QA-CTS task is very effective to improve the performance on specific tasks. Our proposed model also competes favorably with strong baseline models in specific tasks."
+      },
+      "page_number": null,
+      "token_count": 166,
+      "text": "Clinical text structuring is a critical and fundamental task for clinical research. Traditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation. In this paper, we present a question answering based clinical text structuring (QA-CTS) task to unify different specific tasks and make dataset shareable. A novel model that aims to introduce domain-specific features (e.g., clinical named entity information) into pre-trained language model is also proposed for QA-CTS task. Experimental results on Chinese pathology reports collected from Ruijing Hospital demonstrate our presented QA-CTS task is very effective to improve the performance on specific tasks. Our proposed model also competes favorably with strong baseline models in specific tasks.",
+      "score": 0.028629032258064516,
+      "dense_score": 0.26457834243774414,
+      "bm25_score": 20.24249380745699,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0045",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1908.06606:caption5"
+      ],
+      "paragraph_texts": {
+        "1908.06606:caption5": "TABLE III COMPARATIVE RESULTS BETWEEN BERT AND OUR PROPOSED MODEL"
+      },
+      "page_number": null,
+      "token_count": 10,
+      "text": "TABLE III COMPARATIVE RESULTS BETWEEN BERT AND OUR PROPOSED MODEL",
+      "score": 0.028404512489927477,
+      "dense_score": 0.32970237731933594,
+      "bm25_score": 12.366226218971347,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0024",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Experimental Studies ::: Dataset and Evaluation Metrics",
+      "paragraph_ids": [
+        "1908.06606:s12:p0",
+        "1908.06606:s12:p1"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s12:p0": "Our dataset is annotated based on Chinese pathology reports provided by the Department of Gastrointestinal Surgery, Ruijin Hospital. It contains 17,833 sentences, 826,987 characters and 2,714 question-answer pairs. All question-answer pairs are annotated and reviewed by four clinicians with three types of questions, namely tumor size, proximal resection margin and distal resection margin. These annotated instances have been partitioned into 1,899 training instances (12,412 sentences) and 815 test instances (5,421 sentences). Each instance has one or several sentences. Detailed statistics of different types of entities are listed in Table TABREF20.",
+        "1908.06606:s12:p1": "In the following experiments, two widely-used performance measures (i.e., EM-score BIBREF34 and (macro-averaged) F$_1$-score BIBREF35) are used to evaluate the methods. The Exact Match (EM-score) metric measures the percentage of predictions that match any one of the ground truth answers exactly. The F$_1$-score metric is a looser metric measures the average overlap between the prediction and ground truth answer."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Our dataset is annotated based on Chinese pathology reports provided by the Department of Gastrointestinal Surgery, Ruijin Hospital. It contains 17,833 sentences, 826,987 characters and 2,714 question-answer pairs. All question-answer pairs are annotated and reviewed by four clinicians with three types of questions, namely tumor size, proximal resection margin and distal resection margin. These annotated instances have been partitioned into 1,899 training instances (12,412 sentences) and 815 test instances (5,421 sentences). Each instance has one or several sentences. Detailed statistics of different types of entities are listed in Table TABREF20.\n\nIn the following experiments, two widely-used performance measures (i.e., EM-score BIBREF34 and (macro-averaged) F$_1$-score BIBREF35) are used to evaluate the methods. The Exact Match (EM-score) metric measures the percentage of predictions that match any one of the ground truth answers exactly",
+      "score": 0.029726775956284153,
+      "dense_score": 0.374470591545105,
+      "bm25_score": 11.736433037120849,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0006",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Related Work ::: Clinical Text Structuring",
+      "paragraph_ids": [
+        "1908.06606:s2:p0",
+        "1908.06606:s2:p1"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s2:p0": "Clinical text structuring is a final problem which is highly related to practical applications. Most of existing studies are case-by-case. Few of them are developed for the general purpose structuring task. These studies can be roughly divided into three categories: rule and dictionary based methods, task-specific end-to-end methods and pipeline methods.",
+        "1908.06606:s2:p1": "Rule and dictionary based methods BIBREF0, BIBREF1, BIBREF2 rely extremely on heuristics and handcrafted extraction rules which is more of an art than a science and incurring extensive trial-and-error experiments. Fukuda et al. BIBREF0 identified protein names from biological papers by dictionaries and several features of protein names. Wang et al. BIBREF1 developed some linguistic rules (i.e. normalised/expanded term matching and substring term matching) to map specific terminology to SNOMED CT. Song et al. BIBREF2 proposed a hybrid dictionary-based bio-entity extraction technique and expands the bio-entity dictionary by combining different data sources and improves the recall rate through the shortest path edit distance algorithm. This kind of approach features its interpretability and easy modifiability. However, with the increase of the rule amount, supplementing new rules to existing system will turn to be a rule disaster."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Clinical text structuring is a final problem which is highly related to practical applications. Most of existing studies are case-by-case. Few of them are developed for the general purpose structuring task. These studies can be roughly divided into three categories: rule and dictionary based methods, task-specific end-to-end methods and pipeline methods.\n\nRule and dictionary based methods BIBREF0, BIBREF1, BIBREF2 rely extremely on heuristics and handcrafted extraction rules which is more of an art than a science and incurring extensive trial-and-error experiments. Fukuda et al. BIBREF0 identified protein names from biological papers by dictionaries and several features of protein names. Wang et al. BIBREF1 developed some linguistic rules (i.e. normalised/expanded term matching and substring term matching) to map specific terminology to SNOMED CT. Song et al. BIBREF2 proposed a hybrid dictionary-based bio-entity extraction technique and expands the bio-entity dictionary by combining different",
+      "score": 0.030330882352941176,
+      "dense_score": 0.3071638345718384,
+      "bm25_score": 7.044055953315851,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0038",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Conclusion",
+      "paragraph_ids": [
+        "1908.06606:s18:p0"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s18:p0": "In this paper, we present a question answering based clinical text structuring (QA-CTS) task, which unifies different clinical text structuring tasks and utilize different datasets. A novel model is also proposed to integrate named entity information into a pre-trained language model and adapt it to QA-CTS task. Initially, sequential results of named entity recognition on both paragraph and query texts are integrated together. Contextualized representation on both paragraph and query texts are transformed by a pre-trained language model. Then, the integrated named entity information and contextualized representation are integrated together and fed into a feed forward network for final prediction. Experimental results on real-world dataset demonstrate that our proposed model competes favorably with strong baseline models in all three specific tasks. The shared task and shared model introduced by QA-CTS task has also been proved to be useful for improving the performance on most of the task-specific datasets. In conclusion, the best way to achieve the best performance for a specific dataset is to pre-train the model in multiple datasets and then fine tune it on the specific dataset."
+      },
+      "page_number": null,
+      "token_count": 54,
+      "text": "for improving the performance on most of the task-specific datasets. In conclusion, the best way to achieve the best performance for a specific dataset is to pre-train the model in multiple datasets and then fine tune it on the specific dataset.",
+      "score": 0.03009207275993712,
+      "dense_score": 0.2743617296218872,
+      "bm25_score": 10.308250674758247,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0033",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Experimental Studies ::: Data Integration Analysis",
+      "paragraph_ids": [
+        "1908.06606:s17:p0",
+        "1908.06606:s17:p1",
+        "1908.06606:s17:p2"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s17:p0": "To investigate how shared task and shared model can benefit, we split our dataset by query types, train our proposed model with different datasets and demonstrate their performance on different datasets. Firstly, we investigate the performance on model without two-stage training and named entity information.",
+        "1908.06606:s17:p1": "As indicated in Table TABREF30, The model trained by mixed data outperforms 2 of the 3 original tasks in EM-score with 81.55% for proximal resection margin and 86.85% for distal resection margin. The performance on tumor size declined by 1.57% score in EM-score and 3.14% score in F$_1$-score but they were still above 90%. 0.69% and 0.37% score improvement in EM-score was brought by shared model for proximal and distal resection margin prediction. Meanwhile F$_1$-score for those two tasks declined 3.11% and 0.77% score.",
+        "1908.06606:s17:p2": "Then we investigate the performance on model with two-stage training and named entity information. In this experiment, pre-training process only use the specific dataset not the mixed data. From Table TABREF31 we can observe that the performance on proximal and distal resection margin achieved the best performance on both EM-score and F$_1$-score. Compared with Table TABREF30, the best performance on proximal resection margin improved by 6.9% in EM-score and 7.94% in F$_1$-score. Meanwhile, the best performance on distal resection margin improved by 5.56% in EM-score and 6.32% in F$_1$-score. Other performances also usually improved a lot. This proves the usefulness of two-stage training and named entity information as well."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "To investigate how shared task and shared model can benefit, we split our dataset by query types, train our proposed model with different datasets and demonstrate their performance on different datasets. Firstly, we investigate the performance on model without two-stage training and named entity information.\n\nAs indicated in Table TABREF30, The model trained by mixed data outperforms 2 of the 3 original tasks in EM-score with 81.55% for proximal resection margin and 86.85% for distal resection margin. The performance on tumor size declined by 1.57% score in EM-score and 3.14% score in F$_1$-score but they were still above 90%. 0.69% and 0.37% score improvement in EM-score was brought by shared model for proximal and distal resection margin prediction. Meanwhile F$_1$-score for those two tasks declined 3.11% and 0.77% score.\n\nThen we investigate the performance on model with two-stage training and named entity information. In this",
+      "score": 0.030776515151515152,
+      "dense_score": 0.35138770937919617,
+      "bm25_score": 15.260467721938353,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0010",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Related Work ::: Pre-trained Language Model",
+      "paragraph_ids": [
+        "1908.06606:s3:p0",
+        "1908.06606:s3:p1"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s3:p0": "Recently, some works focused on pre-trained language representation models to capture language information from text and then utilizing the information to improve the performance of specific natural language processing tasks BIBREF24, BIBREF25, BIBREF26, BIBREF27 which makes language model a shared model to all natural language processing tasks. Radford et al. BIBREF24 proposed a framework for fine-tuning pre-trained language model. Peters et al. BIBREF25 proposed ELMo which concatenates forward and backward language models in a shallow manner. Devlin et al. BIBREF26 used bidirectional Transformers to model deep interactions between the two directions. Yang et al. BIBREF27 replaced the fixed forward or backward factorization order with all possible permutations of the factorization order and avoided using the [MASK] tag which causes pretrain-finetune discrepancy that BERT is subject to.",
+        "1908.06606:s3:p1": "The main motivation of introducing pre-trained language model is to solve the shortage of labeled data and polysemy problem. Although polysemy problem is not a common phenomenon in biomedical domain, shortage of labeled data is always a non-trivial problem. Lee et al. BIBREF28 applied BERT on large-scale biomedical unannotated data and achieved improvement on biomedical named entity recognition, relation extraction and question answering. Kim et al. BIBREF29 adapted BioBERT into multi-type named entity recognition and discovered new entities. Both of them demonstrates the usefulness of introducing pre-trained language model into biomedical domain."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Recently, some works focused on pre-trained language representation models to capture language information from text and then utilizing the information to improve the performance of specific natural language processing tasks BIBREF24, BIBREF25, BIBREF26, BIBREF27 which makes language model a shared model to all natural language processing tasks. Radford et al. BIBREF24 proposed a framework for fine-tuning pre-trained language model. Peters et al. BIBREF25 proposed ELMo which concatenates forward and backward language models in a shallow manner. Devlin et al. BIBREF26 used bidirectional Transformers to model deep interactions between the two directions. Yang et al. BIBREF27 replaced the fixed forward or backward factorization order with all possible permutations of the factorization order and avoided using the [MASK] tag which causes pretrain-finetune discrepancy that BERT is subject to.\n\nThe main motivation of introducing pre-trained language model is to solve the shortage of labeled data and polysemy problem. Although polysemy problem is",
+      "score": 0.03278688524590164,
+      "dense_score": 0.47623977065086365,
+      "bm25_score": 12.717850982434431,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0017",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "The Proposed Model for QA-CTS Task ::: Contextualized Representation of Sentence Text and Query Text",
+      "paragraph_ids": [
+        "1908.06606:s6:p0",
+        "1908.06606:s6:p1"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s6:p0": "For any clinical free-text paragraph $X$ and query $Q$, contextualized representation is to generate the encoded vector of both of them. Here we use pre-trained language model BERT-base BIBREF26 model to capture contextual information.",
+        "1908.06606:s6:p1": "The text input is constructed as `[CLS] $Q$ [SEP] $X$ [SEP]'. For Chinese sentence, each word in this input will be mapped to a pre-trained embedding $e_i$. To tell the model $Q$ and $X$ is two different sentence, a sentence type input is generated which is a binary label sequence to denote what sentence each character in the input belongs to. Positional encoding and mask matrix is also constructed automatically to bring in absolute position information and eliminate the impact of zero padding respectively. Then a hidden vector $V_s$ which contains both query and text information is generated through BERT-base model."
+      },
+      "page_number": null,
+      "token_count": 187,
+      "text": "For any clinical free-text paragraph $X$ and query $Q$, contextualized representation is to generate the encoded vector of both of them. Here we use pre-trained language model BERT-base BIBREF26 model to capture contextual information.\n\nThe text input is constructed as `[CLS] $Q$ [SEP] $X$ [SEP]'. For Chinese sentence, each word in this input will be mapped to a pre-trained embedding $e_i$. To tell the model $Q$ and $X$ is two different sentence, a sentence type input is generated which is a binary label sequence to denote what sentence each character in the input belongs to. Positional encoding and mask matrix is also constructed automatically to bring in absolute position information and eliminate the impact of zero padding respectively. Then a hidden vector $V_s$ which contains both query and text information is generated through BERT-base model.",
+      "score": 0.03200204813108039,
+      "dense_score": 0.47051143646240234,
+      "bm25_score": 8.488289253000156,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0026",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Experimental Studies ::: Experimental Settings",
+      "paragraph_ids": [
+        "1908.06606:s13:p0"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s13:p0": "To implement deep neural network models, we utilize the Keras library BIBREF36 with TensorFlow BIBREF37 backend. Each model is run on a single NVIDIA GeForce GTX 1080 Ti GPU. The models are trained by Adam optimization algorithm BIBREF38 whose parameters are the same as the default settings except for learning rate set to $5\\times 10^{-5}$. Batch size is set to 3 or 4 due to the lack of graphical memory. We select BERT-base as the pre-trained language model in this paper. Due to the high cost of pre-training BERT language model, we directly adopt parameters pre-trained by Google in Chinese general corpus. The named entity recognition is applied on both pathology report texts and query texts."
+      },
+      "page_number": null,
+      "token_count": 160,
+      "text": "To implement deep neural network models, we utilize the Keras library BIBREF36 with TensorFlow BIBREF37 backend. Each model is run on a single NVIDIA GeForce GTX 1080 Ti GPU. The models are trained by Adam optimization algorithm BIBREF38 whose parameters are the same as the default settings except for learning rate set to $5\\times 10^{-5}$. Batch size is set to 3 or 4 due to the lack of graphical memory. We select BERT-base as the pre-trained language model in this paper. Due to the high cost of pre-training BERT language model, we directly adopt parameters pre-trained by Google in Chinese general corpus. The named entity recognition is applied on both pathology report texts and query texts.",
+      "score": 0.031754032258064516,
+      "dense_score": 0.392466276884079,
+      "bm25_score": 11.008604669236108,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0015",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "The Proposed Model for QA-CTS Task",
+      "paragraph_ids": [
+        "1908.06606:s5:p0"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s5:p0": "In this section, we present an effective model for the question answering based clinical text structuring (QA-CTS). As shown in Fig. FIGREF8, paragraph text $X$ is first passed to a clinical named entity recognition (CNER) model BIBREF12 to capture named entity information and obtain one-hot CNER output tagging sequence for query text $I_{nq}$ and paragraph text $I_{nt}$ with BIEOS (Begin, Inside, End, Outside, Single) tag scheme. $I_{nq}$ and $I_{nt}$ are then integrated together into $I_n$. Meanwhile, the paragraph text $X$ and query text $Q$ are organized and passed to contextualized representation model which is pre-trained language model BERT BIBREF26 here to obtain the contextualized representation vector $V_s$ of both text and query. Afterwards, $V_s$ and $I_n$ are integrated together and fed into a feed forward network to calculate the start and end index of answer-related text. Here we define this calculation problem as a classification for each word to be the start or end word."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "In this section, we present an effective model for the question answering based clinical text structuring (QA-CTS). As shown in Fig. FIGREF8, paragraph text $X$ is first passed to a clinical named entity recognition (CNER) model BIBREF12 to capture named entity information and obtain one-hot CNER output tagging sequence for query text $I_{nq}$ and paragraph text $I_{nt}$ with BIEOS (Begin, Inside, End, Outside, Single) tag scheme. $I_{nq}$ and $I_{nt}$ are then integrated together into $I_n$. Meanwhile, the paragraph text $X$ and query text $Q$ are organized and passed to contextualized representation model which is pre-trained language model BERT BIBREF26 here to obtain the contextualized representation vector $V_s$ of both text and query. Afterwards, $V_s$ and $I_n$ are integrated together and fed into a feed forward",
+      "score": 0.030798389007344232,
+      "dense_score": 0.406646192073822,
+      "bm25_score": 7.434587403414281,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0037",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Conclusion",
+      "paragraph_ids": [
+        "1908.06606:s18:p0"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s18:p0": "In this paper, we present a question answering based clinical text structuring (QA-CTS) task, which unifies different clinical text structuring tasks and utilize different datasets. A novel model is also proposed to integrate named entity information into a pre-trained language model and adapt it to QA-CTS task. Initially, sequential results of named entity recognition on both paragraph and query texts are integrated together. Contextualized representation on both paragraph and query texts are transformed by a pre-trained language model. Then, the integrated named entity information and contextualized representation are integrated together and fed into a feed forward network for final prediction. Experimental results on real-world dataset demonstrate that our proposed model competes favorably with strong baseline models in all three specific tasks. The shared task and shared model introduced by QA-CTS task has also been proved to be useful for improving the performance on most of the task-specific datasets. In conclusion, the best way to achieve the best performance for a specific dataset is to pre-train the model in multiple datasets and then fine tune it on the specific dataset."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "In this paper, we present a question answering based clinical text structuring (QA-CTS) task, which unifies different clinical text structuring tasks and utilize different datasets. A novel model is also proposed to integrate named entity information into a pre-trained language model and adapt it to QA-CTS task. Initially, sequential results of named entity recognition on both paragraph and query texts are integrated together. Contextualized representation on both paragraph and query texts are transformed by a pre-trained language model. Then, the integrated named entity information and contextualized representation are integrated together and fed into a feed forward network for final prediction. Experimental results on real-world dataset demonstrate that our proposed model competes favorably with strong baseline models in all three specific tasks. The shared task and shared model introduced by QA-CTS task has also been proved to be useful for improving the performance on most of the task-specific datasets. In conclusion, the best way to achieve the best performance for a specific dataset is to pre-train the model in multiple",
+      "score": 0.02750455373406193,
+      "dense_score": 0.20904171466827393,
+      "bm25_score": 23.353320616734354,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0025",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Experimental Studies ::: Dataset and Evaluation Metrics",
+      "paragraph_ids": [
+        "1908.06606:s12:p1"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s12:p1": "In the following experiments, two widely-used performance measures (i.e., EM-score BIBREF34 and (macro-averaged) F$_1$-score BIBREF35) are used to evaluate the methods. The Exact Match (EM-score) metric measures the percentage of predictions that match any one of the ground truth answers exactly. The F$_1$-score metric is a looser metric measures the average overlap between the prediction and ground truth answer."
+      },
+      "page_number": null,
+      "token_count": 67,
+      "text": "1$-score BIBREF35) are used to evaluate the methods. The Exact Match (EM-score) metric measures the percentage of predictions that match any one of the ground truth answers exactly. The F$_1$-score metric is a looser metric measures the average overlap between the prediction and ground truth answer.",
+      "score": 0.0287391216352965,
+      "dense_score": 0.42077648639678955,
+      "bm25_score": 13.083042793958551,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0035",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Experimental Studies ::: Data Integration Analysis",
+      "paragraph_ids": [
+        "1908.06606:s17:p2",
+        "1908.06606:s17:p3"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s17:p2": "Then we investigate the performance on model with two-stage training and named entity information. In this experiment, pre-training process only use the specific dataset not the mixed data. From Table TABREF31 we can observe that the performance on proximal and distal resection margin achieved the best performance on both EM-score and F$_1$-score. Compared with Table TABREF30, the best performance on proximal resection margin improved by 6.9% in EM-score and 7.94% in F$_1$-score. Meanwhile, the best performance on distal resection margin improved by 5.56% in EM-score and 6.32% in F$_1$-score. Other performances also usually improved a lot. This proves the usefulness of two-stage training and named entity information as well.",
+        "1908.06606:s17:p3": "Lastly, we fine tune the model for each task with a pre-trained parameter. Table TABREF32 summarizes the result. (Add some explanations for the Table TABREF32). Comparing Table TABREF32 with Table TABREF31, using mixed-data pre-trained parameters can significantly improve the model performance than task-specific data trained model. Except tumor size, the result was improved by 0.52% score in EM-score, 1.39% score in F$_1$-score for proximal resection margin and 2.6% score in EM-score, 2.96% score in F$_1$-score for distal resection margin. This proves mixed-data pre-trained parameters can lead to a great benefit for specific task. Meanwhile, the model performance on other tasks which are not trained in the final stage was also improved from around 0 to 60 or 70 percent. This proves that there is commonality between different tasks and our proposed QA-CTS task make this learnable. In conclusion, to achieve the best performance for a specific dataset, pre-training the model in multiple datasets and then fine tuning the model on the specific dataset is the best way."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "This proves the usefulness of two-stage training and named entity information as well.\n\nLastly, we fine tune the model for each task with a pre-trained parameter. Table TABREF32 summarizes the result. (Add some explanations for the Table TABREF32). Comparing Table TABREF32 with Table TABREF31, using mixed-data pre-trained parameters can significantly improve the model performance than task-specific data trained model. Except tumor size, the result was improved by 0.52% score in EM-score, 1.39% score in F$_1$-score for proximal resection margin and 2.6% score in EM-score, 2.96% score in F$_1$-score for distal resection margin. This proves mixed-data pre-trained parameters can lead to a great benefit for specific task. Meanwhile, the model performance on other tasks which are not trained in the final stage was also improved from around 0 to 60 or 70 percent. This proves that there is commonality between different tasks and",
+      "score": 0.028814262023217248,
+      "dense_score": 0.35394251346588135,
+      "bm25_score": 15.436113863534217,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0029",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Experimental Studies ::: Ablation Analysis",
+      "paragraph_ids": [
+        "1908.06606:s15:p0",
+        "1908.06606:s15:p1"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s15:p0": "To further investigate the effects of named entity information and two-stage training mechanism for our model, we apply ablation analysis to see the improvement brought by each of them, where $\\times $ refers to removing that part from our model.",
+        "1908.06606:s15:p1": "As demonstrated in Table TABREF25, with named entity information enabled, two-stage training mechanism improved the result by 4.36% in EM-score and 3.8% in F$_1$-score. Without two-stage training mechanism, named entity information led to an improvement by 1.28% in EM-score but it also led to a weak deterioration by 0.12% in F$_1$-score. With both of them enabled, our proposed model achieved a 5.64% score improvement in EM-score and a 3.69% score improvement in F$_1$-score. The experimental results show that both named entity information and two-stage training mechanism are helpful to our model."
+      },
+      "page_number": null,
+      "token_count": 198,
+      "text": "To further investigate the effects of named entity information and two-stage training mechanism for our model, we apply ablation analysis to see the improvement brought by each of them, where $\\times $ refers to removing that part from our model.\n\nAs demonstrated in Table TABREF25, with named entity information enabled, two-stage training mechanism improved the result by 4.36% in EM-score and 3.8% in F$_1$-score. Without two-stage training mechanism, named entity information led to an improvement by 1.28% in EM-score but it also led to a weak deterioration by 0.12% in F$_1$-score. With both of them enabled, our proposed model achieved a 5.64% score improvement in EM-score and a 3.69% score improvement in F$_1$-score. The experimental results show that both named entity information and two-stage training mechanism are helpful to our model.",
+      "score": 0.028612012987012988,
+      "dense_score": 0.26911139488220215,
+      "bm25_score": 17.02904748262917,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0027",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Experimental Studies ::: Comparison with State-of-the-art Methods",
+      "paragraph_ids": [
+        "1908.06606:s14:p0",
+        "1908.06606:s14:p1"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s14:p0": "Since BERT has already achieved the state-of-the-art performance of question-answering, in this section we compare our proposed model with state-of-the-art question answering models (i.e. QANet BIBREF39) and BERT-Base BIBREF26. As BERT has two versions: BERT-Base and BERT-Large, due to the lack of computational resource, we can only compare with BERT-Base model instead of BERT-Large. Prediction layer is attached at the end of the original BERT-Base model and we fine tune it on our dataset. In this section, the named entity integration method is chosen to pure concatenation (Concatenate the named entity information on pathology report text and query text first and then concatenate contextualized representation and concatenated named entity information). Comparative results are summarized in Table TABREF23.",
+        "1908.06606:s14:p1": "Table TABREF23 indicates that our proposed model achieved the best performance both in EM-score and F$_1$-score with EM-score of 91.84% and F$_1$-score of 93.75%. QANet outperformed BERT-Base with 3.56% score in F$_1$-score but underperformed it with 0.75% score in EM-score. Compared with BERT-Base, our model led to a 5.64% performance improvement in EM-score and 3.69% in F$_1$-score. Although our model didn't outperform much with QANet in F$_1$-score (only 0.13%), our model significantly outperformed it with 6.39% score in EM-score."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Since BERT has already achieved the state-of-the-art performance of question-answering, in this section we compare our proposed model with state-of-the-art question answering models (i.e. QANet BIBREF39) and BERT-Base BIBREF26. As BERT has two versions: BERT-Base and BERT-Large, due to the lack of computational resource, we can only compare with BERT-Base model instead of BERT-Large. Prediction layer is attached at the end of the original BERT-Base model and we fine tune it on our dataset. In this section, the named entity integration method is chosen to pure concatenation (Concatenate the named entity information on pathology report text and query text first and then concatenate contextualized representation and concatenated named entity information). Comparative results are summarized in Table TABREF23.\n\nTable TABREF23 indicates that our proposed model achieved the best performance both in EM-score and F$_1$-score with EM-score of 91.84% and F",
+      "score": 0.02792120864410021,
+      "dense_score": 0.26190632581710815,
+      "bm25_score": 18.311675554311368,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0034",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Experimental Studies ::: Data Integration Analysis",
+      "paragraph_ids": [
+        "1908.06606:s17:p1",
+        "1908.06606:s17:p2",
+        "1908.06606:s17:p3"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s17:p1": "As indicated in Table TABREF30, The model trained by mixed data outperforms 2 of the 3 original tasks in EM-score with 81.55% for proximal resection margin and 86.85% for distal resection margin. The performance on tumor size declined by 1.57% score in EM-score and 3.14% score in F$_1$-score but they were still above 90%. 0.69% and 0.37% score improvement in EM-score was brought by shared model for proximal and distal resection margin prediction. Meanwhile F$_1$-score for those two tasks declined 3.11% and 0.77% score.",
+        "1908.06606:s17:p2": "Then we investigate the performance on model with two-stage training and named entity information. In this experiment, pre-training process only use the specific dataset not the mixed data. From Table TABREF31 we can observe that the performance on proximal and distal resection margin achieved the best performance on both EM-score and F$_1$-score. Compared with Table TABREF30, the best performance on proximal resection margin improved by 6.9% in EM-score and 7.94% in F$_1$-score. Meanwhile, the best performance on distal resection margin improved by 5.56% in EM-score and 6.32% in F$_1$-score. Other performances also usually improved a lot. This proves the usefulness of two-stage training and named entity information as well.",
+        "1908.06606:s17:p3": "Lastly, we fine tune the model for each task with a pre-trained parameter. Table TABREF32 summarizes the result. (Add some explanations for the Table TABREF32). Comparing Table TABREF32 with Table TABREF31, using mixed-data pre-trained parameters can significantly improve the model performance than task-specific data trained model. Except tumor size, the result was improved by 0.52% score in EM-score, 1.39% score in F$_1$-score for proximal resection margin and 2.6% score in EM-score, 2.96% score in F$_1$-score for distal resection margin. This proves mixed-data pre-trained parameters can lead to a great benefit for specific task. Meanwhile, the model performance on other tasks which are not trained in the final stage was also improved from around 0 to 60 or 70 percent. This proves that there is commonality between different tasks and our proposed QA-CTS task make this learnable. In conclusion, to achieve the best performance for a specific dataset, pre-training the model in multiple datasets and then fine tuning the model on the specific dataset is the best way."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "_1$-score for those two tasks declined 3.11% and 0.77% score.\n\nThen we investigate the performance on model with two-stage training and named entity information. In this experiment, pre-training process only use the specific dataset not the mixed data. From Table TABREF31 we can observe that the performance on proximal and distal resection margin achieved the best performance on both EM-score and F$_1$-score. Compared with Table TABREF30, the best performance on proximal resection margin improved by 6.9% in EM-score and 7.94% in F$_1$-score. Meanwhile, the best performance on distal resection margin improved by 5.56% in EM-score and 6.32% in F$_1$-score. Other performances also usually improved a lot. This proves the usefulness of two-stage training and named entity information as well.\n\nLastly, we fine tune the model for each task with a pre-trained parameter. Table TABREF32 sum",
+      "score": 0.029418126757516764,
+      "dense_score": 0.33127325773239136,
+      "bm25_score": 13.31360992221118,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0023",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Experimental Studies",
+      "paragraph_ids": [
+        "1908.06606:s11:p0"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s11:p0": "In this section, we devote to experimentally evaluating our proposed task and approach. The best results in tables are in bold."
+      },
+      "page_number": null,
+      "token_count": 25,
+      "text": "In this section, we devote to experimentally evaluating our proposed task and approach. The best results in tables are in bold.",
+      "score": 0.0315136476426799,
+      "dense_score": 0.32534000277519226,
+      "bm25_score": 4.5107189516530095,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.06606:c0030",
+      "paper_id": "1908.06606",
+      "paper_title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+      "section": "Experimental Studies ::: Comparisons Between Two Integration Methods",
+      "paragraph_ids": [
+        "1908.06606:s16:p0",
+        "1908.06606:s16:p1"
+      ],
+      "paragraph_texts": {
+        "1908.06606:s16:p0": "There are two methods to integrate named entity information into existing model, we experimentally compare these two integration methods. As named entity recognition has been applied on both pathology report text and query text, there will be two integration here. One is for two named entity information and the other is for contextualized representation and integrated named entity information. For multi-head attention BIBREF30, we set heads number $h = 16$ with 256-dimension hidden vector size for each head.",
+        "1908.06606:s16:p1": "From Table TABREF27, we can observe that applying concatenation on both periods achieved the best performance on both EM-score and F$_1$-score. Unfortunately, applying multi-head attention on both period one and period two can not reach convergence in our experiments. This probably because it makes the model too complex to train. The difference on other two methods are the order of concatenation and multi-head attention. Applying multi-head attention on two named entity information $I_{nt}$ and $I_{nq}$ first achieved a better performance with 89.87% in EM-score and 92.88% in F$_1$-score. Applying Concatenation first can only achieve 80.74% in EM-score and 84.42% in F$_1$-score. This is probably due to the processing depth of hidden vectors and dataset size. BERT's output has been modified after many layers but named entity information representation is very close to input. With big amount of parameters in multi-head attention, it requires massive training to find out the optimal parameters. However, our dataset is significantly smaller than what pre-trained BERT uses. This probably can also explain why applying multi-head attention method on both periods can not converge."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "There are two methods to integrate named entity information into existing model, we experimentally compare these two integration methods. As named entity recognition has been applied on both pathology report text and query text, there will be two integration here. One is for two named entity information and the other is for contextualized representation and integrated named entity information. For multi-head attention BIBREF30, we set heads number $h = 16$ with 256-dimension hidden vector size for each head.\n\nFrom Table TABREF27, we can observe that applying concatenation on both periods achieved the best performance on both EM-score and F$_1$-score. Unfortunately, applying multi-head attention on both period one and period two can not reach convergence in our experiments. This probably because it makes the model too complex to train. The difference on other two methods are the order of concatenation and multi-head attention. Applying multi-head attention on two named entity information $I_{nt}$ and $I_{nq}$ first achieved a better performance with 89.",
+      "score": 0.027526395173453996,
+      "dense_score": 0.26870208978652954,
+      "bm25_score": 13.968949933751935,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 19,
+  "spans": 11,
+  "stop": "budget exhausted",
+  "comparison_evidence": [
+    {
+      "paper_id": "1909.00694",
+      "dimension": "methodology",
+      "evidence_excerpt": "In this paper, we propose to propagate affective polarity using discourse relations.",
+      "citation": "[E1]",
+      "section": "Abstract"
+    },
+    {
+      "paper_id": "1909.00694",
+      "dimension": "dataset",
+      "evidence_excerpt": "Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data.",
+      "citation": "[E1]",
+      "section": "Abstract"
+    },
+    {
+      "paper_id": "1909.00694",
+      "dimension": "model",
+      "evidence_excerpt": "As for ${\\rm Encoder}$, we compared two types of neural networks: BiGRU and BERT.",
+      "citation": "[E2]",
+      "section": "Experiments ::: Model Configurations"
+    },
+    {
+      "paper_id": "1909.00694",
+      "dimension": "metrics",
+      "evidence_excerpt": "Not found in the selected text.",
+      "citation": "",
+      "section": null
+    },
+    {
+      "paper_id": "1909.00694",
+      "dimension": "reported_results",
+      "evidence_excerpt": "Not found in the selected text.",
+      "citation": "",
+      "section": null
+    },
+    {
+      "paper_id": "2003.07723",
+      "dimension": "methodology",
+      "evidence_excerpt": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+      "citation": "[E3]",
+      "section": "Abstract"
+    },
+    {
+      "paper_id": "2003.07723",
+      "dimension": "dataset",
+      "evidence_excerpt": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+      "citation": "[E4]",
+      "section": "Abstract"
+    },
+    {
+      "paper_id": "2003.07723",
+      "dimension": "model",
+      "evidence_excerpt": "We train BERT for 10 epochs (with a batch size of 8), optimize with entropy loss, and report F1-micro on the test set.",
+      "citation": "[E5]",
+      "section": "Modeling"
+    },
+    {
+      "paper_id": "2003.07723",
+      "dimension": "metrics",
+      "evidence_excerpt": "Precision is mostly higher than recall.",
+      "citation": "[E6]",
+      "section": "Modeling"
+    },
+    {
+      "paper_id": "2003.07723",
+      "dimension": "reported_results",
+      "evidence_excerpt": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+      "citation": "[E4]",
+      "section": "Abstract"
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "methodology",
+      "evidence_excerpt": "In this paper, we present a question answering based clinical text structuring (QA-CTS) task to unify different specific tasks and make dataset shareable.",
+      "citation": "[E7]",
+      "section": "Abstract"
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "dataset",
+      "evidence_excerpt": "Traditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation.",
+      "citation": "[E7]",
+      "section": "Abstract"
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "model",
+      "evidence_excerpt": "The main motivation of introducing pre-trained language model is to solve the shortage of labeled data and polysemy problem.",
+      "citation": "[E8]",
+      "section": "Related Work ::: Pre-trained Language Model"
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "metrics",
+      "evidence_excerpt": "Not found in the selected text.",
+      "citation": "",
+      "section": null
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "reported_results",
+      "evidence_excerpt": "Not found in the selected text.",
+      "citation": "",
+      "section": null
+    }
+  ],
+  "contrast": "Extractive contrast (methodology): 1909.00694 [E1] In this paper, we propose to propagate affective polarity using discourse relations. versus 2003.07723 [E3] Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. versus 1908.06606 [E7] In this paper, we present a question answering based clinical text structuring (QA-CTS) task to unify different specific tasks and make dataset shareable.",
+  "plan": {
+    "task": "compare",
+    "question": "Compare these three papers by methodology, dataset, model, metrics and reported results. Mark missing information and avoid ranking unlike tasks.",
+    "jobs": [
+      {
+        "paper_id": "1909.00694",
+        "dimension": "methodology",
+        "query": "What methodology and model architecture are proposed?",
+        "section": null
+      },
+      {
+        "paper_id": "1909.00694",
+        "dimension": "dataset",
+        "query": "Which datasets and corpora are used in the experiments?",
+        "section": null
+      },
+      {
+        "paper_id": "1909.00694",
+        "dimension": "model",
+        "query": "Which neural model or language model is used?",
+        "section": null
+      },
+      {
+        "paper_id": "1909.00694",
+        "dimension": "metrics",
+        "query": "Which evaluation metrics are used to evaluate the model?",
+        "section": null
+      },
+      {
+        "paper_id": "1909.00694",
+        "dimension": "reported_results",
+        "query": "What numerical experimental results and scores are reported?",
+        "section": null
+      },
+      {
+        "paper_id": "2003.07723",
+        "dimension": "methodology",
+        "query": "What methodology and model architecture are proposed?",
+        "section": null
+      },
+      {
+        "paper_id": "2003.07723",
+        "dimension": "dataset",
+        "query": "Which datasets and corpora are used in the experiments?",
+        "section": null
+      },
+      {
+        "paper_id": "2003.07723",
+        "dimension": "model",
+        "query": "Which neural model or language model is used?",
+        "section": null
+      },
+      {
+        "paper_id": "2003.07723",
+        "dimension": "metrics",
+        "query": "Which evaluation metrics are used to evaluate the model?",
+        "section": null
+      },
+      {
+        "paper_id": "2003.07723",
+        "dimension": "reported_results",
+        "query": "What numerical experimental results and scores are reported?",
+        "section": null
+      },
+      {
+        "paper_id": "1908.06606",
+        "dimension": "methodology",
+        "query": "What methodology and model architecture are proposed?",
+        "section": null
+      },
+      {
+        "paper_id": "1908.06606",
+        "dimension": "dataset",
+        "query": "Which datasets and corpora are used in the experiments?",
+        "section": null
+      },
+      {
+        "paper_id": "1908.06606",
+        "dimension": "model",
+        "query": "Which neural model or language model is used?",
+        "section": null
+      },
+      {
+        "paper_id": "1908.06606",
+        "dimension": "metrics",
+        "query": "Which evaluation metrics are used to evaluate the model?",
+        "section": null
+      },
+      {
+        "paper_id": "1908.06606",
+        "dimension": "reported_results",
+        "query": "What numerical experimental results and scores are reported?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Compare these three papers by methodology, dataset, model, metrics and reported results. Mark missing information and avoid ranking unlike tasks.",
+      "output": {
+        "task": "compare",
+        "question": "Compare these three papers by methodology, dataset, model, metrics and reported results. Mark missing information and avoid ranking unlike tasks.",
+        "jobs": [
+          {
+            "paper_id": "1909.00694",
+            "dimension": "methodology",
+            "query": "What methodology and model architecture are proposed?",
+            "section": null
+          },
+          {
+            "paper_id": "1909.00694",
+            "dimension": "dataset",
+            "query": "Which datasets and corpora are used in the experiments?",
+            "section": null
+          },
+          {
+            "paper_id": "1909.00694",
+            "dimension": "model",
+            "query": "Which neural model or language model is used?",
+            "section": null
+          },
+          {
+            "paper_id": "1909.00694",
+            "dimension": "metrics",
+            "query": "Which evaluation metrics are used to evaluate the model?",
+            "section": null
+          },
+          {
+            "paper_id": "1909.00694",
+            "dimension": "reported_results",
+            "query": "What numerical experimental results and scores are reported?",
+            "section": null
+          },
+          {
+            "paper_id": "2003.07723",
+            "dimension": "methodology",
+            "query": "What methodology and model architecture are proposed?",
+            "section": null
+          },
+          {
+            "paper_id": "2003.07723",
+            "dimension": "dataset",
+            "query": "Which datasets and corpora are used in the experiments?",
+            "section": null
+          },
+          {
+            "paper_id": "2003.07723",
+            "dimension": "model",
+            "query": "Which neural model or language model is used?",
+            "section": null
+          },
+          {
+            "paper_id": "2003.07723",
+            "dimension": "metrics",
+            "query": "Which evaluation metrics are used to evaluate the model?",
+            "section": null
+          },
+          {
+            "paper_id": "2003.07723",
+            "dimension": "reported_results",
+            "query": "What numerical experimental results and scores are reported?",
+            "section": null
+          },
+          {
+            "paper_id": "1908.06606",
+            "dimension": "methodology",
+            "query": "What methodology and model architecture are proposed?",
+            "section": null
+          },
+          {
+            "paper_id": "1908.06606",
+            "dimension": "dataset",
+            "query": "Which datasets and corpora are used in the experiments?",
+            "section": null
+          },
+          {
+            "paper_id": "1908.06606",
+            "dimension": "model",
+            "query": "Which neural model or language model is used?",
+            "section": null
+          },
+          {
+            "paper_id": "1908.06606",
+            "dimension": "metrics",
+            "query": "Which evaluation metrics are used to evaluate the model?",
+            "section": null
+          },
+          {
+            "paper_id": "1908.06606",
+            "dimension": "reported_results",
+            "query": "What numerical experimental results and scores are reported?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "What methodology and model architecture are proposed?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1909.00694",
+        "section": null
+      },
+      "output": [
+        "1909.00694:c0019",
+        "1909.00694:c0023",
+        "1909.00694:c0015",
+        "1909.00694:c0007",
+        "1909.00694:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "methodology",
+        "query": "What methodology and model architecture are proposed?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1909.00694:c0019",
+          "1909.00694:c0023",
+          "1909.00694:c0015",
+          "1909.00694:c0007"
+        ],
+        "reason": "methodology: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "In this paper, we propose to propagate affective polarity using discourse relations."
+        ]
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "Which datasets and corpora are used in the experiments?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1909.00694",
+        "section": null
+      },
+      "output": [
+        "1909.00694:c0032",
+        "1909.00694:c0017",
+        "1909.00694:c0021",
+        "1909.00694:c0015",
+        "1909.00694:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "dataset",
+        "query": "Which datasets and corpora are used in the experiments?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1909.00694:c0032"
+        ],
+        "reason": "dataset: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data."
+        ]
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "Which neural model or language model is used?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1909.00694",
+        "section": null
+      },
+      "output": [
+        "1909.00694:c0019",
+        "1909.00694:c0008",
+        "1909.00694:c0030",
+        "1909.00694:c0003",
+        "1909.00694:c0021"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "model",
+        "query": "Which neural model or language model is used?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "model: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "As for ${\\rm Encoder}$, we compared two types of neural networks: BiGRU and BERT."
+        ]
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "Which evaluation metrics are used to evaluate the model?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1909.00694",
+        "section": null
+      },
+      "output": [
+        "1909.00694:c0018",
+        "1909.00694:c0017",
+        "1909.00694:c0008",
+        "1909.00694:c0021",
+        "1909.00694:c0013"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "metrics",
+        "query": "Which evaluation metrics are used to evaluate the model?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1909.00694:c0018",
+          "1909.00694:c0017",
+          "1909.00694:c0008",
+          "1909.00694:c0021",
+          "1909.00694:c0013"
+        ],
+        "reason": "metrics: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "retry",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "Compare these three papers by methodology, dataset, model, metrics and reported results. Mark missing information and avoid ranking unlike tasks. Which evaluation metrics are used to evaluate the model?",
+        "method": "hybrid",
+        "top_k": 10,
+        "paper_id": "1909.00694",
+        "section": null
+      },
+      "output": [
+        "1909.00694:c0018",
+        "1909.00694:c0017",
+        "1909.00694:c0021",
+        "1909.00694:c0013",
+        "1909.00694:c0030",
+        "1909.00694:c0036",
+        "1909.00694:c0009",
+        "1909.00694:c0032",
+        "1909.00694:c0023",
+        "1909.00694:c0035"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "metrics",
+        "query": "Which evaluation metrics are used to evaluate the model?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1909.00694:c0018",
+          "1909.00694:c0017",
+          "1909.00694:c0021",
+          "1909.00694:c0013",
+          "1909.00694:c0030",
+          "1909.00694:c0036",
+          "1909.00694:c0009",
+          "1909.00694:c0032",
+          "1909.00694:c0023",
+          "1909.00694:c0035"
+        ],
+        "reason": "metrics: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "What numerical experimental results and scores are reported?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1909.00694",
+        "section": null
+      },
+      "output": [
+        "1909.00694:c0034",
+        "1909.00694:c0013",
+        "1909.00694:c0014",
+        "1909.00694:c0010",
+        "1909.00694:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "reported_results",
+        "query": "What numerical experimental results and scores are reported?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1909.00694:c0034",
+          "1909.00694:c0013",
+          "1909.00694:c0014",
+          "1909.00694:c0010",
+          "1909.00694:c0000"
+        ],
+        "reason": "reported_results: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "retry",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "Compare these three papers by methodology, dataset, model, metrics and reported results. Mark missing information and avoid ranking unlike tasks. What numerical experimental results and scores are reported?",
+        "method": "hybrid",
+        "top_k": 10,
+        "paper_id": "1909.00694",
+        "section": null
+      },
+      "output": [
+        "1909.00694:c0013",
+        "1909.00694:c0016",
+        "1909.00694:c0036",
+        "1909.00694:c0034",
+        "1909.00694:c0018",
+        "1909.00694:c0032",
+        "1909.00694:c0009",
+        "1909.00694:c0014",
+        "1909.00694:c0022",
+        "1909.00694:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "reported_results",
+        "query": "What numerical experimental results and scores are reported?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1909.00694:c0013",
+          "1909.00694:c0016",
+          "1909.00694:c0036",
+          "1909.00694:c0034",
+          "1909.00694:c0018",
+          "1909.00694:c0032",
+          "1909.00694:c0009",
+          "1909.00694:c0014",
+          "1909.00694:c0022",
+          "1909.00694:c0000"
+        ],
+        "reason": "reported_results: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "What methodology and model architecture are proposed?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "2003.07723",
+        "section": null
+      },
+      "output": [
+        "2003.07723:c0007",
+        "2003.07723:c0050",
+        "2003.07723:c0066",
+        "2003.07723:c0049",
+        "2003.07723:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2003.07723",
+        "dimension": "methodology",
+        "query": "What methodology and model architecture are proposed?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "2003.07723:c0007",
+          "2003.07723:c0050",
+          "2003.07723:c0066",
+          "2003.07723:c0049"
+        ],
+        "reason": "methodology: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset."
+        ]
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "Which datasets and corpora are used in the experiments?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "2003.07723",
+        "section": null
+      },
+      "output": [
+        "2003.07723:c0020",
+        "2003.07723:c0006",
+        "2003.07723:c0017",
+        "2003.07723:c0061",
+        "2003.07723:c0001"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2003.07723",
+        "dimension": "dataset",
+        "query": "Which datasets and corpora are used in the experiments?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "2003.07723:c0061"
+        ],
+        "reason": "dataset: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset."
+        ]
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "Which neural model or language model is used?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "2003.07723",
+        "section": null
+      },
+      "output": [
+        "2003.07723:c0049",
+        "2003.07723:c0050",
+        "2003.07723:c0019",
+        "2003.07723:c0048",
+        "2003.07723:c0007"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2003.07723",
+        "dimension": "model",
+        "query": "Which neural model or language model is used?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "2003.07723:c0050",
+          "2003.07723:c0007"
+        ],
+        "reason": "model: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "We train BERT for 10 epochs (with a batch size of 8), optimize with entropy loss, and report F1-micro on the test set."
+        ]
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "Which evaluation metrics are used to evaluate the model?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "2003.07723",
+        "section": null
+      },
+      "output": [
+        "2003.07723:c0040",
+        "2003.07723:c0050",
+        "2003.07723:c0042",
+        "2003.07723:c0028",
+        "2003.07723:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2003.07723",
+        "dimension": "metrics",
+        "query": "Which evaluation metrics are used to evaluate the model?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "2003.07723:c0040",
+          "2003.07723:c0042",
+          "2003.07723:c0028",
+          "2003.07723:c0000"
+        ],
+        "reason": "metrics: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "Precision is mostly higher than recall."
+        ]
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "What numerical experimental results and scores are reported?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "2003.07723",
+        "section": null
+      },
+      "output": [
+        "2003.07723:c0060",
+        "2003.07723:c0041",
+        "2003.07723:c0066",
+        "2003.07723:c0042",
+        "2003.07723:c0001"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2003.07723",
+        "dimension": "reported_results",
+        "query": "What numerical experimental results and scores are reported?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "2003.07723:c0060",
+          "2003.07723:c0041",
+          "2003.07723:c0066",
+          "2003.07723:c0042"
+        ],
+        "reason": "reported_results: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset."
+        ]
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "What methodology and model architecture are proposed?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1908.06606",
+        "section": null
+      },
+      "output": [
+        "1908.06606:c0042",
+        "1908.06606:c0036",
+        "1908.06606:c0044",
+        "1908.06606:c0000",
+        "1908.06606:c0045"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.06606",
+        "dimension": "methodology",
+        "query": "What methodology and model architecture are proposed?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1908.06606:c0042",
+          "1908.06606:c0036",
+          "1908.06606:c0044",
+          "1908.06606:c0045"
+        ],
+        "reason": "methodology: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "In this paper, we present a question answering based clinical text structuring (QA-CTS) task to unify different specific tasks and make dataset shareable."
+        ]
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "Which datasets and corpora are used in the experiments?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1908.06606",
+        "section": null
+      },
+      "output": [
+        "1908.06606:c0024",
+        "1908.06606:c0006",
+        "1908.06606:c0038",
+        "1908.06606:c0033",
+        "1908.06606:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.06606",
+        "dimension": "dataset",
+        "query": "Which datasets and corpora are used in the experiments?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1908.06606:c0006"
+        ],
+        "reason": "dataset: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "Traditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation."
+        ]
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "Which neural model or language model is used?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1908.06606",
+        "section": null
+      },
+      "output": [
+        "1908.06606:c0010",
+        "1908.06606:c0017",
+        "1908.06606:c0026",
+        "1908.06606:c0015",
+        "1908.06606:c0037"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.06606",
+        "dimension": "model",
+        "query": "Which neural model or language model is used?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "model: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "The main motivation of introducing pre-trained language model is to solve the shortage of labeled data and polysemy problem."
+        ]
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "Which evaluation metrics are used to evaluate the model?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1908.06606",
+        "section": null
+      },
+      "output": [
+        "1908.06606:c0025",
+        "1908.06606:c0024",
+        "1908.06606:c0036",
+        "1908.06606:c0035",
+        "1908.06606:c0029"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.06606",
+        "dimension": "metrics",
+        "query": "Which evaluation metrics are used to evaluate the model?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1908.06606:c0025",
+          "1908.06606:c0024",
+          "1908.06606:c0036",
+          "1908.06606:c0035",
+          "1908.06606:c0029"
+        ],
+        "reason": "metrics: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "retry",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "Compare these three papers by methodology, dataset, model, metrics and reported results. Mark missing information and avoid ranking unlike tasks. Which evaluation metrics are used to evaluate the model?",
+        "method": "hybrid",
+        "top_k": 10,
+        "paper_id": "1908.06606",
+        "section": null
+      },
+      "output": [
+        "1908.06606:c0024",
+        "1908.06606:c0033",
+        "1908.06606:c0036",
+        "1908.06606:c0027",
+        "1908.06606:c0035",
+        "1908.06606:c0025",
+        "1908.06606:c0034",
+        "1908.06606:c0029",
+        "1908.06606:c0037",
+        "1908.06606:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.06606",
+        "dimension": "metrics",
+        "query": "Which evaluation metrics are used to evaluate the model?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1908.06606:c0024",
+          "1908.06606:c0033",
+          "1908.06606:c0036",
+          "1908.06606:c0027",
+          "1908.06606:c0035",
+          "1908.06606:c0025",
+          "1908.06606:c0034",
+          "1908.06606:c0029",
+          "1908.06606:c0037",
+          "1908.06606:c0000"
+        ],
+        "reason": "metrics: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "What numerical experimental results and scores are reported?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1908.06606",
+        "section": null
+      },
+      "output": [
+        "1908.06606:c0023",
+        "1908.06606:c0029",
+        "1908.06606:c0044",
+        "1908.06606:c0045",
+        "1908.06606:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.06606",
+        "dimension": "reported_results",
+        "query": "What numerical experimental results and scores are reported?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1908.06606:c0023",
+          "1908.06606:c0029",
+          "1908.06606:c0044",
+          "1908.06606:c0045",
+          "1908.06606:c0000"
+        ],
+        "reason": "reported_results: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "retry",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "Compare these three papers by methodology, dataset, model, metrics and reported results. Mark missing information and avoid ranking unlike tasks. What numerical experimental results and scores are reported?",
+        "method": "hybrid",
+        "top_k": 10,
+        "paper_id": "1908.06606",
+        "section": null
+      },
+      "output": [
+        "1908.06606:c0033",
+        "1908.06606:c0024",
+        "1908.06606:c0034",
+        "1908.06606:c0036",
+        "1908.06606:c0000",
+        "1908.06606:c0029",
+        "1908.06606:c0045",
+        "1908.06606:c0027",
+        "1908.06606:c0030",
+        "1908.06606:c0037"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.06606",
+        "dimension": "reported_results",
+        "query": "What numerical experimental results and scores are reported?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1908.06606:c0033",
+          "1908.06606:c0024",
+          "1908.06606:c0034",
+          "1908.06606:c0036",
+          "1908.06606:c0000",
+          "1908.06606:c0029",
+          "1908.06606:c0045",
+          "1908.06606:c0027",
+          "1908.06606:c0030",
+          "1908.06606:c0037"
+        ],
+        "reason": "reported_results: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1909.00694:c0000",
+          "1909.00694:c0000",
+          "1909.00694:c0019",
+          "2003.07723:c0000",
+          "2003.07723:c0001",
+          "2003.07723:c0049",
+          "2003.07723:c0050",
+          "2003.07723:c0001",
+          "1908.06606:c0000",
+          "1908.06606:c0000",
+          "1908.06606:c0010"
+        ]
+      },
+      "output": {
+        "raw_answer": "[E1] Minimally Supervised Learning of Affective Events Using Discourse Relations: In this paper, we propose to propagate affective polarity using discourse relations.\n[E2] Minimally Supervised Learning of Affective Events Using Discourse Relations: As for ${\\rm Encoder}$, we compared two types of neural networks: BiGRU and BERT.\n[E3] PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+        "fallback": false,
+        "citation_mode": "Extractive comparison"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "E8"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1909.00694",
+      "dimension": "methodology",
+      "found": true
+    },
+    {
+      "paper_id": "1909.00694",
+      "dimension": "dataset",
+      "found": true
+    },
+    {
+      "paper_id": "1909.00694",
+      "dimension": "model",
+      "found": true
+    },
+    {
+      "paper_id": "1909.00694",
+      "dimension": "metrics",
+      "found": false
+    },
+    {
+      "paper_id": "1909.00694",
+      "dimension": "reported_results",
+      "found": false
+    },
+    {
+      "paper_id": "2003.07723",
+      "dimension": "methodology",
+      "found": true
+    },
+    {
+      "paper_id": "2003.07723",
+      "dimension": "dataset",
+      "found": true
+    },
+    {
+      "paper_id": "2003.07723",
+      "dimension": "model",
+      "found": true
+    },
+    {
+      "paper_id": "2003.07723",
+      "dimension": "metrics",
+      "found": true
+    },
+    {
+      "paper_id": "2003.07723",
+      "dimension": "reported_results",
+      "found": true
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "methodology",
+      "found": true
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "dataset",
+      "found": true
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "model",
+      "found": true
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "metrics",
+      "found": false
+    },
+    {
+      "paper_id": "1908.06606",
+      "dimension": "reported_results",
+      "found": false
+    }
+  ],
+  "retry_count": 4,
+  "elapsed_seconds": 18.247,
+  "verification_enabled": true,
+  "trace_id": "eb14e938c2e9",
+  "timestamp_utc": "2026-12-20T15:50:10.964246+00:00"
+}

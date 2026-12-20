@@ -1,0 +1,311 @@
+{
+  "answer": "Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data. [E1]",
+  "answer_body": "Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data.",
+  "answer_type": "Extractive answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "1909.00694:c0000",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1909.00694:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s0:p0": "Recognizing affective events that trigger positive or negative sentiment has a wide range of natural language processing applications but remains a challenging problem mainly because the polarity of an event is not necessarily predictable from its constituent words. In this paper, we propose to propagate affective polarity using discourse relations. Our method is simple and only requires a very small seed lexicon and a large raw corpus. Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data. It also improves supervised learning results when labeled data are small."
+      },
+      "page_number": null,
+      "token_count": 109,
+      "text": "Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data.",
+      "score": 0.027637721755368813,
+      "dense_score": 0.15499457716941833,
+      "bm25_score": 6.106434858729876,
+      "method": "hybrid",
+      "quotes": [
+        "Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data."
+      ]
+    }
+  },
+  "raw_answer": "Japanese [E1]",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Extractive answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "context": [
+    {
+      "chunk_id": "1909.00694:c0017",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Experiments ::: Dataset ::: ACP (ACP Corpus)",
+      "paragraph_ids": [
+        "1909.00694:s13:p0",
+        "1909.00694:s13:p1",
+        "1909.00694:s13:p2",
+        "1909.00694:s13:p3",
+        "1909.00694:s13:p4",
+        "1909.00694:s13:p5",
+        "1909.00694:s13:p6",
+        "1909.00694:s13:p8",
+        "1909.00694:s13:p9"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s13:p0": "We used the latest version of the ACP Corpus BIBREF12 for evaluation. It was used for (semi-)supervised training as well. Extracted from Japanese websites using HTML layouts and linguistic patterns, the dataset covered various genres. For example, the following two sentences were labeled positive and negative, respectively:",
+        "1909.00694:s13:p1": ". 作業が楽だ。",
+        "1909.00694:s13:p2": "The work is easy.",
+        "1909.00694:s13:p3": ". 駐車場がない。",
+        "1909.00694:s13:p4": "There is no parking lot.",
+        "1909.00694:s13:p5": "Although the ACP corpus was originally constructed in the context of sentiment analysis, we found that it could roughly be regarded as a collection of affective events. We parsed each sentence and extracted the last clause in it. The train/dev/test split of the data is shown in Table TABREF19.",
+        "1909.00694:s13:p6": "The objective function for supervised training is:",
+        "1909.00694:s13:p8": "where $v_i$ is the $i$-th event, $R_i$ is the reference score of $v_i$, and $N_{\\rm ACP}$ is the number of the events of the ACP Corpus.",
+        "1909.00694:s13:p9": "To optimize the hyperparameters, we used the dev set of the ACP Corpus. For the evaluation, we used the test set of the ACP Corpus. The model output was classified as positive if $p(x) > 0$ and negative if $p(x) \\le 0$."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We used the latest version of the ACP Corpus BIBREF12 for evaluation. It was used for (semi-)supervised training as well. Extracted from Japanese websites using HTML layouts and linguistic patterns, the dataset covered various genres. For example, the following two sentences were labeled positive and negative, respectively:\n\n. 作業が楽だ。\n\nThe work is easy.\n\n. 駐車場がない。\n\nThere is no parking lot.\n\nAlthough the ACP corpus was originally constructed in the context of sentiment analysis, we found that it could roughly be regarded as a collection of affective events. We parsed each sentence and extracted the last clause in it. The train/dev/test split of the data is shown in Table TABREF19.\n\nThe objective function for supervised training is:\n\nwhere $v_i$ is the $i$-th event, $R_i$ is the reference score of $v_i$, and $N_{\\rm ACP}$ is the number of the events of the ACP Corpus.\n\nTo optimize the",
+      "score": 0.030330882352941176,
+      "dense_score": 0.29067668318748474,
+      "bm25_score": 5.973798665573487,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0021",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Experiments ::: Results and Discussion",
+      "paragraph_ids": [
+        "1909.00694:s15:p1",
+        "1909.00694:s15:p2",
+        "1909.00694:s15:p3",
+        "1909.00694:s15:p4"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s15:p1": "Table TABREF23 shows accuracy. As the Random baseline suggests, positive and negative labels were distributed evenly. The Random+Seed baseline made use of the seed lexicon and output the corresponding label (or the reverse of it for negation) if the event's predicate is in the seed lexicon. We can see that the seed lexicon itself had practically no impact on prediction.",
+        "1909.00694:s15:p2": "The models in the top block performed considerably better than the random baselines. The performance gaps with their (semi-)supervised counterparts, shown in the middle block, were less than 7%. This demonstrates the effectiveness of discourse relation-based label propagation.",
+        "1909.00694:s15:p3": "Comparing the model variants, we obtained the highest score with the BiGRU encoder trained with the AL+CA+CO dataset. BERT was competitive but its performance went down if CA and CO were used in addition to AL. We conjecture that BERT was more sensitive to noises found more frequently in CA and CO.",
+        "1909.00694:s15:p4": "Contrary to our expectations, supervised models (ACP) outperformed semi-supervised models (ACP+AL+CA+CO). This suggests that the training set of 0.6 million events is sufficiently large for training the models. For comparison, we trained the models with a subset (6,000 events) of the ACP dataset. As the results shown in Table TABREF24 demonstrate, our method is effective when labeled data are small."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Table TABREF23 shows accuracy. As the Random baseline suggests, positive and negative labels were distributed evenly. The Random+Seed baseline made use of the seed lexicon and output the corresponding label (or the reverse of it for negation) if the event's predicate is in the seed lexicon. We can see that the seed lexicon itself had practically no impact on prediction.\n\nThe models in the top block performed considerably better than the random baselines. The performance gaps with their (semi-)supervised counterparts, shown in the middle block, were less than 7%. This demonstrates the effectiveness of discourse relation-based label propagation.\n\nComparing the model variants, we obtained the highest score with the BiGRU encoder trained with the AL+CA+CO dataset. BERT was competitive but its performance went down if CA and CO were used in addition to AL. We conjecture that BERT was more sensitive to noises found more frequently in CA and CO.\n\nContrary to our expectations, supervised models (ACP) outperformed semi-supervised models (ACP+AL+CA+",
+      "score": 0.029437229437229435,
+      "dense_score": 0.3299240469932556,
+      "bm25_score": 4.053408761118321,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0004",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1909.00694:s1:p2",
+        "1909.00694:s1:p3"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s1:p2": "In this paper, we propose a simple and effective method for learning affective events that only requires a very small seed lexicon and a large raw corpus. As illustrated in Figure FIGREF1, our key idea is that we can exploit discourse relations BIBREF4 to efficiently propagate polarity from seed predicates that directly report one's emotions (e.g., “to be glad” is positive). Suppose that events $x_1$ are $x_2$ are in the discourse relation of Cause (i.e., $x_1$ causes $x_2$). If the seed lexicon suggests $x_2$ is positive, $x_1$ is also likely to be positive because it triggers the positive emotion. The fact that $x_2$ is known to be negative indicates the negative polarity of $x_1$. Similarly, if $x_1$ and $x_2$ are in the discourse relation of Concession (i.e., $x_2$ in spite of $x_1$), the reverse of $x_2$'s polarity can be propagated to $x_1$. Even if $x_2$'s polarity is not known in advance, we can exploit the tendency of $x_1$ and $x_2$ to be of the same polarity (for Cause) or of the reverse polarity (for Concession) although the heuristic is not exempt from counterexamples. We transform this idea into objective functions and train neural network models that predict the polarity of a given event.",
+        "1909.00694:s1:p3": "We trained the models using a Japanese web corpus. Given the minimum amount of supervision, they performed well. In addition, the combination of annotated and unannotated data yielded a gain over a purely supervised baseline when labeled data were small."
+      },
+      "page_number": null,
+      "token_count": 52,
+      "text": "event.\n\nWe trained the models using a Japanese web corpus. Given the minimum amount of supervision, they performed well. In addition, the combination of annotated and unannotated data yielded a gain over a purely supervised baseline when labeled data were small.",
+      "score": 0.028958333333333336,
+      "dense_score": 0.33985477685928345,
+      "bm25_score": 3.619403420283417,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0015",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Experiments ::: Dataset ::: AL, CA, and CO",
+      "paragraph_ids": [
+        "1909.00694:s12:p0",
+        "1909.00694:s12:p1",
+        "1909.00694:s12:p2",
+        "1909.00694:s12:p3"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s12:p0": "As a raw corpus, we used a Japanese web corpus that was compiled through the procedures proposed by BIBREF13. To extract event pairs tagged with discourse relations, we used the Japanese dependency parser KNP and in-house postprocessing scripts BIBREF14. KNP used hand-written rules to segment each sentence into what we conventionally called clauses (mostly consecutive text chunks), each of which contained one main predicate. KNP also identified the discourse relations of event pairs if explicit discourse connectives BIBREF4 such as “ので” (because) and “のに” (in spite of) were present. We treated Cause/Reason (原因・理由) and Condition (条件) in the original tagset BIBREF15 as Cause and Concession (逆接) as Concession, respectively. Here is an example of event pair extraction.",
+        "1909.00694:s12:p1": ". 重大な失敗を犯したので、仕事をクビになった。",
+        "1909.00694:s12:p2": "Because [I] made a serious mistake, [I] got fired.",
+        "1909.00694:s12:p3": "From this sentence, we extracted the event pair of “重大な失敗を犯す” ([I] make a serious mistake) and “仕事をクビになる” ([I] get fired), and tagged it with Cause."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "As a raw corpus, we used a Japanese web corpus that was compiled through the procedures proposed by BIBREF13. To extract event pairs tagged with discourse relations, we used the Japanese dependency parser KNP and in-house postprocessing scripts BIBREF14. KNP used hand-written rules to segment each sentence into what we conventionally called clauses (mostly consecutive text chunks), each of which contained one main predicate. KNP also identified the discourse relations of event pairs if explicit discourse connectives BIBREF4 such as “ので” (because) and “のに” (in spite of) were present. We treated Cause/Reason (原因・理由) and Condition (条件) in the original tagset BIBREF15 as Cause and Concession (逆接) as Concession, respectively. Here is an example of event pair extraction.\n\n. 重大な失敗を犯したので、仕事をクビになった。\n\nBecause [I] made a serious mistake, [I] got fired.\n\nFrom this",
+      "score": 0.028949545078577336,
+      "dense_score": 0.18642114102840424,
+      "bm25_score": 6.6672143340155685,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0000",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1909.00694:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s0:p0": "Recognizing affective events that trigger positive or negative sentiment has a wide range of natural language processing applications but remains a challenging problem mainly because the polarity of an event is not necessarily predictable from its constituent words. In this paper, we propose to propagate affective polarity using discourse relations. Our method is simple and only requires a very small seed lexicon and a large raw corpus. Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data. It also improves supervised learning results when labeled data are small."
+      },
+      "page_number": null,
+      "token_count": 109,
+      "text": "Recognizing affective events that trigger positive or negative sentiment has a wide range of natural language processing applications but remains a challenging problem mainly because the polarity of an event is not necessarily predictable from its constituent words. In this paper, we propose to propagate affective polarity using discourse relations. Our method is simple and only requires a very small seed lexicon and a large raw corpus. Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data. It also improves supervised learning results when labeled data are small.",
+      "score": 0.027637721755368813,
+      "dense_score": 0.15499457716941833,
+      "bm25_score": 6.106434858729876,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "What language is used in the data?",
+    "jobs": [
+      {
+        "paper_id": "1909.00694",
+        "dimension": "language",
+        "query": "What language is used in the data?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What language is used in the data?",
+      "output": {
+        "task": "qa",
+        "question": "What language is used in the data?",
+        "jobs": [
+          {
+            "paper_id": "1909.00694",
+            "dimension": "language",
+            "query": "What language is used in the data?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "What language is used in the data?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1909.00694",
+        "section": null
+      },
+      "output": [
+        "1909.00694:c0017",
+        "1909.00694:c0021",
+        "1909.00694:c0004",
+        "1909.00694:c0015",
+        "1909.00694:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "language",
+        "query": "What language is used in the data?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1909.00694:c0021",
+          "1909.00694:c0015"
+        ],
+        "reason": "language: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1909.00694:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "Japanese [E1]",
+        "fallback": true,
+        "citation_mode": "Extractive answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1909.00694",
+      "dimension": "language",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 1.527,
+  "verification_enabled": true,
+  "trace_id": "17d6bd2d0b7a",
+  "timestamp_utc": "2026-12-20T16:18:27.511131+00:00"
+}

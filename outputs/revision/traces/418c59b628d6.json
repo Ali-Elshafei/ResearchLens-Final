@@ -1,0 +1,401 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "answer_body": "unanswerable",
+  "answer_type": "Abstention",
+  "sources": {},
+  "raw_answer": "",
+  "generation_error": null,
+  "generation_attempted": false,
+  "abstained": true,
+  "citation_mode": "Abstention",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "1909.10481:c0051",
+      "paper_id": "1909.10481",
+      "paper_title": "Cross-Lingual Natural Language Generation via Pre-Training",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.10481:caption12"
+      ],
+      "paragraph_texts": {
+        "1909.10481:caption12": "Figure 3: Examples of generated questions by XNLG and the baselines in four directions (En-En,En-Zh,Zh-En and Zh-Zh). “*”: Because XLM is not designed for cross-lingual NLG, it is hard to produce meaningful sentences for En-Zh-QG and Zh-Zh-QG."
+      },
+      "page_number": null,
+      "token_count": 83,
+      "text": "Figure 3: Examples of generated questions by XNLG and the baselines in four directions (En-En,En-Zh,Zh-En and Zh-Zh). “*”: Because XLM is not designed for cross-lingual NLG, it is hard to produce meaningful sentences for En-Zh-QG and Zh-Zh-QG.",
+      "score": 0.01639344262295082,
+      "dense_score": 0.33147919178009033,
+      "bm25_score": 0.0,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.10481:c0033",
+      "paper_id": "1909.10481",
+      "paper_title": "Cross-Lingual Natural Language Generation via Pre-Training",
+      "section": "Experiments ::: Abstractive Summarization ::: Zero-Shot Summarization",
+      "paragraph_ids": [
+        "1909.10481:s23:p0"
+      ],
+      "paragraph_texts": {
+        "1909.10481:s23:p0": "In the zero-shot setting, we only use English data for training, and directly evaluate the model on other languages. In Table TABREF22 and Table TABREF23, we present the results for French/Chinese AS, which are evaluated by the ROUGE-1, ROUGE-2 and ROUGE-L metrics. We also report the results of supervised AS in Table TABREF21 for reference. We find that Xnlg outperforms all the baseline models on both French and Chinese AS. Comparing with French, there is a larger gap between baselines and our model on zero-shot Chinese AS, which indicates that the error propagation issue is more serious on distant language pairs."
+      },
+      "page_number": null,
+      "token_count": 140,
+      "text": "In the zero-shot setting, we only use English data for training, and directly evaluate the model on other languages. In Table TABREF22 and Table TABREF23, we present the results for French/Chinese AS, which are evaluated by the ROUGE-1, ROUGE-2 and ROUGE-L metrics. We also report the results of supervised AS in Table TABREF21 for reference. We find that Xnlg outperforms all the baseline models on both French and Chinese AS. Comparing with French, there is a larger gap between baselines and our model on zero-shot Chinese AS, which indicates that the error propagation issue is more serious on distant language pairs.",
+      "score": 0.03131881575727918,
+      "dense_score": 0.2420709878206253,
+      "bm25_score": 3.1357770310879105,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.10481:c0030",
+      "paper_id": "1909.10481",
+      "paper_title": "Cross-Lingual Natural Language Generation via Pre-Training",
+      "section": "Experiments ::: Question Generation ::: English-Chinese Question Generation",
+      "paragraph_ids": [
+        "1909.10481:s20:p0"
+      ],
+      "paragraph_texts": {
+        "1909.10481:s20:p0": "In the zero-shot English-Chinese question generation experiments, we use Xlm and Pipeline (Xlm) as our baselines. Pipeline (Xlm) is a pipeline method that uses En-En-QG with Xlm to generate questions, and then translates the results to Chinese. Because there is no annotations for En-Zh-QG, we perform human evaluation studies for this setting. Table TABREF19 shows the human evaluation results, where our model surpasses all the baselines especially in terms of relatedness and correctness."
+      },
+      "page_number": null,
+      "token_count": 115,
+      "text": "In the zero-shot English-Chinese question generation experiments, we use Xlm and Pipeline (Xlm) as our baselines. Pipeline (Xlm) is a pipeline method that uses En-En-QG with Xlm to generate questions, and then translates the results to Chinese. Because there is no annotations for En-Zh-QG, we perform human evaluation studies for this setting. Table TABREF19 shows the human evaluation results, where our model surpasses all the baselines especially in terms of relatedness and correctness.",
+      "score": 0.015384615384615385,
+      "dense_score": 0.28693506121635437,
+      "bm25_score": 0.0,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.10481:c0041",
+      "paper_id": "1909.10481",
+      "paper_title": "Cross-Lingual Natural Language Generation via Pre-Training",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.10481:caption2"
+      ],
+      "paragraph_texts": {
+        "1909.10481:caption2": "Table 3: Human evaluation results of zero-shot Chinese-Chinese question generation. Rel is short for relatedness, Flu for fluency, and Corr for correctness. “*” indicates the improvements are significant at p < 0.05."
+      },
+      "page_number": null,
+      "token_count": 51,
+      "text": "Table 3: Human evaluation results of zero-shot Chinese-Chinese question generation. Rel is short for relatedness, Flu for fluency, and Corr for correctness. “*” indicates the improvements are significant at p < 0.05.",
+      "score": 0.015151515151515152,
+      "dense_score": 0.2496592402458191,
+      "bm25_score": 0.0,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.10481:c0025",
+      "paper_id": "1909.10481",
+      "paper_title": "Cross-Lingual Natural Language Generation via Pre-Training",
+      "section": "Experiments ::: Question Generation",
+      "paragraph_ids": [
+        "1909.10481:s17:p0",
+        "1909.10481:s17:p1"
+      ],
+      "paragraph_texts": {
+        "1909.10481:s17:p0": "We evaluate our model on the zero-shot cross-lingual answer-aware question generation task. The goal of question generation (QG) is to generate a question that asks towards the answer with the given passage and the expected answer. In the following experiments, we extend the QG task to the cross-lingual setting. By only using English QG training data, our goal is to generate questions in English or Chinese with the given passage-answer pair in English or Chinese.",
+        "1909.10481:s17:p1": "We use SQuAD 1.1 BIBREF30 as the English QG dataset. It is a popular English question answering dataset containing over 100,000 questions and their corresponding annotated passages. Following BIBREF31, we regard the original development set as the test set, and sample 5000 examples from the training data of two datasets as the development sets. For Chinese QG, we follow the default data splits of WebQA BIBREF32. We regard the provided annotated evidence sentences as the input passages instead of entire documents. To construct the input sequence, we view the whole input passage as a single sentence, and concatenate the passage and the answer into one sequence with a special token S between them. During decoding Chinese, we utilize a subset of vocabulary, which is obtained from the passage sentences of the WebQA dataset."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We evaluate our model on the zero-shot cross-lingual answer-aware question generation task. The goal of question generation (QG) is to generate a question that asks towards the answer with the given passage and the expected answer. In the following experiments, we extend the QG task to the cross-lingual setting. By only using English QG training data, our goal is to generate questions in English or Chinese with the given passage-answer pair in English or Chinese.\n\nWe use SQuAD 1.1 BIBREF30 as the English QG dataset. It is a popular English question answering dataset containing over 100,000 questions and their corresponding annotated passages. Following BIBREF31, we regard the original development set as the test set, and sample 5000 examples from the training data of two datasets as the development sets. For Chinese QG, we follow the default data splits of WebQA BIBREF32. We regard the provided annotated evidence sentences as the input passages instead of entire documents. To construct the input sequence, we view the",
+      "score": 0.028531243721117136,
+      "dense_score": 0.18176424503326416,
+      "bm25_score": 2.0244396127956827,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.10481:c0011",
+      "paper_id": "1909.10481",
+      "paper_title": "Cross-Lingual Natural Language Generation via Pre-Training",
+      "section": "Methods ::: Pre-Training Tasks ::: Monolingual MLM",
+      "paragraph_ids": [
+        "1909.10481:s6:p0"
+      ],
+      "paragraph_texts": {
+        "1909.10481:s6:p0": "The masked language modeling (MLM) BIBREF13 task, also known as the Cloze task BIBREF23, aims at predicting the randomly masked words according to their context. The objective pretrains the bidirectional encoder to obtain contextual representations. Following BIBREF13, we randomly mask 15% of the tokens in a monolingual sentence. For each masked token, we substitute it with a special token M, a random token, or the unchanged token with a probability of 0.8, 0.1, and 0.1, respectively. Let $x$ denote a sentence from the monolingual training corpus, and $M_{x}$ the set of randomly masked positions. The monolingual MLM loss is defined as: MLM(x) = -i Mxp( xi | xMx) where $x_{\\setminus M_{x}}$ is the masked version of input $x$. Notice that language tags are fed into the model for all pre-training tasks."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "The masked language modeling (MLM) BIBREF13 task, also known as the Cloze task BIBREF23, aims at predicting the randomly masked words according to their context. The objective pretrains the bidirectional encoder to obtain contextual representations. Following BIBREF13, we randomly mask 15% of the tokens in a monolingual sentence. For each masked token, we substitute it with a special token M, a random token, or the unchanged token with a probability of 0.8, 0.1, and 0.1, respectively. Let $x$ denote a sentence from the monolingual training corpus, and $M_{x}$ the set of randomly masked positions. The monolingual MLM loss is defined as: MLM(x) = -i Mxp( xi | xMx) where $x_{\\setminus M_{x}}$ is the masked version of input $x$. Notice that language tags are fed into the model for all pre-training tasks.",
+      "score": 0.026881720430107527,
+      "dense_score": 0.11852339655160904,
+      "bm25_score": 2.3072142449239545,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.10481:c0044",
+      "paper_id": "1909.10481",
+      "paper_title": "Cross-Lingual Natural Language Generation via Pre-Training",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.10481:caption5"
+      ],
+      "paragraph_texts": {
+        "1909.10481:caption5": "Table 4: Human evaluation results of zero-shot English-Chinese question generation. “*” indicates the improvements are significant at p < 0.05. Same shorthands apply as in Table 3."
+      },
+      "page_number": null,
+      "token_count": 41,
+      "text": "Table 4: Human evaluation results of zero-shot English-Chinese question generation. “*” indicates the improvements are significant at p < 0.05. Same shorthands apply as in Table 3.",
+      "score": 0.016129032258064516,
+      "dense_score": 0.29036542773246765,
+      "bm25_score": 0.0,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.10481:c0045",
+      "paper_id": "1909.10481",
+      "paper_title": "Cross-Lingual Natural Language Generation via Pre-Training",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.10481:caption6"
+      ],
+      "paragraph_texts": {
+        "1909.10481:caption6": "Table 5: Human evaluation results of zero-shot Chinese-English question generation. “*” indicates the improvements are significant at p < 0.05. Same shorthands apply as in Table 3."
+      },
+      "page_number": null,
+      "token_count": 41,
+      "text": "Table 5: Human evaluation results of zero-shot Chinese-English question generation. “*” indicates the improvements are significant at p < 0.05. Same shorthands apply as in Table 3.",
+      "score": 0.015873015873015872,
+      "dense_score": 0.2900359630584717,
+      "bm25_score": 0.0,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.10481:c0049",
+      "paper_id": "1909.10481",
+      "paper_title": "Cross-Lingual Natural Language Generation via Pre-Training",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.10481:caption10"
+      ],
+      "paragraph_texts": {
+        "1909.10481:caption10": "Table 9: Ablations for pre-training objectives, where models are evaluated on zero-shot Chinese-Chinese question generation. Same shorthands apply as in Table 1."
+      },
+      "page_number": null,
+      "token_count": 36,
+      "text": "Table 9: Ablations for pre-training objectives, where models are evaluated on zero-shot Chinese-Chinese question generation. Same shorthands apply as in Table 1.",
+      "score": 0.015625,
+      "dense_score": 0.28743717074394226,
+      "bm25_score": 0.0,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.10481:c0029",
+      "paper_id": "1909.10481",
+      "paper_title": "Cross-Lingual Natural Language Generation via Pre-Training",
+      "section": "Experiments ::: Question Generation ::: Chinese-Chinese Question Generation",
+      "paragraph_ids": [
+        "1909.10481:s19:p4"
+      ],
+      "paragraph_texts": {
+        "1909.10481:s19:p4": "We evaluate models by both automatic evaluation metrics and human experts. The automatic metrics scores are computed by regarding each Chinese character as a token. For human evaluation, we consider three metrics for the generated questions: relatedness, fluency, and correctness, which are represented as integers ranged from 1 to 3. We randomly select 100 passage-answer pairs from the English QG test set, and use the models to generate questions. Then we present these examples to three experts to ask for the above scores. In Table TABREF17 and Table TABREF18, we present the results for the zero-shot Zh-Zh-QG. The results of monolingual supervised models are also reported in Table TABREF16 as reference. In the automatic evaluation, our model consistently performs better than baselines in both zero-shot and monolingual supervised setting. In the human evaluation, our model also obtains significant improvements in terms of relatedness and correctness."
+      },
+      "page_number": null,
+      "token_count": 170,
+      "text": "human evaluation, we consider three metrics for the generated questions: relatedness, fluency, and correctness, which are represented as integers ranged from 1 to 3. We randomly select 100 passage-answer pairs from the English QG test set, and use the models to generate questions. Then we present these examples to three experts to ask for the above scores. In Table TABREF17 and Table TABREF18, we present the results for the zero-shot Zh-Zh-QG. The results of monolingual supervised models are also reported in Table TABREF16 as reference. In the automatic evaluation, our model consistently performs better than baselines in both zero-shot and monolingual supervised setting. In the human evaluation, our model also obtains significant improvements in terms of relatedness and correctness.",
+      "score": 0.014705882352941176,
+      "dense_score": 0.22453400492668152,
+      "bm25_score": 0.0,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 2,
+  "spans": 0,
+  "stop": "budget exhausted",
+  "plan": {
+    "task": "qa",
+    "question": "What is their baseline?",
+    "jobs": [
+      {
+        "paper_id": "1909.10481",
+        "dimension": "question",
+        "query": "What is their baseline?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What is their baseline?",
+      "output": {
+        "task": "qa",
+        "question": "What is their baseline?",
+        "jobs": [
+          {
+            "paper_id": "1909.10481",
+            "dimension": "question",
+            "query": "What is their baseline?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "What is their baseline?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1909.10481",
+        "section": null
+      },
+      "output": [
+        "1909.10481:c0051",
+        "1909.10481:c0033",
+        "1909.10481:c0030",
+        "1909.10481:c0041",
+        "1909.10481:c0025"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.10481",
+        "dimension": "question",
+        "query": "What is their baseline?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1909.10481:c0051",
+          "1909.10481:c0033",
+          "1909.10481:c0030",
+          "1909.10481:c0041",
+          "1909.10481:c0025"
+        ],
+        "reason": "question: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "retry",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "Define their baseline?",
+        "method": "hybrid",
+        "top_k": 10,
+        "paper_id": "1909.10481",
+        "section": null
+      },
+      "output": [
+        "1909.10481:c0033",
+        "1909.10481:c0025",
+        "1909.10481:c0011",
+        "1909.10481:c0051",
+        "1909.10481:c0044",
+        "1909.10481:c0045",
+        "1909.10481:c0049",
+        "1909.10481:c0030",
+        "1909.10481:c0041",
+        "1909.10481:c0029"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.10481",
+        "dimension": "question",
+        "query": "What is their baseline?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1909.10481:c0033",
+          "1909.10481:c0025",
+          "1909.10481:c0011",
+          "1909.10481:c0051",
+          "1909.10481:c0044",
+          "1909.10481:c0045",
+          "1909.10481:c0049",
+          "1909.10481:c0030",
+          "1909.10481:c0041",
+          "1909.10481:c0029"
+        ],
+        "reason": "question: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": []
+      },
+      "output": {
+        "raw_answer": "",
+        "fallback": false,
+        "citation_mode": "Abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": false,
+        "cited_ids": [],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1909.10481",
+      "dimension": "question",
+      "found": false
+    }
+  ],
+  "retry_count": 1,
+  "elapsed_seconds": 0.036,
+  "verification_enabled": true,
+  "trace_id": "418c59b628d6",
+  "timestamp_utc": "2026-12-20T15:52:28.511280+00:00"
+}

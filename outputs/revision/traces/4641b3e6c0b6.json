@@ -1,0 +1,291 @@
+{
+  "answer": "high quality in terms of grammatical correctness and sentence transitions [E1]",
+  "answer_body": "high quality in terms of grammatical correctness and sentence transitions",
+  "answer_type": "Generated answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "1601.03313:c0000",
+      "paper_id": "1601.03313",
+      "paper_title": "Political Speech Generation",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1601.03313:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1601.03313:s0:p0": "In this report we present a system that can generate political speeches for a desired political party. Furthermore, the system allows to specify whether a speech should hold a supportive or opposing opinion. The system relies on a combination of several state-of-the-art NLP methods which are discussed in this report. These include n-grams, Justeson&Katz POS tag filter, recurrent neural networks, and latent Dirichlet allocation. Sequences of words are generated based on probabilities obtained from two underlying models: A language model takes care of the grammatical correctness while a topic model aims for textual consistency. Both models were trained on the Convote dataset which contains transcripts from US congressional floor debates. Furthermore, we present a manual and an automated approach to evaluate the quality of generated speeches. In an experimental evaluation generated speeches have shown very high quality in terms of grammatical correctness and sentence transitions."
+      },
+      "page_number": null,
+      "token_count": 184,
+      "text": "In an experimental evaluation generated speeches have shown very high quality in terms of grammatical correctness and sentence transitions.",
+      "score": 0.03047794966520434,
+      "dense_score": 0.3667864203453064,
+      "bm25_score": 5.589244881295983,
+      "method": "hybrid",
+      "quotes": [
+        "In an experimental evaluation generated speeches have shown very high quality in terms of grammatical correctness and sentence transitions."
+      ]
+    }
+  },
+  "raw_answer": "high quality in terms of grammatical correctness and sentence transitions [E1]",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Generated answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "1601.03313:c0027",
+      "paper_id": "1601.03313",
+      "paper_title": "Political Speech Generation",
+      "section": "Setup",
+      "paragraph_ids": [
+        "1601.03313:s12:p0"
+      ],
+      "paragraph_texts": {
+        "1601.03313:s12:p0": "In order to test our implemented methods we performed an experimental evaluation. In this experiment we generated ten speeches, five for class DN and five for class RY. We set the weighting factor INLINEFORM0 to 0.5 which means the topic and the language model have both equal impact on predicting the next word. The quality of the generated speeches was then evaluated. We used two different evaluation methods: a manual evaluation and an automatic evaluation. Both methods will be described in more detail in the following paragraphs of this section. The generated speeches can be found in the appendix of this report."
+      },
+      "page_number": null,
+      "token_count": 118,
+      "text": "In order to test our implemented methods we performed an experimental evaluation. In this experiment we generated ten speeches, five for class DN and five for class RY. We set the weighting factor INLINEFORM0 to 0.5 which means the topic and the language model have both equal impact on predicting the next word. The quality of the generated speeches was then evaluated. We used two different evaluation methods: a manual evaluation and an automatic evaluation. Both methods will be described in more detail in the following paragraphs of this section. The generated speeches can be found in the appendix of this report.",
+      "score": 0.03149801587301587,
+      "dense_score": 0.447750449180603,
+      "bm25_score": 4.897402270569412,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1601.03313:c0026",
+      "paper_id": "1601.03313",
+      "paper_title": "Political Speech Generation",
+      "section": "Experiments",
+      "paragraph_ids": [
+        "1601.03313:s11:p0"
+      ],
+      "paragraph_texts": {
+        "1601.03313:s11:p0": "This section describes the experimental setup we used to evaluate our system. Furthermore, we present here two different approach of evaluating the quality of generated speeches."
+      },
+      "page_number": null,
+      "token_count": 29,
+      "text": "This section describes the experimental setup we used to evaluate our system. Furthermore, we present here two different approach of evaluating the quality of generated speeches.",
+      "score": 0.030798389007344232,
+      "dense_score": 0.4623200595378876,
+      "bm25_score": 4.457423450538503,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1601.03313:c0023",
+      "paper_id": "1601.03313",
+      "paper_title": "Political Speech Generation",
+      "section": "Sentence-based approach",
+      "paragraph_ids": [
+        "1601.03313:s10:p0",
+        "1601.03313:s10:p1"
+      ],
+      "paragraph_texts": {
+        "1601.03313:s10:p0": "For the speech generation task we have also pursued a sentence-based approach in the beginning of this project. The idea of the sentence-based approach is to take whole sentences from the training data and concatenate them in a meaningful way. We start by picking a speech of the desired class at random and take the first sentence of it. This will be the start sentence of our speech. Then we pick 20 speeches at random from the same class. We compare our first sentence with each sentence in those 20 speeches by calculating a similarity measure. The next sentence is than determined by the successor of the sentence with the highest similarity. In case no sentence shows sufficient similarity (similarity score below threshold) we just take the successor of our last sentence. In the next step we pick again 20 speeches at random and compare each sentence with the last one in order to find the most similar sentence. This will be repeated until we come across the speech-termination token or the generated speech reaches a certain length.",
+        "1601.03313:s10:p1": "The crucial part of this method is the measure of similarity between two sentences. Our similarity is composed of structural and textual similarity. Both are normalized to a range between 0 and 1 and weighted through a factor INLINEFORM0 . We compute the similarity between two sentences INLINEFORM1 and INLINEFORM2 as follows: INLINEFORM3"
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "For the speech generation task we have also pursued a sentence-based approach in the beginning of this project. The idea of the sentence-based approach is to take whole sentences from the training data and concatenate them in a meaningful way. We start by picking a speech of the desired class at random and take the first sentence of it. This will be the start sentence of our speech. Then we pick 20 speeches at random from the same class. We compare our first sentence with each sentence in those 20 speeches by calculating a similarity measure. The next sentence is than determined by the successor of the sentence with the highest similarity. In case no sentence shows sufficient similarity (similarity score below threshold) we just take the successor of our last sentence. In the next step we pick again 20 speeches at random and compare each sentence with the last one in order to find the most similar sentence. This will be repeated until we come across the speech-termination token or the generated speech reaches a certain length.\n\nThe crucial part of this method is the measure of similarity between two sentences. Our similarity is composed of structural and",
+      "score": 0.030776515151515152,
+      "dense_score": 0.43837955594062805,
+      "bm25_score": 4.774909107106921,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1601.03313:c0000",
+      "paper_id": "1601.03313",
+      "paper_title": "Political Speech Generation",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1601.03313:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1601.03313:s0:p0": "In this report we present a system that can generate political speeches for a desired political party. Furthermore, the system allows to specify whether a speech should hold a supportive or opposing opinion. The system relies on a combination of several state-of-the-art NLP methods which are discussed in this report. These include n-grams, Justeson&Katz POS tag filter, recurrent neural networks, and latent Dirichlet allocation. Sequences of words are generated based on probabilities obtained from two underlying models: A language model takes care of the grammatical correctness while a topic model aims for textual consistency. Both models were trained on the Convote dataset which contains transcripts from US congressional floor debates. Furthermore, we present a manual and an automated approach to evaluate the quality of generated speeches. In an experimental evaluation generated speeches have shown very high quality in terms of grammatical correctness and sentence transitions."
+      },
+      "page_number": null,
+      "token_count": 184,
+      "text": "In this report we present a system that can generate political speeches for a desired political party. Furthermore, the system allows to specify whether a speech should hold a supportive or opposing opinion. The system relies on a combination of several state-of-the-art NLP methods which are discussed in this report. These include n-grams, Justeson&Katz POS tag filter, recurrent neural networks, and latent Dirichlet allocation. Sequences of words are generated based on probabilities obtained from two underlying models: A language model takes care of the grammatical correctness while a topic model aims for textual consistency. Both models were trained on the Convote dataset which contains transcripts from US congressional floor debates. Furthermore, we present a manual and an automated approach to evaluate the quality of generated speeches. In an experimental evaluation generated speeches have shown very high quality in terms of grammatical correctness and sentence transitions.",
+      "score": 0.03047794966520434,
+      "dense_score": 0.3667864203453064,
+      "bm25_score": 5.589244881295983,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1601.03313:c0024",
+      "paper_id": "1601.03313",
+      "paper_title": "Political Speech Generation",
+      "section": "Sentence-based approach",
+      "paragraph_ids": [
+        "1601.03313:s10:p0",
+        "1601.03313:s10:p1",
+        "1601.03313:s10:p2",
+        "1601.03313:s10:p3"
+      ],
+      "paragraph_texts": {
+        "1601.03313:s10:p0": "For the speech generation task we have also pursued a sentence-based approach in the beginning of this project. The idea of the sentence-based approach is to take whole sentences from the training data and concatenate them in a meaningful way. We start by picking a speech of the desired class at random and take the first sentence of it. This will be the start sentence of our speech. Then we pick 20 speeches at random from the same class. We compare our first sentence with each sentence in those 20 speeches by calculating a similarity measure. The next sentence is than determined by the successor of the sentence with the highest similarity. In case no sentence shows sufficient similarity (similarity score below threshold) we just take the successor of our last sentence. In the next step we pick again 20 speeches at random and compare each sentence with the last one in order to find the most similar sentence. This will be repeated until we come across the speech-termination token or the generated speech reaches a certain length.",
+        "1601.03313:s10:p1": "The crucial part of this method is the measure of similarity between two sentences. Our similarity is composed of structural and textual similarity. Both are normalized to a range between 0 and 1 and weighted through a factor INLINEFORM0 . We compute the similarity between two sentences INLINEFORM1 and INLINEFORM2 as follows: INLINEFORM3",
+        "1601.03313:s10:p2": "For the structural similarity we compare the POS tags of both sentences and determine the longest sequence of congruent POS tags. The length of this sequence, normalized by the length of the shorter sentence, gives us the structural similarity. The structural similarity measure aims to support smooth sentence transitions. That is, if we find sentences which have a very similar sentence structure, it is very likely that they connect well to either of their following sentences. The textual similarity is defined by the number of trigrams that occur in both sentences, normalized by the length of the longer sentence. This similarity aims to find sentences which use the same words.",
+        "1601.03313:s10:p3": "The obvious advantage of the sentence-based approach is that every sentence is grammatically correct since they originate directly from the training data. However, connecting sentences reasonable is a very challenging task. A further step to improve this approach would be to extend the similarity measure by a topical similarity and a semantic similarity. The topical similarity should measure the topical correspondence of the originating speeches, while the semantic similarity should help to find sentences which express the same meaning although using different words. However, the results from the word-based approach were more promising and therefore we have decided to discard the sentence-based approach."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "until we come across the speech-termination token or the generated speech reaches a certain length.\n\nThe crucial part of this method is the measure of similarity between two sentences. Our similarity is composed of structural and textual similarity. Both are normalized to a range between 0 and 1 and weighted through a factor INLINEFORM0 . We compute the similarity between two sentences INLINEFORM1 and INLINEFORM2 as follows: INLINEFORM3\n\nFor the structural similarity we compare the POS tags of both sentences and determine the longest sequence of congruent POS tags. The length of this sequence, normalized by the length of the shorter sentence, gives us the structural similarity. The structural similarity measure aims to support smooth sentence transitions. That is, if we find sentences which have a very similar sentence structure, it is very likely that they connect well to either of their following sentences. The textual similarity is defined by the number of trigrams that occur in both sentences, normalized by the length of the longer sentence. This similarity aims to find sentences which use the same words.\n\nThe obvious advantage of the sentence-based",
+      "score": 0.0304147465437788,
+      "dense_score": 0.5064536333084106,
+      "bm25_score": 4.250665548497588,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "how was quality of sentence transition measured?",
+    "jobs": [
+      {
+        "paper_id": "1601.03313",
+        "dimension": "question",
+        "query": "how was quality of sentence transition measured?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "how was quality of sentence transition measured?",
+      "output": {
+        "task": "qa",
+        "question": "how was quality of sentence transition measured?",
+        "jobs": [
+          {
+            "paper_id": "1601.03313",
+            "dimension": "question",
+            "query": "how was quality of sentence transition measured?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "how was quality of sentence transition measured?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1601.03313",
+        "section": null
+      },
+      "output": [
+        "1601.03313:c0027",
+        "1601.03313:c0026",
+        "1601.03313:c0023",
+        "1601.03313:c0000",
+        "1601.03313:c0024"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1601.03313",
+        "dimension": "question",
+        "query": "how was quality of sentence transition measured?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1601.03313:c0027",
+          "1601.03313:c0026",
+          "1601.03313:c0023",
+          "1601.03313:c0024"
+        ],
+        "reason": "question: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "In an experimental evaluation generated speeches have shown very high quality in terms of grammatical correctness and sentence transitions."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1601.03313:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "high quality in terms of grammatical correctness and sentence transitions [E1]",
+        "fallback": false,
+        "citation_mode": "Generated answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1601.03313",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 3.076,
+  "verification_enabled": true,
+  "trace_id": "4641b3e6c0b6",
+  "timestamp_utc": "2026-12-20T15:52:54.698021+00:00"
+}

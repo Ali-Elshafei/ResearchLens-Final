@@ -1,0 +1,431 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "answer_body": "unanswerable",
+  "answer_type": "Abstention",
+  "sources": {},
+  "raw_answer": "",
+  "generation_error": null,
+  "generation_attempted": false,
+  "abstained": true,
+  "citation_mode": "Abstention",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "1909.00694:c0014",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Proposed Method ::: Loss Functions",
+      "paragraph_ids": [
+        "1909.00694:s9:p3",
+        "1909.00694:s9:p4",
+        "1909.00694:s9:p5",
+        "1909.00694:s9:p6"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s9:p3": "For the CA data, the loss function is defined as:",
+        "1909.00694:s9:p4": "$y_{i1}$ and $y_{i2}$ are the $i$-th pair of the CA pairs. $N_{\\rm CA}$ is the total number of CA pairs. $\\lambda _{\\rm CA}$ and $\\mu $ are hyperparameters. The first term makes the scores of the two events closer while the second term prevents the scores from shrinking to zero.",
+        "1909.00694:s9:p5": "The loss function for the CO data is defined analogously:",
+        "1909.00694:s9:p6": "The difference is that the first term makes the scores of the two events distant from each other."
+      },
+      "page_number": null,
+      "token_count": 134,
+      "text": "For the CA data, the loss function is defined as:\n\n$y_{i1}$ and $y_{i2}$ are the $i$-th pair of the CA pairs. $N_{\\rm CA}$ is the total number of CA pairs. $\\lambda _{\\rm CA}$ and $\\mu $ are hyperparameters. The first term makes the scores of the two events closer while the second term prevents the scores from shrinking to zero.\n\nThe loss function for the CO data is defined analogously:\n\nThe difference is that the first term makes the scores of the two events distant from each other.",
+      "score": 0.030798389007344232,
+      "dense_score": 0.09170442819595337,
+      "bm25_score": 1.544985689127979,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0018",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Experiments ::: Dataset ::: ACP (ACP Corpus)",
+      "paragraph_ids": [
+        "1909.00694:s13:p8",
+        "1909.00694:s13:p9"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s13:p8": "where $v_i$ is the $i$-th event, $R_i$ is the reference score of $v_i$, and $N_{\\rm ACP}$ is the number of the events of the ACP Corpus.",
+        "1909.00694:s13:p9": "To optimize the hyperparameters, we used the dev set of the ACP Corpus. For the evaluation, we used the test set of the ACP Corpus. The model output was classified as positive if $p(x) > 0$ and negative if $p(x) \\le 0$."
+      },
+      "page_number": null,
+      "token_count": 100,
+      "text": "$ is the reference score of $v_i$, and $N_{\\rm ACP}$ is the number of the events of the ACP Corpus.\n\nTo optimize the hyperparameters, we used the dev set of the ACP Corpus. For the evaluation, we used the test set of the ACP Corpus. The model output was classified as positive if $p(x) > 0$ and negative if $p(x) \\le 0$.",
+      "score": 0.03125,
+      "dense_score": 0.10645399242639542,
+      "bm25_score": 1.5305693903043298,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0013",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Proposed Method ::: Loss Functions",
+      "paragraph_ids": [
+        "1909.00694:s9:p0",
+        "1909.00694:s9:p1",
+        "1909.00694:s9:p2",
+        "1909.00694:s9:p3",
+        "1909.00694:s9:p4"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s9:p0": "Using AL, CA, and CO data, we optimize the parameters of the polarity function $p(x)$. We define a loss function for each of the three types of event pairs and sum up the multiple loss functions.",
+        "1909.00694:s9:p1": "We use mean squared error to construct loss functions. For the AL data, the loss function is defined as:",
+        "1909.00694:s9:p2": "where $x_{i1}$ and $x_{i2}$ are the $i$-th pair of the AL data. $r_{i1}$ and $r_{i2}$ are the automatically-assigned scores of $x_{i1}$ and $x_{i2}$, respectively. $N_{\\rm AL}$ is the total number of AL pairs, and $\\lambda _{\\rm AL}$ is a hyperparameter.",
+        "1909.00694:s9:p3": "For the CA data, the loss function is defined as:",
+        "1909.00694:s9:p4": "$y_{i1}$ and $y_{i2}$ are the $i$-th pair of the CA pairs. $N_{\\rm CA}$ is the total number of CA pairs. $\\lambda _{\\rm CA}$ and $\\mu $ are hyperparameters. The first term makes the scores of the two events closer while the second term prevents the scores from shrinking to zero."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Using AL, CA, and CO data, we optimize the parameters of the polarity function $p(x)$. We define a loss function for each of the three types of event pairs and sum up the multiple loss functions.\n\nWe use mean squared error to construct loss functions. For the AL data, the loss function is defined as:\n\nwhere $x_{i1}$ and $x_{i2}$ are the $i$-th pair of the AL data. $r_{i1}$ and $r_{i2}$ are the automatically-assigned scores of $x_{i1}$ and $x_{i2}$, respectively. $N_{\\rm AL}$ is the total number of AL pairs, and $\\lambda _{\\rm AL}$ is a hyperparameter.\n\nFor the CA data, the loss function is defined as:\n\n$y_{i1}$ and $y_{i2}$ are the $i$-th pair of the CA",
+      "score": 0.031099324975891997,
+      "dense_score": 0.04883458465337753,
+      "bm25_score": 4.085675673885657,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0010",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Proposed Method ::: Discourse Relation-Based Event Pairs ::: AL (Automatically Labeled Pairs)",
+      "paragraph_ids": [
+        "1909.00694:s6:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s6:p0": "The seed lexicon matches (1) the latter event but (2) not the former event, and (3) their discourse relation type is Cause or Concession. If the discourse relation type is Cause, the former event is given the same score as the latter. Likewise, if the discourse relation type is Concession, the former event is given the opposite of the latter's score. They are used as reference scores during training."
+      },
+      "page_number": null,
+      "token_count": 86,
+      "text": "The seed lexicon matches (1) the latter event but (2) not the former event, and (3) their discourse relation type is Cause or Concession. If the discourse relation type is Cause, the former event is given the same score as the latter. Likewise, if the discourse relation type is Concession, the former event is given the opposite of the latter's score. They are used as reference scores during training.",
+      "score": 0.02871794871794872,
+      "dense_score": 0.02163923904299736,
+      "bm25_score": 1.5190826172550103,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0008",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Proposed Method ::: Polarity Function",
+      "paragraph_ids": [
+        "1909.00694:s4:p1",
+        "1909.00694:s4:p2"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s4:p1": "Our goal is to learn the polarity function $p(x)$, which predicts the sentiment polarity score of an event $x$. We approximate $p(x)$ by a neural network with the following form:",
+        "1909.00694:s4:p2": "${\\rm Encoder}$ outputs a vector representation of the event $x$. ${\\rm Linear}$ is a fully-connected layer and transforms the representation into a scalar. ${\\rm tanh}$ is the hyperbolic tangent and transforms the scalar into a score ranging from $-1$ to 1. In Section SECREF21, we consider two specific implementations of ${\\rm Encoder}$."
+      },
+      "page_number": null,
+      "token_count": 143,
+      "text": "Our goal is to learn the polarity function $p(x)$, which predicts the sentiment polarity score of an event $x$. We approximate $p(x)$ by a neural network with the following form:\n\n${\\rm Encoder}$ outputs a vector representation of the event $x$. ${\\rm Linear}$ is a fully-connected layer and transforms the representation into a scalar. ${\\rm tanh}$ is the hyperbolic tangent and transforms the scalar into a score ranging from $-1$ to 1. In Section SECREF21, we consider two specific implementations of ${\\rm Encoder}$.",
+      "score": 0.027479766610201392,
+      "dense_score": 0.04824352264404297,
+      "bm25_score": 1.401501548087967,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0029",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Appendices ::: Settings of Encoder ::: BiGRU",
+      "paragraph_ids": [
+        "1909.00694:s20:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s20:p0": "The dimension of the embedding layer was 256. The embedding layer was initialized with the word embeddings pretrained using the Web corpus. The input sentences were segmented into words by the morphological analyzer Juman++. The vocabulary size was 100,000. The number of hidden layers was 2. The dimension of hidden units was 256. The optimizer was Momentum SGD BIBREF21. The mini-batch size was 1024. We ran 100 epochs and selected the snapshot that achieved the highest score for the dev set."
+      },
+      "page_number": null,
+      "token_count": 118,
+      "text": "The dimension of the embedding layer was 256. The embedding layer was initialized with the word embeddings pretrained using the Web corpus. The input sentences were segmented into words by the morphological analyzer Juman++. The vocabulary size was 100,000. The number of hidden layers was 2. The dimension of hidden units was 256. The optimizer was Momentum SGD BIBREF21. The mini-batch size was 1024. We ran 100 epochs and selected the snapshot that achieved the highest score for the dev set.",
+      "score": 0.029827662395050816,
+      "dense_score": 0.02371717244386673,
+      "bm25_score": 1.5480462136738475,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0032",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.00694:caption1"
+      ],
+      "paragraph_texts": {
+        "1909.00694:caption1": "Table 1: Statistics of the AL, CA, and CO datasets."
+      },
+      "page_number": null,
+      "token_count": 16,
+      "text": "Table 1: Statistics of the AL, CA, and CO datasets.",
+      "score": 0.028298204527712725,
+      "dense_score": 0.14374761283397675,
+      "bm25_score": 1.1270713634609202,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0035",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1909.00694:caption4"
+      ],
+      "paragraph_texts": {
+        "1909.00694:caption4": "Table 3: Performance of various models on the ACP test set."
+      },
+      "page_number": null,
+      "token_count": 14,
+      "text": "Table 3: Performance of various models on the ACP test set.",
+      "score": 0.027893738140417457,
+      "dense_score": 0.11385232955217361,
+      "bm25_score": 1.1172949955517641,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0023",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Experiments ::: Results and Discussion",
+      "paragraph_ids": [
+        "1909.00694:s15:p6",
+        "1909.00694:s15:p7",
+        "1909.00694:s15:p8",
+        "1909.00694:s15:p9",
+        "1909.00694:s15:p10"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s15:p6": "As the CA and CO pairs were equal in size (Table TABREF16), $\\lambda _{\\rm CA}$ and $\\lambda _{\\rm CO}$ were comparable values. $\\lambda _{\\rm CA}$ was about one-third of $\\lambda _{\\rm CO}$, and this indicated that the CA pairs were noisier than the CO pairs. A major type of CA pairs that violates our assumption was in the form of “$\\textit {problem}_{\\text{negative}}$ causes $\\textit {solution}_{\\text{positive}}$”:",
+        "1909.00694:s15:p7": ". (悪いところがある, よくなるように努力する)",
+        "1909.00694:s15:p8": "(there is a bad point, [I] try to improve [it])",
+        "1909.00694:s15:p9": "The polarities of the two events were reversed in spite of the Cause relation, and this lowered the value of $\\lambda _{\\rm CA}$.",
+        "1909.00694:s15:p10": "Some examples of model outputs are shown in Table TABREF26. The first two examples suggest that our model successfully learned negation without explicit supervision. Similarly, the next two examples differ only in voice but the model correctly recognized that they had opposite polarities. The last two examples share the predicate “落とす\" (drop) and only the objects are different. The second event “肩を落とす\" (lit. drop one's shoulders) is an idiom that expresses a disappointed feeling. The examples demonstrate that our model correctly learned non-compositional expressions."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "about one-third of $\\lambda _{\\rm CO}$, and this indicated that the CA pairs were noisier than the CO pairs. A major type of CA pairs that violates our assumption was in the form of “$\\textit {problem}_{\\text{negative}}$ causes $\\textit {solution}_{\\text{positive}}$”:\n\n. (悪いところがある, よくなるように努力する)\n\n(there is a bad point, [I] try to improve [it])\n\nThe polarities of the two events were reversed in spite of the Cause relation, and this lowered the value of $\\lambda _{\\rm CA}$.\n\nSome examples of model outputs are shown in Table TABREF26. The first two examples suggest that our model successfully learned negation without explicit supervision. Similarly, the next two examples differ only in voice but the model correctly recognized that they had opposite polarities. The last two examples share the predicate “落と",
+      "score": 0.027777777777777776,
+      "dense_score": 0.02495829574763775,
+      "bm25_score": 1.4424588000817942,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0021",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Experiments ::: Results and Discussion",
+      "paragraph_ids": [
+        "1909.00694:s15:p1",
+        "1909.00694:s15:p2",
+        "1909.00694:s15:p3",
+        "1909.00694:s15:p4"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s15:p1": "Table TABREF23 shows accuracy. As the Random baseline suggests, positive and negative labels were distributed evenly. The Random+Seed baseline made use of the seed lexicon and output the corresponding label (or the reverse of it for negation) if the event's predicate is in the seed lexicon. We can see that the seed lexicon itself had practically no impact on prediction.",
+        "1909.00694:s15:p2": "The models in the top block performed considerably better than the random baselines. The performance gaps with their (semi-)supervised counterparts, shown in the middle block, were less than 7%. This demonstrates the effectiveness of discourse relation-based label propagation.",
+        "1909.00694:s15:p3": "Comparing the model variants, we obtained the highest score with the BiGRU encoder trained with the AL+CA+CO dataset. BERT was competitive but its performance went down if CA and CO were used in addition to AL. We conjecture that BERT was more sensitive to noises found more frequently in CA and CO.",
+        "1909.00694:s15:p4": "Contrary to our expectations, supervised models (ACP) outperformed semi-supervised models (ACP+AL+CA+CO). This suggests that the training set of 0.6 million events is sufficiently large for training the models. For comparison, we trained the models with a subset (6,000 events) of the ACP dataset. As the results shown in Table TABREF24 demonstrate, our method is effective when labeled data are small."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Table TABREF23 shows accuracy. As the Random baseline suggests, positive and negative labels were distributed evenly. The Random+Seed baseline made use of the seed lexicon and output the corresponding label (or the reverse of it for negation) if the event's predicate is in the seed lexicon. We can see that the seed lexicon itself had practically no impact on prediction.\n\nThe models in the top block performed considerably better than the random baselines. The performance gaps with their (semi-)supervised counterparts, shown in the middle block, were less than 7%. This demonstrates the effectiveness of discourse relation-based label propagation.\n\nComparing the model variants, we obtained the highest score with the BiGRU encoder trained with the AL+CA+CO dataset. BERT was competitive but its performance went down if CA and CO were used in addition to AL. We conjecture that BERT was more sensitive to noises found more frequently in CA and CO.\n\nContrary to our expectations, supervised models (ACP) outperformed semi-supervised models (ACP+AL+CA+",
+      "score": 0.027205882352941177,
+      "dense_score": -0.003365634009242058,
+      "bm25_score": 1.4846904614337832,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 2,
+  "spans": 0,
+  "stop": "budget exhausted",
+  "plan": {
+    "task": "qa",
+    "question": "What is the telescope mirror diameter?",
+    "jobs": [
+      {
+        "paper_id": "1909.00694",
+        "dimension": "question",
+        "query": "What is the telescope mirror diameter?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What is the telescope mirror diameter?",
+      "output": {
+        "task": "qa",
+        "question": "What is the telescope mirror diameter?",
+        "jobs": [
+          {
+            "paper_id": "1909.00694",
+            "dimension": "question",
+            "query": "What is the telescope mirror diameter?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "What is the telescope mirror diameter?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1909.00694",
+        "section": null
+      },
+      "output": [
+        "1909.00694:c0014",
+        "1909.00694:c0018",
+        "1909.00694:c0013",
+        "1909.00694:c0010",
+        "1909.00694:c0008"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "question",
+        "query": "What is the telescope mirror diameter?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1909.00694:c0014",
+          "1909.00694:c0018",
+          "1909.00694:c0013",
+          "1909.00694:c0010",
+          "1909.00694:c0008"
+        ],
+        "reason": "question: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "retry",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "Define the telescope mirror diameter?",
+        "method": "hybrid",
+        "top_k": 10,
+        "paper_id": "1909.00694",
+        "section": null
+      },
+      "output": [
+        "1909.00694:c0018",
+        "1909.00694:c0013",
+        "1909.00694:c0014",
+        "1909.00694:c0029",
+        "1909.00694:c0010",
+        "1909.00694:c0032",
+        "1909.00694:c0035",
+        "1909.00694:c0023",
+        "1909.00694:c0008",
+        "1909.00694:c0021"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "question",
+        "query": "What is the telescope mirror diameter?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1909.00694:c0018",
+          "1909.00694:c0013",
+          "1909.00694:c0014",
+          "1909.00694:c0029",
+          "1909.00694:c0010",
+          "1909.00694:c0032",
+          "1909.00694:c0035",
+          "1909.00694:c0023",
+          "1909.00694:c0008",
+          "1909.00694:c0021"
+        ],
+        "reason": "question: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": []
+      },
+      "output": {
+        "raw_answer": "",
+        "fallback": false,
+        "citation_mode": "Abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": false,
+        "cited_ids": [],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1909.00694",
+      "dimension": "question",
+      "found": false
+    }
+  ],
+  "retry_count": 1,
+  "elapsed_seconds": 0.032,
+  "verification_enabled": true,
+  "trace_id": "f488db908835",
+  "timestamp_utc": "2026-12-20T16:18:43.419094+00:00"
+}

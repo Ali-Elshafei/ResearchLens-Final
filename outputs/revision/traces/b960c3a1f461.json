@@ -1,0 +1,297 @@
+{
+  "answer": "To evaluate the contribution of our proposed BSTC dataset, we firstly train all models on the NIST dataset, and then check whether the performance can be further improved by fine-tuning them on the BSTC dataset. [E1]",
+  "answer_body": "To evaluate the contribution of our proposed BSTC dataset, we firstly train all models on the NIST dataset, and then check whether the performance can be further improved by fine-tuning them on the BSTC dataset.",
+  "answer_type": "Extractive answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "1907.12984:c0039",
+      "paper_id": "1907.12984",
+      "paper_title": "DuTongChuan: Context-aware Translation Model for Simultaneous Interpreting",
+      "section": "Experiments",
+      "paragraph_ids": [
+        "1907.12984:s11:p11"
+      ],
+      "paragraph_texts": {
+        "1907.12984:s11:p11": "The testing data in BSTC corpus consists of six talks. We firstly employ our ASR model to recognize the acoustic waves into Chinese text, which will be further segmented into small pieces of sub-sentences by our IU detector. To evaluate the contribution of our proposed BSTC dataset, we firstly train all models on the NIST dataset, and then check whether the performance can be further improved by fine-tuning them on the BSTC dataset.",
+        "1907.12984:s11:p12": "From the results shown in Table TABREF64 , we conclude the following observations:",
+        "1907.12984:s11:p13": "Due to the relatively lower CER in ASR errors (10.32 %), the distinction between the clean input and the noisy input results in a BLEU score difference smaller than 2 points (15.85 vs. 14.60 for pre-train, and 21.98 vs. 19.91 for fine-tune).",
+        "1907.12984:s11:p14": "Despite the small size of the training data in BSTC, fine-tuning on this data is essential to improve the performance of all models.",
+        "1907.12984:s11:p15": "In all settings, the best system in context-aware model beats the wait-15 model."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "To evaluate the contribution of our proposed BSTC dataset, we firstly train all models on the NIST dataset, and then check whether the performance can be further improved by fine-tuning them on the BSTC dataset.",
+      "score": 0.03036576949620428,
+      "dense_score": 0.3452222943305969,
+      "bm25_score": 3.4475165505165717,
+      "method": "hybrid",
+      "quotes": [
+        "To evaluate the contribution of our proposed BSTC dataset, we firstly train all models on the NIST dataset, and then check whether the performance can be further improved by fine-tuning them on the BSTC dataset."
+      ]
+    }
+  },
+  "raw_answer": "The datasets they evaluate on are the NIST dataset and the BSTC dataset.",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Extractive answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "context": [
+    {
+      "chunk_id": "1907.12984:c0039",
+      "paper_id": "1907.12984",
+      "paper_title": "DuTongChuan: Context-aware Translation Model for Simultaneous Interpreting",
+      "section": "Experiments",
+      "paragraph_ids": [
+        "1907.12984:s11:p11",
+        "1907.12984:s11:p12",
+        "1907.12984:s11:p13",
+        "1907.12984:s11:p14",
+        "1907.12984:s11:p15"
+      ],
+      "paragraph_texts": {
+        "1907.12984:s11:p11": "The testing data in BSTC corpus consists of six talks. We firstly employ our ASR model to recognize the acoustic waves into Chinese text, which will be further segmented into small pieces of sub-sentences by our IU detector. To evaluate the contribution of our proposed BSTC dataset, we firstly train all models on the NIST dataset, and then check whether the performance can be further improved by fine-tuning them on the BSTC dataset.",
+        "1907.12984:s11:p12": "From the results shown in Table TABREF64 , we conclude the following observations:",
+        "1907.12984:s11:p13": "Due to the relatively lower CER in ASR errors (10.32 %), the distinction between the clean input and the noisy input results in a BLEU score difference smaller than 2 points (15.85 vs. 14.60 for pre-train, and 21.98 vs. 19.91 for fine-tune).",
+        "1907.12984:s11:p14": "Despite the small size of the training data in BSTC, fine-tuning on this data is essential to improve the performance of all models.",
+        "1907.12984:s11:p15": "In all settings, the best system in context-aware model beats the wait-15 model."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "The testing data in BSTC corpus consists of six talks. We firstly employ our ASR model to recognize the acoustic waves into Chinese text, which will be further segmented into small pieces of sub-sentences by our IU detector. To evaluate the contribution of our proposed BSTC dataset, we firstly train all models on the NIST dataset, and then check whether the performance can be further improved by fine-tuning them on the BSTC dataset.\n\nFrom the results shown in Table TABREF64 , we conclude the following observations:\n\nDue to the relatively lower CER in ASR errors (10.32 %), the distinction between the clean input and the noisy input results in a BLEU score difference smaller than 2 points (15.85 vs. 14.60 for pre-train, and 21.98 vs. 19.91 for fine-tune).\n\nDespite the small size of the training data in BSTC, fine-tuning on this data is essential to improve the performance of all models.\n\nIn all settings, the best system in context-aware model beats",
+      "score": 0.03036576949620428,
+      "dense_score": 0.3452222943305969,
+      "bm25_score": 3.4475165505165717,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1907.12984:c0023",
+      "paper_id": "1907.12984",
+      "paper_title": "DuTongChuan: Context-aware Translation Model for Simultaneous Interpreting",
+      "section": "Data Description",
+      "paragraph_ids": [
+        "1907.12984:s8:p0",
+        "1907.12984:s8:p1"
+      ],
+      "paragraph_texts": {
+        "1907.12984:s8:p0": "We use a subset of the data available for NIST OpenMT08 task . The parallel training corpus contains approximate 2 million sentence pairs. We choose NIST 2006 (NIST06) dataset as our development set, and the NIST 2002 (NIST02), 2003 (NIST03), 2004 (NIST04) 2005 (NIST05), and 2008 (NIST08) datasets as our test sets. We will use this dataset to evaluate the performance of our partial decoding and context-aware decoding strategy from the perspective of translation quality and latency.",
+        "1907.12984:s8:p1": "Recently, we release Baidu Speech Translation Corpus (BSTC) for open research . This dataset covers speeches in a wide range of domains, including IT, economy, culture, biology, arts, etc. We transcribe the talks carefully, and have professional translators to produce the English translations. This procedure is extremely difficult due to the large number of domain-specific terminologies, speech redundancies and speakers' accents. We expect that this dataset will help the researchers to develop robust NMT models on the speech translation. In summary, there are many features that distinguish this dataset to the previously related resources:"
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We use a subset of the data available for NIST OpenMT08 task . The parallel training corpus contains approximate 2 million sentence pairs. We choose NIST 2006 (NIST06) dataset as our development set, and the NIST 2002 (NIST02), 2003 (NIST03), 2004 (NIST04) 2005 (NIST05), and 2008 (NIST08) datasets as our test sets. We will use this dataset to evaluate the performance of our partial decoding and context-aware decoding strategy from the perspective of translation quality and latency.\n\nRecently, we release Baidu Speech Translation Corpus (BSTC) for open research . This dataset covers speeches in a wide range of domains, including IT, economy, culture, biology, arts, etc. We transcribe the talks carefully, and have professional translators to produce the English translations. This procedure is extremely difficult due to the large number of domain-specific terminologies, speech redundancies and speakers' accents. We expect that this",
+      "score": 0.029827662395050816,
+      "dense_score": 0.25172409415245056,
+      "bm25_score": 4.965836398005918,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1907.12984:c0038",
+      "paper_id": "1907.12984",
+      "paper_title": "DuTongChuan: Context-aware Translation Model for Simultaneous Interpreting",
+      "section": "Experiments",
+      "paragraph_ids": [
+        "1907.12984:s11:p9",
+        "1907.12984:s11:p10",
+        "1907.12984:s11:p11"
+      ],
+      "paragraph_texts": {
+        "1907.12984:s11:p9": "In our context-sensitive model, the dynamic context based information unit boundary detector is essential to determine the IU boundaries in the steaming input. To measure the effectiveness of this model, we compare its precision as well as latency against the traditional language model based methods, a 5-gram language model trained by KenLM toolkit , and an in-house implemented RNN based model. Both of two contrastive models are trained on approximate 2 million monolingual Chinese sentences. As shown in Table TABREF60 , it is clear that our model beats the previous work with an absolute improvement of more than 15 points in term of F-score (62.79 INLINEFORM0 78.26) and no obvious burden in latency (average latency). This observation indicates that with bidirectional context, the model can learn better representation to help the downstream tasks. In the next experiments, we will evaluate models given testing data with IU boundaries detected by our detector.",
+        "1907.12984:s11:p10": "To our knowledge, almost all of the previous related work on simultaneous translation evaluate their models upon the clean testing data without ASR errors and with explicit sentence boundaries annotated by human translators. Certainly, testing data with real ASR errors and without explicit sentence boundaries is beneficial to evaluate the robustness of translation models. To this end, we perform experiments on our proposed BSTC dataset.",
+        "1907.12984:s11:p11": "The testing data in BSTC corpus consists of six talks. We firstly employ our ASR model to recognize the acoustic waves into Chinese text, which will be further segmented into small pieces of sub-sentences by our IU detector. To evaluate the contribution of our proposed BSTC dataset, we firstly train all models on the NIST dataset, and then check whether the performance can be further improved by fine-tuning them on the BSTC dataset."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "As shown in Table TABREF60 , it is clear that our model beats the previous work with an absolute improvement of more than 15 points in term of F-score (62.79 INLINEFORM0 78.26) and no obvious burden in latency (average latency). This observation indicates that with bidirectional context, the model can learn better representation to help the downstream tasks. In the next experiments, we will evaluate models given testing data with IU boundaries detected by our detector.\n\nTo our knowledge, almost all of the previous related work on simultaneous translation evaluate their models upon the clean testing data without ASR errors and with explicit sentence boundaries annotated by human translators. Certainly, testing data with real ASR errors and without explicit sentence boundaries is beneficial to evaluate the robustness of translation models. To this end, we perform experiments on our proposed BSTC dataset.\n\nThe testing data in BSTC corpus consists of six talks. We firstly employ our ASR model to recognize the acoustic waves into Chinese text, which will be further segmented into small pieces of sub-",
+      "score": 0.029273504273504274,
+      "dense_score": 0.252058207988739,
+      "bm25_score": 4.146340834282359,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1907.12984:c0022",
+      "paper_id": "1907.12984",
+      "paper_title": "DuTongChuan: Context-aware Translation Model for Simultaneous Interpreting",
+      "section": "Evaluation",
+      "paragraph_ids": [
+        "1907.12984:s7:p0"
+      ],
+      "paragraph_texts": {
+        "1907.12984:s7:p0": "We conduct multiple experiments to evaluate the effectiveness of our system in many ways."
+      },
+      "page_number": null,
+      "token_count": 15,
+      "text": "We conduct multiple experiments to evaluate the effectiveness of our system in many ways.",
+      "score": 0.02921395544346364,
+      "dense_score": 0.35661834478378296,
+      "bm25_score": 2.6051583168034442,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1907.12984:c0001",
+      "paper_id": "1907.12984",
+      "paper_title": "DuTongChuan: Context-aware Translation Model for Simultaneous Interpreting",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1907.12984:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1907.12984:s0:p0": "In this paper, we present DuTongChuan, a novel context-aware translation model for simultaneous interpreting. This model allows to constantly read streaming text from the Automatic Speech Recognition (ASR) model and simultaneously determine the boundaries of Information Units (IUs) one after another. The detected IU is then translated into a fluent translation with two simple yet effective decoding strategies: partial decoding and context-aware decoding. In practice, by controlling the granularity of IUs and the size of the context, we can get a good trade-off between latency and translation quality easily. Elaborate evaluation from human translators reveals that our system achieves promising translation quality (85.71% for Chinese-English, and 86.36% for English-Chinese), specially in the sense of surprisingly good discourse coherence. According to an End-to-End (speech-to-speech simultaneous interpreting) evaluation, this model presents impressive performance in reducing latency (to less than 3 seconds at most times). Furthermore, we successfully deploy this model in a variety of Baidu's products which have hundreds of millions of users, and we release it as a service in our AI platform."
+      },
+      "page_number": null,
+      "token_count": 64,
+      "text": "to-speech simultaneous interpreting) evaluation, this model presents impressive performance in reducing latency (to less than 3 seconds at most times). Furthermore, we successfully deploy this model in a variety of Baidu's products which have hundreds of millions of users, and we release it as a service in our AI platform.",
+      "score": 0.023215244229736982,
+      "dense_score": 0.20543241500854492,
+      "bm25_score": 1.3890840687947688,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "Which datasets do they evaluate on?",
+    "jobs": [
+      {
+        "paper_id": "1907.12984",
+        "dimension": "dataset",
+        "query": "Which datasets do they evaluate on?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Which datasets do they evaluate on?",
+      "output": {
+        "task": "qa",
+        "question": "Which datasets do they evaluate on?",
+        "jobs": [
+          {
+            "paper_id": "1907.12984",
+            "dimension": "dataset",
+            "query": "Which datasets do they evaluate on?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "Which datasets do they evaluate on?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1907.12984",
+        "section": null
+      },
+      "output": [
+        "1907.12984:c0039",
+        "1907.12984:c0023",
+        "1907.12984:c0038",
+        "1907.12984:c0022",
+        "1907.12984:c0001"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1907.12984",
+        "dimension": "dataset",
+        "query": "Which datasets do they evaluate on?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1907.12984:c0022",
+          "1907.12984:c0001"
+        ],
+        "reason": "dataset: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "To evaluate the contribution of our proposed BSTC dataset, we firstly train all models on the NIST dataset, and then check whether the performance can be further improved by fine-tuning them on the BSTC dataset."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1907.12984:c0039"
+        ]
+      },
+      "output": {
+        "raw_answer": "The datasets they evaluate on are the NIST dataset and the BSTC dataset.",
+        "fallback": true,
+        "citation_mode": "Extractive answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1907.12984",
+      "dimension": "dataset",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 3.241,
+  "verification_enabled": true,
+  "trace_id": "b960c3a1f461",
+  "timestamp_utc": "2026-12-20T15:52:14.980867+00:00"
+}

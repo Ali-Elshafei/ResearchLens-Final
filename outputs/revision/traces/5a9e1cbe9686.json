@@ -1,0 +1,290 @@
+{
+  "answer": "While our experiments indicate that finding more remote relationships (say, connecting the Germanic languages to the Celtic) is difficult for the model, it is clear that the language vectors preserves similarity properties between languages. [E1]",
+  "answer_body": "While our experiments indicate that finding more remote relationships (say, connecting the Germanic languages to the Celtic) is difficult for the model, it is clear that the language vectors preserves similarity properties between languages.",
+  "answer_type": "Extractive answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "1612.07486:c0013",
+      "paper_id": "1612.07486",
+      "paper_title": "Continuous multilinguality with language vectors",
+      "section": "Structure of the language space",
+      "paragraph_ids": [
+        "1612.07486:s7:p0"
+      ],
+      "paragraph_texts": {
+        "1612.07486:s7:p0": "We now take a look at the language vectors found during training with the full model of 990 languages. fig:germanic shows a hierarchical clustering of the subset of Germanic languages, which closely matches the established genetic relationships in this language family. While our experiments indicate that finding more remote relationships (say, connecting the Germanic languages to the Celtic) is difficult for the model, it is clear that the language vectors preserves similarity properties between languages.",
+        "1612.07486:s7:p1": "In additional experiments we found the overall structure of these clusterings to be relatively stable across models, but for very similar languages (such as Danish and the two varieties of Norwegian) the hierarchy might differ, and the some holds for languages or groups that are significantly different from the major groups. An example from fig:germanic is English, which is traditionally classified as a West Germanic language with strong influences from North Germanic as well as Romance languages. In the figure English is (weakly) grouped with the West Germanic languages, but in other experiments it is instead weakly grouped with North Germanic."
+      },
+      "page_number": null,
+      "token_count": 202,
+      "text": "While our experiments indicate that finding more remote relationships (say, connecting the Germanic languages to the Celtic) is difficult for the model, it is clear that the language vectors preserves similarity properties between languages.",
+      "score": 0.03252247488101534,
+      "dense_score": 0.628284215927124,
+      "bm25_score": 5.172182721021442,
+      "method": "hybrid",
+      "quotes": [
+        "While our experiments indicate that finding more remote relationships (say, connecting the Germanic languages to the Celtic) is difficult for the model, it is clear that the language vectors preserves similarity properties between languages."
+      ]
+    }
+  },
+  "raw_answer": "language vectors preserve similarity properties between languages [E1]",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Extractive answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "context": [
+    {
+      "chunk_id": "1612.07486:c0013",
+      "paper_id": "1612.07486",
+      "paper_title": "Continuous multilinguality with language vectors",
+      "section": "Structure of the language space",
+      "paragraph_ids": [
+        "1612.07486:s7:p0",
+        "1612.07486:s7:p1"
+      ],
+      "paragraph_texts": {
+        "1612.07486:s7:p0": "We now take a look at the language vectors found during training with the full model of 990 languages. fig:germanic shows a hierarchical clustering of the subset of Germanic languages, which closely matches the established genetic relationships in this language family. While our experiments indicate that finding more remote relationships (say, connecting the Germanic languages to the Celtic) is difficult for the model, it is clear that the language vectors preserves similarity properties between languages.",
+        "1612.07486:s7:p1": "In additional experiments we found the overall structure of these clusterings to be relatively stable across models, but for very similar languages (such as Danish and the two varieties of Norwegian) the hierarchy might differ, and the some holds for languages or groups that are significantly different from the major groups. An example from fig:germanic is English, which is traditionally classified as a West Germanic language with strong influences from North Germanic as well as Romance languages. In the figure English is (weakly) grouped with the West Germanic languages, but in other experiments it is instead weakly grouped with North Germanic."
+      },
+      "page_number": null,
+      "token_count": 202,
+      "text": "We now take a look at the language vectors found during training with the full model of 990 languages. fig:germanic shows a hierarchical clustering of the subset of Germanic languages, which closely matches the established genetic relationships in this language family. While our experiments indicate that finding more remote relationships (say, connecting the Germanic languages to the Celtic) is difficult for the model, it is clear that the language vectors preserves similarity properties between languages.\n\nIn additional experiments we found the overall structure of these clusterings to be relatively stable across models, but for very similar languages (such as Danish and the two varieties of Norwegian) the hierarchy might differ, and the some holds for languages or groups that are significantly different from the major groups. An example from fig:germanic is English, which is traditionally classified as a West Germanic language with strong influences from North Germanic as well as Romance languages. In the figure English is (weakly) grouped with the West Germanic languages, but in other experiments it is instead weakly grouped with North Germanic.",
+      "score": 0.03252247488101534,
+      "dense_score": 0.628284215927124,
+      "bm25_score": 5.172182721021442,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1612.07486:c0000",
+      "paper_id": "1612.07486",
+      "paper_title": "Continuous multilinguality with language vectors",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1612.07486:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1612.07486:s0:p0": "Most existing models for multilingual natural language processing (NLP) treat language as a discrete category, and make predictions for either one language or the other. In contrast, we propose using continuous vector representations of language. We show that these can be learned efficiently with a character-based neural language model, and used to improve inference about language varieties not seen during training. In experiments with 1303 Bible translations into 990 different languages, we empirically explore the capacity of multilingual language models, and also show that the language vectors capture genetic relationships between languages."
+      },
+      "page_number": null,
+      "token_count": 113,
+      "text": "Most existing models for multilingual natural language processing (NLP) treat language as a discrete category, and make predictions for either one language or the other. In contrast, we propose using continuous vector representations of language. We show that these can be learned efficiently with a character-based neural language model, and used to improve inference about language varieties not seen during training. In experiments with 1303 Bible translations into 990 different languages, we empirically explore the capacity of multilingual language models, and also show that the language vectors capture genetic relationships between languages.",
+      "score": 0.032266458495966696,
+      "dense_score": 0.48226603865623474,
+      "bm25_score": 9.572402047557553,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1612.07486:c0005",
+      "paper_id": "1612.07486",
+      "paper_title": "Continuous multilinguality with language vectors",
+      "section": "Related Work",
+      "paragraph_ids": [
+        "1612.07486:s2:p2",
+        "1612.07486:s2:p3"
+      ],
+      "paragraph_texts": {
+        "1612.07486:s2:p2": "Ammar2016manylanguages used one-hot language identifiers as input to a multilingual word-based dependency parser, based on multilingual word embeddings. Given that they report this resulting in higher accuracy than using features from a typological database, it is a reasonable guess that their system learned language vectors which were able to encode syntactic properties relevant to the task. Unfortunately, they also did not look closer at the language vector space, which would have been interesting given the relatively large and diverse sample of languages represented in the Universal Dependencies treebanks.",
+        "1612.07486:s2:p3": "Our evaluation in sec:clustering calls to mind previous work on automatic language classification, by Wichmann2010evaluating among others. However, our purpose is not to detect genealogical relationships, even though we use the strong correlation between such classifications and our language vectors as evidence that the vector space captures sensible information about languages."
+      },
+      "page_number": null,
+      "token_count": 150,
+      "text": ". Given that they report this resulting in higher accuracy than using features from a typological database, it is a reasonable guess that their system learned language vectors which were able to encode syntactic properties relevant to the task. Unfortunately, they also did not look closer at the language vector space, which would have been interesting given the relatively large and diverse sample of languages represented in the Universal Dependencies treebanks.\n\nOur evaluation in sec:clustering calls to mind previous work on automatic language classification, by Wichmann2010evaluating among others. However, our purpose is not to detect genealogical relationships, even though we use the strong correlation between such classifications and our language vectors as evidence that the vector space captures sensible information about languages.",
+      "score": 0.03200204813108039,
+      "dense_score": 0.4900435209274292,
+      "bm25_score": 4.890819304437939,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1612.07486:c0017",
+      "paper_id": "1612.07486",
+      "paper_title": "Continuous multilinguality with language vectors",
+      "section": "Conclusions",
+      "paragraph_ids": [
+        "1612.07486:s11:p0"
+      ],
+      "paragraph_texts": {
+        "1612.07486:s11:p0": "We have shown that language vectors, dense vector representations of natural languages, can be learned efficiently from raw text and possess several interesting properties. First, they capture language similarity to the extent that language family trees can be reconstructed by clustering the vectors. Second, they allow us to interpolate between languages in a sensible way, and even allow adopting the model using a very small set of text, simply by optimizing the language vector."
+      },
+      "page_number": null,
+      "token_count": 88,
+      "text": "We have shown that language vectors, dense vector representations of natural languages, can be learned efficiently from raw text and possess several interesting properties. First, they capture language similarity to the extent that language family trees can be reconstructed by clustering the vectors. Second, they allow us to interpolate between languages in a sensible way, and even allow adopting the model using a very small set of text, simply by optimizing the language vector.",
+      "score": 0.030309988518943745,
+      "dense_score": 0.40568527579307556,
+      "bm25_score": 3.7781036332690277,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1612.07486:c0003",
+      "paper_id": "1612.07486",
+      "paper_title": "Continuous multilinguality with language vectors",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1612.07486:s1:p3",
+        "1612.07486:s1:p4"
+      ],
+      "paragraph_texts": {
+        "1612.07486:s1:p3": "The motivation of combining languages into one single model is at least two-fold: First of all, languages are related and share many features and properties, a fact that is ignored when using independent models. The second motivation is data sparseness, an issue that heavily influences the reliability of data-driven models. Resources are scarce for most languages in the world (and also for most domains in otherwise well-supported languages), which makes it hard to train reasonable parameters. By combining data from many languages, we hope to mitigate this issue.",
+        "1612.07486:s1:p4": "In contrast to related work, we focus on massively multilingual data sets to cover for the first time a substantial amount of the linguistic diversity in the world in a project related to data-driven language modeling. We do not presuppose any prior knowledge about language similarities and evolution and let the model discover relations on its own purely by looking at the data. The only supervision that is giving during training is a language identifier as a one-hot encoding. From that and the actual training examples, the system learns dense vector representations for each language included in our data set along with the character-level RNN parameters of the language model itself."
+      },
+      "page_number": null,
+      "token_count": 169,
+      "text": "and also for most domains in otherwise well-supported languages), which makes it hard to train reasonable parameters. By combining data from many languages, we hope to mitigate this issue.\n\nIn contrast to related work, we focus on massively multilingual data sets to cover for the first time a substantial amount of the linguistic diversity in the world in a project related to data-driven language modeling. We do not presuppose any prior knowledge about language similarities and evolution and let the model discover relations on its own purely by looking at the data. The only supervision that is giving during training is a language identifier as a one-hot encoding. From that and the actual training examples, the system learns dense vector representations for each language included in our data set along with the character-level RNN parameters of the language model itself.",
+      "score": 0.03007688828584351,
+      "dense_score": 0.450143963098526,
+      "bm25_score": 2.3037575945789963,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "How do they show genetic relationships between languages?",
+    "jobs": [
+      {
+        "paper_id": "1612.07486",
+        "dimension": "language",
+        "query": "How do they show genetic relationships between languages?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "How do they show genetic relationships between languages?",
+      "output": {
+        "task": "qa",
+        "question": "How do they show genetic relationships between languages?",
+        "jobs": [
+          {
+            "paper_id": "1612.07486",
+            "dimension": "language",
+            "query": "How do they show genetic relationships between languages?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "How do they show genetic relationships between languages?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1612.07486",
+        "section": null
+      },
+      "output": [
+        "1612.07486:c0013",
+        "1612.07486:c0000",
+        "1612.07486:c0005",
+        "1612.07486:c0017",
+        "1612.07486:c0003"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1612.07486",
+        "dimension": "language",
+        "query": "How do they show genetic relationships between languages?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1612.07486:c0000",
+          "1612.07486:c0005",
+          "1612.07486:c0017",
+          "1612.07486:c0003"
+        ],
+        "reason": "language: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "While our experiments indicate that finding more remote relationships (say, connecting the Germanic languages to the Celtic) is difficult for the model, it is clear that the language vectors preserves similarity properties between languages."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1612.07486:c0013"
+        ]
+      },
+      "output": {
+        "raw_answer": "language vectors preserve similarity properties between languages [E1]",
+        "fallback": true,
+        "citation_mode": "Extractive answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1612.07486",
+      "dimension": "language",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 2.156,
+  "verification_enabled": true,
+  "trace_id": "5a9e1cbe9686",
+  "timestamp_utc": "2026-12-20T15:52:31.934647+00:00"
+}

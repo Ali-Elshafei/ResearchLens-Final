@@ -1,0 +1,241 @@
+{
+  "pairs": [
+    [
+      {
+        "question": "Which human language is studied?",
+        "retries_allowed": 0,
+        "calls": 1,
+        "answer": "Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data. [E1]",
+        "raw": "Japanese [E1]",
+        "type": "Extractive answer",
+        "trace_id": "2b38f27299f2",
+        "correct": true,
+        "gap": false,
+        "incorrect": false
+      },
+      {
+        "question": "Which human language is studied?",
+        "retries_allowed": 1,
+        "calls": 1,
+        "answer": "Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data. [E1]",
+        "raw": "Japanese [E1]",
+        "type": "Extractive answer",
+        "trace_id": "cf283b328f29",
+        "correct": true,
+        "gap": false,
+        "incorrect": false
+      }
+    ],
+    [
+      {
+        "question": "What language is used in the data?",
+        "retries_allowed": 0,
+        "calls": 1,
+        "answer": "Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data. [E1]",
+        "raw": "Japanese [E1]",
+        "type": "Extractive answer",
+        "trace_id": "76781a46a560",
+        "correct": true,
+        "gap": false,
+        "incorrect": false
+      },
+      {
+        "question": "What language is used in the data?",
+        "retries_allowed": 1,
+        "calls": 1,
+        "answer": "Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data. [E1]",
+        "raw": "Japanese [E1]",
+        "type": "Extractive answer",
+        "trace_id": "17d6bd2d0b7a",
+        "correct": true,
+        "gap": false,
+        "incorrect": false
+      }
+    ],
+    [
+      {
+        "question": "What is the seed lexicon?",
+        "retries_allowed": 0,
+        "calls": 1,
+        "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+        "raw": "",
+        "type": "Abstention",
+        "trace_id": "16a4a6ef4c47",
+        "correct": false,
+        "gap": true,
+        "incorrect": false
+      },
+      {
+        "question": "What is the seed lexicon?",
+        "retries_allowed": 1,
+        "calls": 2,
+        "answer": "positive and negative predicates [E1]",
+        "raw": "positive and negative predicates [E1]",
+        "type": "Generated answer",
+        "trace_id": "454caf2efc85",
+        "correct": true,
+        "gap": false,
+        "incorrect": false
+      }
+    ],
+    [
+      {
+        "question": "Define the seed lexicon.",
+        "retries_allowed": 0,
+        "calls": 1,
+        "answer": "positive and negative predicates [E1]",
+        "raw": "positive and negative predicates [E1]",
+        "type": "Generated answer",
+        "trace_id": "c90e7aa577de",
+        "correct": true,
+        "gap": false,
+        "incorrect": false
+      },
+      {
+        "question": "Define the seed lexicon.",
+        "retries_allowed": 1,
+        "calls": 1,
+        "answer": "positive and negative predicates [E1]",
+        "raw": "positive and negative predicates [E1]",
+        "type": "Generated answer",
+        "trace_id": "a2c0b995f3aa",
+        "correct": true,
+        "gap": false,
+        "incorrect": false
+      }
+    ],
+    [
+      {
+        "question": "What F1 result is reported on the German subset?",
+        "retries_allowed": 0,
+        "calls": 1,
+        "answer": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. [E1]",
+        "raw": "F1-micro on the German subset [E1]",
+        "type": "Extractive answer",
+        "trace_id": "6c647ef1b7aa",
+        "correct": true,
+        "gap": false,
+        "incorrect": false
+      },
+      {
+        "question": "What F1 result is reported on the German subset?",
+        "retries_allowed": 1,
+        "calls": 1,
+        "answer": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. [E1]",
+        "raw": "F1-micro on the German subset [E1]",
+        "type": "Extractive answer",
+        "trace_id": "22f59d0aea12",
+        "correct": true,
+        "gap": false,
+        "incorrect": false
+      }
+    ],
+    [
+      {
+        "question": "Which F1 score did they report for the German subset?",
+        "retries_allowed": 0,
+        "calls": 1,
+        "answer": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. [E1]",
+        "raw": "German subset [E1]",
+        "type": "Extractive answer",
+        "trace_id": "b487b601167a",
+        "correct": true,
+        "gap": false,
+        "incorrect": false
+      },
+      {
+        "question": "Which F1 score did they report for the German subset?",
+        "retries_allowed": 1,
+        "calls": 1,
+        "answer": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. [E1]",
+        "raw": "German subset [E1]",
+        "type": "Extractive answer",
+        "trace_id": "3874c525ad8d",
+        "correct": true,
+        "gap": false,
+        "incorrect": false
+      }
+    ],
+    [
+      {
+        "question": "What is the telescope mirror diameter?",
+        "retries_allowed": 0,
+        "calls": 1,
+        "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+        "raw": "",
+        "type": "Abstention",
+        "trace_id": "af49e1b1a2a4",
+        "correct": true,
+        "gap": false,
+        "incorrect": false
+      },
+      {
+        "question": "What is the telescope mirror diameter?",
+        "retries_allowed": 1,
+        "calls": 2,
+        "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+        "raw": "",
+        "type": "Abstention",
+        "trace_id": "f488db908835",
+        "correct": true,
+        "gap": false,
+        "incorrect": false
+      }
+    ],
+    [
+      {
+        "question": "What is the title of the telescope catalogue?",
+        "retries_allowed": 0,
+        "calls": 1,
+        "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+        "raw": "",
+        "type": "Abstention",
+        "trace_id": "c0e17e18e9a1",
+        "correct": true,
+        "gap": false,
+        "incorrect": false
+      },
+      {
+        "question": "What is the title of the telescope catalogue?",
+        "retries_allowed": 1,
+        "calls": 2,
+        "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+        "raw": "",
+        "type": "Abstention",
+        "trace_id": "8267af419e33",
+        "correct": true,
+        "gap": false,
+        "incorrect": false
+      }
+    ]
+  ],
+  "summaries": [
+    {
+      "section": "Abstract",
+      "answer": "In this paper, we propose to propagate affective polarity using discourse relations. [E1]\n\nOur method is simple and only requires a very small seed lexicon and a large raw corpus. [E1]\n\nOur experiments using Japanese data show that our method learns affective events effectively without manually labeled data. [E1]",
+      "trace_id": "20114e263139",
+      "faithful": true
+    },
+    {
+      "section": "Page 1",
+      "answer": "Each window retains its source location. [E1]\n\nResearchLens splits text into windows of 220 wordpieces. [E1]",
+      "trace_id": "08f825bd58b5",
+      "faithful": true
+    }
+  ],
+  "off_on": [
+    {
+      "calls": 8,
+      "correct": 7,
+      "incorrect": 0,
+      "gap": 1
+    },
+    {
+      "calls": 11,
+      "correct": 8,
+      "incorrect": 0,
+      "gap": 0
+    }
+  ],
+  "recovered": 1
+}

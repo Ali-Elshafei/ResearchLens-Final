@@ -1,0 +1,433 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "answer_body": "unanswerable",
+  "answer_type": "Abstention",
+  "sources": {},
+  "raw_answer": "",
+  "generation_error": null,
+  "generation_attempted": false,
+  "abstained": true,
+  "citation_mode": "Abstention",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "2004.01820:c0057",
+      "paper_id": "2004.01820",
+      "paper_title": "Aggressive, Repetitive, Intentional, Visible, and Imbalanced: Refining Representations for Cyberbullying Classification",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2004.01820:caption0"
+      ],
+      "paragraph_texts": {
+        "2004.01820:caption0": "Table 1: Datasets built from different related definitions of cyberbullying. For each dataset, we report the size, positive class balance, inter-annotator agreement, and whether the study incorporated social context in the annotation process."
+      },
+      "page_number": null,
+      "token_count": 52,
+      "text": "Table 1: Datasets built from different related definitions of cyberbullying. For each dataset, we report the size, positive class balance, inter-annotator agreement, and whether the study incorporated social context in the annotation process.",
+      "score": 0.03278688524590164,
+      "dense_score": 0.38460034132003784,
+      "bm25_score": 11.57813589378478,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.01820:c0009",
+      "paper_id": "2004.01820",
+      "paper_title": "Aggressive, Repetitive, Intentional, Visible, and Imbalanced: Refining Representations for Cyberbullying Classification",
+      "section": "Background ::: Existing Sources of Cyberbullying Data",
+      "paragraph_ids": [
+        "2004.01820:s4:p0",
+        "2004.01820:s4:p1"
+      ],
+      "paragraph_texts": {
+        "2004.01820:s4:p0": "According to BIBREF7, data collection is the most restrictive “bottleneck” in cyberbullying research. Because there are very few publicly available datasets, some researchers have turned to crowdsourcing using Amazon Mechanical Turk or similar platforms.",
+        "2004.01820:s4:p1": "In most studies to date, annotators labeled individual messages instead of message threads, ignoring social context altogether BIBREF11, BIBREF13, BIBREF24, BIBREF14, BIBREF25, BIBREF15. Only three of the papers that we reviewed incorporated social context in the annotation process. BIBREF4 considered batches of time-sorted tweets called sessions, which were grouped by user accounts, but they did not include message threads or any other form of context. BIBREF7 presented “original conversation[s] when possible,” but they did not explain when this information was available. BIBREF8 was the only study to label full message reply threads as they appeared in the original online source."
+      },
+      "page_number": null,
+      "token_count": 207,
+      "text": "According to BIBREF7, data collection is the most restrictive “bottleneck” in cyberbullying research. Because there are very few publicly available datasets, some researchers have turned to crowdsourcing using Amazon Mechanical Turk or similar platforms.\n\nIn most studies to date, annotators labeled individual messages instead of message threads, ignoring social context altogether BIBREF11, BIBREF13, BIBREF24, BIBREF14, BIBREF25, BIBREF15. Only three of the papers that we reviewed incorporated social context in the annotation process. BIBREF4 considered batches of time-sorted tweets called sessions, which were grouped by user accounts, but they did not include message threads or any other form of context. BIBREF7 presented “original conversation[s] when possible,” but they did not explain when this information was available. BIBREF8 was the only study to label full message reply threads as they appeared in the original online source.",
+      "score": 0.031054405392392875,
+      "dense_score": 0.37919580936431885,
+      "bm25_score": 5.270488322814245,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.01820:c0022",
+      "paper_id": "2004.01820",
+      "paper_title": "Aggressive, Repetitive, Intentional, Visible, and Imbalanced: Refining Representations for Cyberbullying Classification",
+      "section": "Curating a Comprehensive Cyberbullying Dataset ::: Annotation Task",
+      "paragraph_ids": [
+        "2004.01820:s8:p10",
+        "2004.01820:s8:p11",
+        "2004.01820:s8:p12"
+      ],
+      "paragraph_texts": {
+        "2004.01820:s8:p10": "After asking workers to review these examples, we gave them a short 7-question quiz to test their knowledge. Workers were given only one quiz attempt, and they were expected to score at least 6 out of 7 questions correctly before they could proceed to the paid HIT. Workers were then paid $\\$0.12$ for each thread that they annotated.",
+        "2004.01820:s8:p11": "We successfully recruited 170 workers to label all 6,897 available threads in our dataset. They labeled an average of 121.7 threads and a median of 7 threads each. They spent an average time of 3 minutes 50 seconds, and a median time of 61 seconds per thread. For each thread, we collected annotations from three different workers, and from this data we computed our reliability metrics using Fleiss's Kappa for inter-annotator agreement as shown in Table TABREF17.",
+        "2004.01820:s8:p12": "We determined ground truth for our data using a 2 out of 3 majority vote as in BIBREF12. If the message thread was missing or a target user could not be identified, we removed the entry from the dataset, since later we would need to draw our features from both the thread and the target profile. After filtering in this way, we were left with 5,537 labeled tweets."
+      },
+      "page_number": null,
+      "token_count": 206,
+      "text": "were then paid $\\$0.12$ for each thread that they annotated.\n\nWe successfully recruited 170 workers to label all 6,897 available threads in our dataset. They labeled an average of 121.7 threads and a median of 7 threads each. They spent an average time of 3 minutes 50 seconds, and a median time of 61 seconds per thread. For each thread, we collected annotations from three different workers, and from this data we computed our reliability metrics using Fleiss's Kappa for inter-annotator agreement as shown in Table TABREF17.\n\nWe determined ground truth for our data using a 2 out of 3 majority vote as in BIBREF12. If the message thread was missing or a target user could not be identified, we removed the entry from the dataset, since later we would need to draw our features from both the thread and the target profile. After filtering in this way, we were left with 5,537 labeled tweets.",
+      "score": 0.03125763125763126,
+      "dense_score": 0.3576532006263733,
+      "bm25_score": 5.517785679982628,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.01820:c0044",
+      "paper_id": "2004.01820",
+      "paper_title": "Aggressive, Repetitive, Intentional, Visible, and Imbalanced: Refining Representations for Cyberbullying Classification",
+      "section": "Experimental Evaluation",
+      "paragraph_ids": [
+        "2004.01820:s22:p0",
+        "2004.01820:s22:p1"
+      ],
+      "paragraph_texts": {
+        "2004.01820:s22:p0": "Using our proposed features from the previous section and ground truth labels from our annotation task, we trained a separate Logistic Regression classifier for each of the five cyberbullying criteria, and we report precision, recall, and $F_1$ measures over each binary label independently. We averaged results using five-fold cross-validation, with 80% of the data allocated for training and 20% of the data allocated for testing at each iteration. To account for the class imbalance in the training data, we used the synthetic minority over-sampling technique (SMOTE) BIBREF39. We did not over-sample testing sets, however, to ensure that our tests better match the class distributions obtained as we did by pre-filtering for aggressive directed Twitter messages.",
+        "2004.01820:s22:p1": "We compare our results across the five different feature combinations given in Table TABREF58. Note that because we do not include thread features in the User set, it can be used for cyberbullying prediction and early intervention. The Proposed set can be used for detection, sinct it is a collection of all newly proposed features, including thread features. The Combined adds these to the baseline text features."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Using our proposed features from the previous section and ground truth labels from our annotation task, we trained a separate Logistic Regression classifier for each of the five cyberbullying criteria, and we report precision, recall, and $F_1$ measures over each binary label independently. We averaged results using five-fold cross-validation, with 80% of the data allocated for training and 20% of the data allocated for testing at each iteration. To account for the class imbalance in the training data, we used the synthetic minority over-sampling technique (SMOTE) BIBREF39. We did not over-sample testing sets, however, to ensure that our tests better match the class distributions obtained as we did by pre-filtering for aggressive directed Twitter messages.\n\nWe compare our results across the five different feature combinations given in Table TABREF58. Note that because we do not include thread features in the User set, it can be used for cyberbullying prediction and early intervention. The Proposed set can be used for detection, sinct it is a collection of all",
+      "score": 0.029030910609857977,
+      "dense_score": 0.26369714736938477,
+      "bm25_score": 6.92441275617676,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.01820:c0014",
+      "paper_id": "2004.01820",
+      "paper_title": "Aggressive, Repetitive, Intentional, Visible, and Imbalanced: Refining Representations for Cyberbullying Classification",
+      "section": "Curating a Comprehensive Cyberbullying Dataset",
+      "paragraph_ids": [
+        "2004.01820:s6:p0"
+      ],
+      "paragraph_texts": {
+        "2004.01820:s6:p0": "Here, we provide an original annotation framework and a new dataset for cyberbullying research, built to unify existing methods of ground truth annotation. In this dataset, we decompose the complex issue of cyberbullying into five key criteria, which were drawn from the social science and machine learning communities. These criteria can be combined and adapted for revised definitions of cyberbullying."
+      },
+      "page_number": null,
+      "token_count": 85,
+      "text": "Here, we provide an original annotation framework and a new dataset for cyberbullying research, built to unify existing methods of ground truth annotation. In this dataset, we decompose the complex issue of cyberbullying into five key criteria, which were drawn from the social science and machine learning communities. These criteria can be combined and adapted for revised definitions of cyberbullying.",
+      "score": 0.0293236301369863,
+      "dense_score": 0.35210877656936646,
+      "bm25_score": 4.357724317762417,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.01820:c0021",
+      "paper_id": "2004.01820",
+      "paper_title": "Aggressive, Repetitive, Intentional, Visible, and Imbalanced: Refining Representations for Cyberbullying Classification",
+      "section": "Curating a Comprehensive Cyberbullying Dataset ::: Annotation Task",
+      "paragraph_ids": [
+        "2004.01820:s8:p8",
+        "2004.01820:s8:p9",
+        "2004.01820:s8:p10",
+        "2004.01820:s8:p11"
+      ],
+      "paragraph_texts": {
+        "2004.01820:s8:p8": "For instructional purposes, we provided five sample threads to demonstrate both positive and negative examples for each of the five criteria. Two of these threads are shown here. The thread in Figure FIGREF18 displays bullying behavior that is targeted against the green user, with all five cyberbullying criteria displayed. The thread includes repeated use of aggressive language such as “she really fucking tried” and “she knows she lost.” The bully's harmful intent is evident in the victim's defensive responses. And lastly, the thread is visible among four peers as three gang up against one, creating a power imbalance.",
+        "2004.01820:s8:p9": "The final tweet in Figure FIGREF18 shows the importance of context in the annotation process. If we read only this individual message, we might decide that the post is cyberbullying, but given the social context here, we can confidently assert that this post is not cyberbullying. Although it contains the aggressive phrase “FUCK YOU TOO BITCH”, the author does not intend harm. The message is part of a joking exchange between two friends or equals, and no other peers have joined in the conversation or interacted with the thread.",
+        "2004.01820:s8:p10": "After asking workers to review these examples, we gave them a short 7-question quiz to test their knowledge. Workers were given only one quiz attempt, and they were expected to score at least 6 out of 7 questions correctly before they could proceed to the paid HIT. Workers were then paid $\\$0.12$ for each thread that they annotated.",
+        "2004.01820:s8:p11": "We successfully recruited 170 workers to label all 6,897 available threads in our dataset. They labeled an average of 121.7 threads and a median of 7 threads each. They spent an average time of 3 minutes 50 seconds, and a median time of 61 seconds per thread. For each thread, we collected annotations from three different workers, and from this data we computed our reliability metrics using Fleiss's Kappa for inter-annotator agreement as shown in Table TABREF17."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "three gang up against one, creating a power imbalance.\n\nThe final tweet in Figure FIGREF18 shows the importance of context in the annotation process. If we read only this individual message, we might decide that the post is cyberbullying, but given the social context here, we can confidently assert that this post is not cyberbullying. Although it contains the aggressive phrase “FUCK YOU TOO BITCH”, the author does not intend harm. The message is part of a joking exchange between two friends or equals, and no other peers have joined in the conversation or interacted with the thread.\n\nAfter asking workers to review these examples, we gave them a short 7-question quiz to test their knowledge. Workers were given only one quiz attempt, and they were expected to score at least 6 out of 7 questions correctly before they could proceed to the paid HIT. Workers were then paid $\\$0.12$ for each thread that they annotated.\n\nWe successfully recruited 170 workers to label all 6,897 available threads in our dataset. They labeled",
+      "score": 0.029437229437229435,
+      "dense_score": 0.2858980596065521,
+      "bm25_score": 5.35103014743253,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.01820:c0003",
+      "paper_id": "2004.01820",
+      "paper_title": "Aggressive, Repetitive, Intentional, Visible, and Imbalanced: Refining Representations for Cyberbullying Classification",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "2004.01820:s1:p2",
+        "2004.01820:s1:p3",
+        "2004.01820:s1:p4",
+        "2004.01820:s1:p5",
+        "2004.01820:s1:p6",
+        "2004.01820:s1:p7",
+        "2004.01820:s1:p8"
+      ],
+      "paragraph_texts": {
+        "2004.01820:s1:p2": "The research community has developed increasingly competitive classifiers to detect harmful or aggressive content in text. Despite significant progress in recent years, however, existing models remain unfit for real-world applications. This is due, in part, to shortcomings in the training and testing data BIBREF8, BIBREF9, BIBREF10. Most annotation schemes have ignored the importance of social context, and researchers have neglected to provide annotators with objective criteria for distinguishing cyberbullying from other crude messages.",
+        "2004.01820:s1:p3": "To address the urgent need for reliable data, we provide an original annotation framework and an annotated Twitter dataset. The key advantages to our labeling approach are:",
+        "2004.01820:s1:p4": "[leftmargin=.2in]",
+        "2004.01820:s1:p5": "Contextually-informed ground truth. We provide annotators with the social context surrounding each message, including the contents of the reply thread and the account information of each user involved.",
+        "2004.01820:s1:p6": "Clear labeling criteria. We ask annotators to provide labels for five clear cyberbullying criteria. These criteria can be combined and adapted for revised definitions of cyberbullying.",
+        "2004.01820:s1:p7": "Using our new dataset, we experiment with existing NLP features and compare results with a newly-proposed set of features. We designed these features to encode the dynamic relationship between a potential bully and victim, using comparative measures from their relative linguistic and social network profiles. Additionally, our features have low computational complexity, so they can scale to internet-scale datasets, unlike expensive network centrality and clustering measurements.",
+        "2004.01820:s1:p8": "Results from our experiments suggest that, although existing NLP models can reliably detect aggressive language in text, these lexically-trained classifiers will fall short of the more subtle goal of cyberbullying detection. With $n$-grams and dictionary-based features, classifiers prove unable to detect harmful intent, visibility among peers, power imbalance, or the repetitive nature of aggression with sufficiently high precision and recall. However, our proposed feature set improves $F_1$ scores on all four of these social measures. Real-world detection systems can benefit from our proposed approach, incorporating the social aspects of cyberbullying into existing models and training these models on socially-informed ground truth labels."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": ".\n\nTo address the urgent need for reliable data, we provide an original annotation framework and an annotated Twitter dataset. The key advantages to our labeling approach are:\n\n[leftmargin=.2in]\n\nContextually-informed ground truth. We provide annotators with the social context surrounding each message, including the contents of the reply thread and the account information of each user involved.\n\nClear labeling criteria. We ask annotators to provide labels for five clear cyberbullying criteria. These criteria can be combined and adapted for revised definitions of cyberbullying.\n\nUsing our new dataset, we experiment with existing NLP features and compare results with a newly-proposed set of features. We designed these features to encode the dynamic relationship between a potential bully and victim, using comparative measures from their relative linguistic and social network profiles. Additionally, our features have low computational complexity, so they can scale to internet-scale datasets, unlike expensive network centrality and clustering measurements.\n\nResults from our experiments suggest that, although existing NLP models can reliably detect",
+      "score": 0.028438886647841874,
+      "dense_score": 0.3228541612625122,
+      "bm25_score": 4.088871010845316,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.01820:c0002",
+      "paper_id": "2004.01820",
+      "paper_title": "Aggressive, Repetitive, Intentional, Visible, and Imbalanced: Refining Representations for Cyberbullying Classification",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "2004.01820:s1:p1",
+        "2004.01820:s1:p2",
+        "2004.01820:s1:p3",
+        "2004.01820:s1:p4"
+      ],
+      "paragraph_texts": {
+        "2004.01820:s1:p1": "Internet users depend on content moderators to flag abusive text and ban cyberbullies from participating in online communities. However, due to the overwhelming volume of social media data produced every day, manual human moderation is often unfeasible. For this reason, social media platforms are beginning to rely instead on machine learning classifiers for automatic cyberbullying detection BIBREF7.",
+        "2004.01820:s1:p2": "The research community has developed increasingly competitive classifiers to detect harmful or aggressive content in text. Despite significant progress in recent years, however, existing models remain unfit for real-world applications. This is due, in part, to shortcomings in the training and testing data BIBREF8, BIBREF9, BIBREF10. Most annotation schemes have ignored the importance of social context, and researchers have neglected to provide annotators with objective criteria for distinguishing cyberbullying from other crude messages.",
+        "2004.01820:s1:p3": "To address the urgent need for reliable data, we provide an original annotation framework and an annotated Twitter dataset. The key advantages to our labeling approach are:",
+        "2004.01820:s1:p4": "[leftmargin=.2in]"
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "depend on content moderators to flag abusive text and ban cyberbullies from participating in online communities. However, due to the overwhelming volume of social media data produced every day, manual human moderation is often unfeasible. For this reason, social media platforms are beginning to rely instead on machine learning classifiers for automatic cyberbullying detection BIBREF7.\n\nThe research community has developed increasingly competitive classifiers to detect harmful or aggressive content in text. Despite significant progress in recent years, however, existing models remain unfit for real-world applications. This is due, in part, to shortcomings in the training and testing data BIBREF8, BIBREF9, BIBREF10. Most annotation schemes have ignored the importance of social context, and researchers have neglected to provide annotators with objective criteria for distinguishing cyberbullying from other crude messages.\n\nTo address the urgent need for reliable data, we provide an original annotation framework and an annotated Twitter dataset. The key advantages to our labeling approach are:\n\n[leftmargin",
+      "score": 0.02813852813852814,
+      "dense_score": 0.32700544595718384,
+      "bm25_score": 3.713450420820589,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.01820:c0049",
+      "paper_id": "2004.01820",
+      "paper_title": "Aggressive, Repetitive, Intentional, Visible, and Imbalanced: Refining Representations for Cyberbullying Classification",
+      "section": "Discussion ::: Limitations",
+      "paragraph_ids": [
+        "2004.01820:s23:p0"
+      ],
+      "paragraph_texts": {
+        "2004.01820:s23:p0": "Our study focuses on the Twitter ecosystem and a small part of its network. The initial sampling of tweets was based on a machine learning classifier of aggressive English language. This classifier has an F1 score of 0.90 BIBREF35. Even with this filter, only 0.7% of tweets were deemed by a majority of MTurk workers as cyberbullying (Table TABREF17). This extreme class imbalance can disadvantage a wide range of machine learning models. Moreover, the MTurk workers exhibited only moderate inter-annotator agreement (Table TABREF17). We also acknowledge that notions of harmful intent and power imbalance can be subjective, since they may depend on the particular conventions or social structure of a given community. For these reasons, we recognize that cyberbullying still has not been unambiguously defined. Moreover, their underlying constructs are difficult to identify. In this study, we did not train workers to recognize subtle cues for interpersonal popularity, nor the role of anonymity in creating a power imbalance."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Our study focuses on the Twitter ecosystem and a small part of its network. The initial sampling of tweets was based on a machine learning classifier of aggressive English language. This classifier has an F1 score of 0.90 BIBREF35. Even with this filter, only 0.7% of tweets were deemed by a majority of MTurk workers as cyberbullying (Table TABREF17). This extreme class imbalance can disadvantage a wide range of machine learning models. Moreover, the MTurk workers exhibited only moderate inter-annotator agreement (Table TABREF17). We also acknowledge that notions of harmful intent and power imbalance can be subjective, since they may depend on the particular conventions or social structure of a given community. For these reasons, we recognize that cyberbullying still has not been unambiguously defined. Moreover, their underlying constructs are difficult to identify. In this study, we did not train workers to recognize subtle cues for interpersonal popularity, nor the role of anonymity in creating a power",
+      "score": 0.027783137179239824,
+      "dense_score": 0.277120441198349,
+      "bm25_score": 4.55832064344308,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.01820:c0017",
+      "paper_id": "2004.01820",
+      "paper_title": "Aggressive, Repetitive, Intentional, Visible, and Imbalanced: Refining Representations for Cyberbullying Classification",
+      "section": "Curating a Comprehensive Cyberbullying Dataset ::: Annotation Task",
+      "paragraph_ids": [
+        "2004.01820:s8:p0",
+        "2004.01820:s8:p1"
+      ],
+      "paragraph_texts": {
+        "2004.01820:s8:p0": "We presented each tweet in the dataset to three separate annotators as a Human Intelligence Task (HIT) on Amazon's Mechanical Turk (MTurk) platform. By the time of recruitment, 6,897 of the 9,803 aggressive tweets were accessible from the Twitter web page. The remainder of the tweets had been removed, or the Twitter account had been locked or suspended.",
+        "2004.01820:s8:p1": "We asked our annotators to consider the full message thread for each tweet as displayed on Twitter's web interface. We also gave them a list of up to 15 recent mentions by the author of the tweet, directed towards any of the other accounts mentioned in the original thread. Then we asked annotators to interpret each tweet in light of this social context, and had them provide us with labels for five key cyberbullying criteria. We defined these criteria in terms of the author account (“who posted the given tweet?”) and the target (“who was the tweet about?” – not necessarily the first mention). We also stated that “if the target is not on Twitter or their handle cannot be identified” the annotator should “please write OTHER.” With this framework established, we gave the definitions for our five cyberbullying criteria as follows."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We presented each tweet in the dataset to three separate annotators as a Human Intelligence Task (HIT) on Amazon's Mechanical Turk (MTurk) platform. By the time of recruitment, 6,897 of the 9,803 aggressive tweets were accessible from the Twitter web page. The remainder of the tweets had been removed, or the Twitter account had been locked or suspended.\n\nWe asked our annotators to consider the full message thread for each tweet as displayed on Twitter's web interface. We also gave them a list of up to 15 recent mentions by the author of the tweet, directed towards any of the other accounts mentioned in the original thread. Then we asked annotators to interpret each tweet in light of this social context, and had them provide us with labels for five key cyberbullying criteria. We defined these criteria in terms of the author account (“who posted the given tweet?”) and the target (“who was the tweet about?” – not necessarily",
+      "score": 0.02674825174825175,
+      "dense_score": 0.33550018072128296,
+      "bm25_score": 1.820060850223226,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 2,
+  "spans": 0,
+  "stop": "budget exhausted",
+  "plan": {
+    "task": "qa",
+    "question": "Do they report the annotation agreement?",
+    "jobs": [
+      {
+        "paper_id": "2004.01820",
+        "dimension": "question",
+        "query": "Do they report the annotation agreement?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Do they report the annotation agreement?",
+      "output": {
+        "task": "qa",
+        "question": "Do they report the annotation agreement?",
+        "jobs": [
+          {
+            "paper_id": "2004.01820",
+            "dimension": "question",
+            "query": "Do they report the annotation agreement?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "Do they report the annotation agreement?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "2004.01820",
+        "section": null
+      },
+      "output": [
+        "2004.01820:c0057",
+        "2004.01820:c0009",
+        "2004.01820:c0022",
+        "2004.01820:c0044",
+        "2004.01820:c0014"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2004.01820",
+        "dimension": "question",
+        "query": "Do they report the annotation agreement?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "2004.01820:c0057",
+          "2004.01820:c0009",
+          "2004.01820:c0022",
+          "2004.01820:c0044",
+          "2004.01820:c0014"
+        ],
+        "reason": "question: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "retry",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "Define Do they report the annotation agreement?",
+        "method": "hybrid",
+        "top_k": 10,
+        "paper_id": "2004.01820",
+        "section": null
+      },
+      "output": [
+        "2004.01820:c0057",
+        "2004.01820:c0022",
+        "2004.01820:c0009",
+        "2004.01820:c0021",
+        "2004.01820:c0014",
+        "2004.01820:c0044",
+        "2004.01820:c0003",
+        "2004.01820:c0002",
+        "2004.01820:c0049",
+        "2004.01820:c0017"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2004.01820",
+        "dimension": "question",
+        "query": "Do they report the annotation agreement?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "2004.01820:c0057",
+          "2004.01820:c0022",
+          "2004.01820:c0009",
+          "2004.01820:c0021",
+          "2004.01820:c0014",
+          "2004.01820:c0044",
+          "2004.01820:c0003",
+          "2004.01820:c0002",
+          "2004.01820:c0049",
+          "2004.01820:c0017"
+        ],
+        "reason": "question: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": []
+      },
+      "output": {
+        "raw_answer": "",
+        "fallback": false,
+        "citation_mode": "Abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": false,
+        "cited_ids": [],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "2004.01820",
+      "dimension": "question",
+      "found": false
+    }
+  ],
+  "retry_count": 1,
+  "elapsed_seconds": 0.036,
+  "verification_enabled": true,
+  "trace_id": "105708509804",
+  "timestamp_utc": "2026-12-20T15:53:29.936336+00:00"
+}

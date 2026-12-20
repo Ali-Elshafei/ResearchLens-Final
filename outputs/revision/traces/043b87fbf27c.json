@@ -1,0 +1,507 @@
+{
+  "answer": "The character vocabulary can be very large in non-alphabetic languages such as Chinese and Japanese, which makes neural network models huge to process such languages. [E1]",
+  "answer_body": "The character vocabulary can be very large in non-alphabetic languages such as Chinese and Japanese, which makes neural network models huge to process such languages.",
+  "answer_type": "Extractive answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "1708.03312:c0000",
+      "paper_id": "1708.03312",
+      "paper_title": "Radical-level Ideograph Encoder for RNN-based Sentiment Analysis of Chinese and Japanese",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1708.03312:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1708.03312:s0:p0": "The character vocabulary can be very large in non-alphabetic languages such as Chinese and Japanese, which makes neural network models huge to process such languages. We explored a model for sentiment classification that takes the embeddings of the radicals of the Chinese characters, i.e, hanzi of Chinese and kanji of Japanese. Our model is composed of a CNN word feature encoder and a bi-directional RNN document feature encoder. The results achieved are on par with the character embedding-based models, and close to the state-of-the-art word embedding-based models, with 90% smaller vocabulary, and at least 13% and 80% fewer parameters than the character embedding-based models and word embedding-based models respectively. The results suggest that the radical embedding-based approach is cost-effective for machine learning on Chinese and Japanese."
+      },
+      "page_number": null,
+      "token_count": 185,
+      "text": "The character vocabulary can be very large in non-alphabetic languages such as Chinese and Japanese, which makes neural network models huge to process such languages.",
+      "score": 0.03076923076923077,
+      "dense_score": 0.466518759727478,
+      "bm25_score": 10.220393722068547,
+      "method": "hybrid",
+      "quotes": [
+        "The character vocabulary can be very large in non-alphabetic languages such as Chinese and Japanese, which makes neural network models huge to process such languages."
+      ]
+    }
+  },
+  "raw_answer": "The state of the art models [E1]",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Extractive answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "context": [
+    {
+      "chunk_id": "1708.03312:c0024",
+      "paper_id": "1708.03312",
+      "paper_title": "Radical-level Ideograph Encoder for RNN-based Sentiment Analysis of Chinese and Japanese",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1708.03312:caption0"
+      ],
+      "paragraph_texts": {
+        "1708.03312:caption0": "Figure 1: Architecture of our proposed model. The Chinese characters are split into radicals from the left to the right, the top to the bottom. Each character is represented by a sequence of radical-level embeddings. The radical embedding sequences of the characters in a word are input into a convolutional layer with multiple filters to encode the word features, which are then pooled max-over-time and input into a bi-directional RNN. The bi-directional RNN encodes the document-level feature, and after which the estimation of the label is obtained by applying affine transformation and softmax on the document-level feature. In the figure, there are four filters denoted with different colors. Their widths, strides, and numbers of output channels are different. The filters with stride of one are for radical-level information. Those with stride of three are for character-level information."
+      },
+      "page_number": null,
+      "token_count": 188,
+      "text": "Figure 1: Architecture of our proposed model. The Chinese characters are split into radicals from the left to the right, the top to the bottom. Each character is represented by a sequence of radical-level embeddings. The radical embedding sequences of the characters in a word are input into a convolutional layer with multiple filters to encode the word features, which are then pooled max-over-time and input into a bi-directional RNN. The bi-directional RNN encodes the document-level feature, and after which the estimation of the label is obtained by applying affine transformation and softmax on the document-level feature. In the figure, there are four filters denoted with different colors. Their widths, strides, and numbers of output channels are different. The filters with stride of one are for radical-level information. Those with stride of three are for character-level information.",
+      "score": 0.028484848484848488,
+      "dense_score": 0.462374746799469,
+      "bm25_score": 7.79311942586742,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1708.03312:c0027",
+      "paper_id": "1708.03312",
+      "paper_title": "Radical-level Ideograph Encoder for RNN-based Sentiment Analysis of Chinese and Japanese",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1708.03312:caption3"
+      ],
+      "paragraph_texts": {
+        "1708.03312:caption3": "Figure 3: The number of parameters, test accuracy and cross entropy loss off each model. The proposed model has approximately 13% fewer parameters than the character embedding-based model, 91% and 82% fewer parameters than the word embedding-based models for Ctrip dataset and Rakuten dataset respectively. The performance of the proposed model is statistically the same as the character embedding-based model for all the datasets, approximately 99% of the word embedding-based model for Ctrip dataset, and 98% of the word embedding-based model for Rakuten dataset, with fewer parameters. The cross entropy losses are also close, especially on Rakuten dataset. The models are close to each other while the proposed model has the fewest parameters."
+      },
+      "page_number": null,
+      "token_count": 167,
+      "text": "Figure 3: The number of parameters, test accuracy and cross entropy loss off each model. The proposed model has approximately 13% fewer parameters than the character embedding-based model, 91% and 82% fewer parameters than the word embedding-based models for Ctrip dataset and Rakuten dataset respectively. The performance of the proposed model is statistically the same as the character embedding-based model for all the datasets, approximately 99% of the word embedding-based model for Ctrip dataset, and 98% of the word embedding-based model for Rakuten dataset, with fewer parameters. The cross entropy losses are also close, especially on Rakuten dataset. The models are close to each other while the proposed model has the fewest parameters.",
+      "score": 0.030309988518943745,
+      "dense_score": 0.18295614421367645,
+      "bm25_score": 5.85295533034061,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1708.03312:c0009",
+      "paper_id": "1708.03312",
+      "paper_title": "Radical-level Ideograph Encoder for RNN-based Sentiment Analysis of Chinese and Japanese",
+      "section": "From Word Features to Document Features: Bi-directional Long Short-term Memory RNN Encoder",
+      "paragraph_ids": [
+        "1708.03312:s5:p2",
+        "1708.03312:s5:p3",
+        "1708.03312:s5:p4",
+        "1708.03312:s5:p5"
+      ],
+      "paragraph_texts": {
+        "1708.03312:s5:p2": "An LSTM unit contains a forget gate INLINEFORM0 to decide whether to keep the memory, an input gate INLINEFORM1 to decide whether to update the memory and an output gate INLINEFORM2 to control the output. Let INLINEFORM3 be the output of a LSTM unit at time INLINEFORM4 , INLINEFORM5 be the candidate cell state at time INLINEFORM6 , INLINEFORM7 be the cell state at time INLINEFORM8 . They are given by: DISPLAYFORM0",
+        "1708.03312:s5:p3": "where, INLINEFORM0 and INLINEFORM1 are the element-wise sigmoid function and multiplication operator.",
+        "1708.03312:s5:p4": "Our proposed model contains two RNN layers that read document data from different directions. Let INLINEFORM0 be a document composed of INLINEFORM1 words. One of the RNN layers reads the document from the first word to the INLINEFORM2 th word, the other reads the document from the INLINEFORM3 th word to the first word. Let INLINEFORM4 be the final output of the former RNN layer and INLINEFORM5 be the final output of the latter. We concatenate INLINEFORM6 and INLINEFORM7 as the document feature. After that, we apply an affine transformation and a softmax to obtain the prediction of the sentiment labels: DISPLAYFORM0",
+        "1708.03312:s5:p5": "where INLINEFORM0 , INLINEFORM1 is the concatenation operator. INLINEFORM2 is the estimated label of the document, INLINEFORM3 is one of the labels in the label set INLINEFORM4 ."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "the output. Let INLINEFORM3 be the output of a LSTM unit at time INLINEFORM4 , INLINEFORM5 be the candidate cell state at time INLINEFORM6 , INLINEFORM7 be the cell state at time INLINEFORM8 . They are given by: DISPLAYFORM0\n\nwhere, INLINEFORM0 and INLINEFORM1 are the element-wise sigmoid function and multiplication operator.\n\nOur proposed model contains two RNN layers that read document data from different directions. Let INLINEFORM0 be a document composed of INLINEFORM1 words. One of the RNN layers reads the document from the first word to the INLINEFORM2 th word, the other reads the document from the INLINEFORM3 th word to the first word. Let INLINEFORM4 be the final output of the former RNN layer and INLINEFORM5 be the final output of the latter. We concatenate INLINEFORM6 and INLINEFORM7 as the document feature. After that, we apply an affine transformation and a softmax to obtain the prediction of the sentiment labels: DISPLAYFORM0\n\nwhere INLINEFORM0 , INLINE",
+      "score": 0.02877846790890269,
+      "dense_score": 0.432049036026001,
+      "bm25_score": 8.554057366551326,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1708.03312:c0015",
+      "paper_id": "1708.03312",
+      "paper_title": "Radical-level Ideograph Encoder for RNN-based Sentiment Analysis of Chinese and Japanese",
+      "section": "Hyperparameters",
+      "paragraph_ids": [
+        "1708.03312:s8:p0",
+        "1708.03312:s8:p1"
+      ],
+      "paragraph_texts": {
+        "1708.03312:s8:p0": "The setup of the hyperparameters in our experiments is shown in Table TABREF22 . They were tuned on the development set of 4,000 reviews, 2,000 from another subset in the public Ctrip data pack, and the other 2,000 randomly chosen from the review data of Rakuten Ichiba. We aligned the sizes of the feature vectors of the words and the documents in different models for a fair comparison. All the embeddings are initialized randomly with the uniform distribution.",
+        "1708.03312:s8:p1": "All of the models were trained by RMSprop BIBREF12 with mini-batches of 100 samples. The learning rate and decay term were set as 0.001 and 0.9 respectively, also tuned on the development set."
+      },
+      "page_number": null,
+      "token_count": 151,
+      "text": "The setup of the hyperparameters in our experiments is shown in Table TABREF22 . They were tuned on the development set of 4,000 reviews, 2,000 from another subset in the public Ctrip data pack, and the other 2,000 randomly chosen from the review data of Rakuten Ichiba. We aligned the sizes of the feature vectors of the words and the documents in different models for a fair comparison. All the embeddings are initialized randomly with the uniform distribution.\n\nAll of the models were trained by RMSprop BIBREF12 with mini-batches of 100 samples. The learning rate and decay term were set as 0.001 and 0.9 respectively, also tuned on the development set.",
+      "score": 0.02964426877470356,
+      "dense_score": 0.17266052961349487,
+      "bm25_score": 5.74465765744161,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1708.03312:c0008",
+      "paper_id": "1708.03312",
+      "paper_title": "Radical-level Ideograph Encoder for RNN-based Sentiment Analysis of Chinese and Japanese",
+      "section": "From Word Features to Document Features: Bi-directional Long Short-term Memory RNN Encoder",
+      "paragraph_ids": [
+        "1708.03312:s5:p0",
+        "1708.03312:s5:p1",
+        "1708.03312:s5:p2"
+      ],
+      "paragraph_texts": {
+        "1708.03312:s5:p0": "An RNN is a kind of neural networks designed to learn sequential data. The output of an RNN unit at time INLINEFORM0 depends on the output at time INLINEFORM1 . Bi-directional RNNs BIBREF6 are able to extract the past and future information for each node in a sequence, have shown effective for Machine Translation BIBREF7 and Machine Comprehension BIBREF8 .",
+        "1708.03312:s5:p1": "A Long Short-term Memory (LSTM) BIBREF9 Unit is a kind of unit for RNN that keeps information from long range context. We use a bi-directional RNN of LSTM to encode the document feature from the sequence of the word features.",
+        "1708.03312:s5:p2": "An LSTM unit contains a forget gate INLINEFORM0 to decide whether to keep the memory, an input gate INLINEFORM1 to decide whether to update the memory and an output gate INLINEFORM2 to control the output. Let INLINEFORM3 be the output of a LSTM unit at time INLINEFORM4 , INLINEFORM5 be the candidate cell state at time INLINEFORM6 , INLINEFORM7 be the cell state at time INLINEFORM8 . They are given by: DISPLAYFORM0"
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "An RNN is a kind of neural networks designed to learn sequential data. The output of an RNN unit at time INLINEFORM0 depends on the output at time INLINEFORM1 . Bi-directional RNNs BIBREF6 are able to extract the past and future information for each node in a sequence, have shown effective for Machine Translation BIBREF7 and Machine Comprehension BIBREF8 .\n\nA Long Short-term Memory (LSTM) BIBREF9 Unit is a kind of unit for RNN that keeps information from long range context. We use a bi-directional RNN of LSTM to encode the document feature from the sequence of the word features.\n\nAn LSTM unit contains a forget gate INLINEFORM0 to decide whether to keep the memory, an input gate INLINEFORM1 to decide whether to update the memory and an output gate INLINEFORM2 to control the output. Let INLINEFORM3 be the output of a LSTM unit at time INLINEFORM4 , INLINEFORM5 be the candidate cell state at time INLINEFORM6 , INLINEFORM7 be",
+      "score": 0.02964254577157803,
+      "dense_score": 0.14471542835235596,
+      "bm25_score": 6.093675992509276,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1708.03312:c0003",
+      "paper_id": "1708.03312",
+      "paper_title": "Radical-level Ideograph Encoder for RNN-based Sentiment Analysis of Chinese and Japanese",
+      "section": "Methodology",
+      "paragraph_ids": [
+        "1708.03312:s2:p0"
+      ],
+      "paragraph_texts": {
+        "1708.03312:s2:p0": "The architecture of our proposed model is as shown in Fig. FIGREF3 . It looks similar to the character-aware neural language model proposed by BIBREF1 , but we represent a word by the sequence of radical embeddings instead of character embeddings. Besides, unlike the former model, there are no highway layers in the proposed model, because we find that highway layers do not bring significant improvements to our proposed model (see Section SECREF31 )."
+      },
+      "page_number": null,
+      "token_count": 98,
+      "text": "The architecture of our proposed model is as shown in Fig. FIGREF3 . It looks similar to the character-aware neural language model proposed by BIBREF1 , but we represent a word by the sequence of radical embeddings instead of character embeddings. Besides, unlike the former model, there are no highway layers in the proposed model, because we find that highway layers do not bring significant improvements to our proposed model (see Section SECREF31 ).",
+      "score": 0.03252247488101534,
+      "dense_score": 0.6379755139350891,
+      "bm25_score": 10.313775265833154,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1708.03312:c0022",
+      "paper_id": "1708.03312",
+      "paper_title": "Radical-level Ideograph Encoder for RNN-based Sentiment Analysis of Chinese and Japanese",
+      "section": "Related Works",
+      "paragraph_ids": [
+        "1708.03312:s14:p0"
+      ],
+      "paragraph_texts": {
+        "1708.03312:s14:p0": "The computational cost brought by the large word vocabulary is a classical problem when neural networks are employed for NLP. In the earliest works, people limited the size of the vocabulary, which is not able to exploit the potential generalization ability on the rare words BIBREF15 . It has made people explore alternative methods for the softmax function to efficiently train all the words, e.g., hierarchical softmax BIBREF16 , noise-contrastive estimation BIBREF17 and negative sampling BIBREF18 . However, the temporal complexity of the softmax function is not the only thing suffering the high-dimension vocabulary. Scalable word vocabulary leads to a large embedding layer, hence huge neural network with millions of parameters, which costs quite a few gigabytes to store. BIBREF19 proposed a convolutional neural network (CNN) that takes characters as the input for text classification and outperforms the previous models for large datasets. They showed the character-level CNNs are effective for text classification without the need for words. BIBREF1 introduced a recurrent neural network (RNN) language model that takes character embeddings encoded by convolutional layers as the input. Their model has much fewer parameters than the models using word embeddings, and reached the performance of the state-of-the-art on English, and outperformed baselines on morphologically rich languages. However, for Chinese and Japanese, the character vocabulary is also large, and the character embeddings are blind to the semantic information of the radicals."
+      },
+      "page_number": null,
+      "token_count": 146,
+      "text": "input for text classification and outperforms the previous models for large datasets. They showed the character-level CNNs are effective for text classification without the need for words. BIBREF1 introduced a recurrent neural network (RNN) language model that takes character embeddings encoded by convolutional layers as the input. Their model has much fewer parameters than the models using word embeddings, and reached the performance of the state-of-the-art on English, and outperformed baselines on morphologically rich languages. However, for Chinese and Japanese, the character vocabulary is also large, and the character embeddings are blind to the semantic information of the radicals.",
+      "score": 0.03252247488101534,
+      "dense_score": 0.5161236524581909,
+      "bm25_score": 10.727675899531956,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1708.03312:c0013",
+      "paper_id": "1708.03312",
+      "paper_title": "Radical-level Ideograph Encoder for RNN-based Sentiment Analysis of Chinese and Japanese",
+      "section": "Baselines",
+      "paragraph_ids": [
+        "1708.03312:s7:p0",
+        "1708.03312:s7:p1",
+        "1708.03312:s7:p2",
+        "1708.03312:s7:p3",
+        "1708.03312:s7:p4"
+      ],
+      "paragraph_texts": {
+        "1708.03312:s7:p0": "We compared the proposed model with the follows:",
+        "1708.03312:s7:p1": "The character-aware neural language model BIBREF1 : It is an RNN language model that takes character embeddings as the inputs, encodes them with CNNs and then input them to RNNs for prediction. It achieved the state-of-the-art as a language model on alphabetic languages. We let it predict the sentiment labels instead of words.",
+        "1708.03312:s7:p2": "Bi-directional RNN BIBREF6 with word embeddings: It is a classical bi-directional RNN classifier, basic but effective. We also employed LSTM for it, and input the word embeddings.",
+        "1708.03312:s7:p3": "Hierarchical attention networks BIBREF10 : It is the state-of-the-art RNN-based document classifier. Following their method, the documents were segmented into shorter sentences of 100 words, and hierarchically encoded with bi-directional RNNs.",
+        "1708.03312:s7:p4": "FastText BIBREF11 : It is the state-of-the-art baseline for text classification, which simply takes n-gram features and classifies sentences by hierarchical softmax. We used the word embedding version but did not use the bigram version because the other models for comparison do not use bigram inputs."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We compared the proposed model with the follows:\n\nThe character-aware neural language model BIBREF1 : It is an RNN language model that takes character embeddings as the inputs, encodes them with CNNs and then input them to RNNs for prediction. It achieved the state-of-the-art as a language model on alphabetic languages. We let it predict the sentiment labels instead of words.\n\nBi-directional RNN BIBREF6 with word embeddings: It is a classical bi-directional RNN classifier, basic but effective. We also employed LSTM for it, and input the word embeddings.\n\nHierarchical attention networks BIBREF10 : It is the state-of-the-art RNN-based document classifier. Following their method, the documents were segmented into shorter sentences of 100 words, and hierarchically encoded with bi-directional RNNs.\n\nFastText BIBREF11 : It is the state-of-the-art baseline for text classification, which simply takes n-gram features and classifies",
+      "score": 0.03149801587301587,
+      "dense_score": 0.4900546967983246,
+      "bm25_score": 10.229962358437223,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1708.03312:c0000",
+      "paper_id": "1708.03312",
+      "paper_title": "Radical-level Ideograph Encoder for RNN-based Sentiment Analysis of Chinese and Japanese",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1708.03312:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1708.03312:s0:p0": "The character vocabulary can be very large in non-alphabetic languages such as Chinese and Japanese, which makes neural network models huge to process such languages. We explored a model for sentiment classification that takes the embeddings of the radicals of the Chinese characters, i.e, hanzi of Chinese and kanji of Japanese. Our model is composed of a CNN word feature encoder and a bi-directional RNN document feature encoder. The results achieved are on par with the character embedding-based models, and close to the state-of-the-art word embedding-based models, with 90% smaller vocabulary, and at least 13% and 80% fewer parameters than the character embedding-based models and word embedding-based models respectively. The results suggest that the radical embedding-based approach is cost-effective for machine learning on Chinese and Japanese."
+      },
+      "page_number": null,
+      "token_count": 185,
+      "text": "The character vocabulary can be very large in non-alphabetic languages such as Chinese and Japanese, which makes neural network models huge to process such languages. We explored a model for sentiment classification that takes the embeddings of the radicals of the Chinese characters, i.e, hanzi of Chinese and kanji of Japanese. Our model is composed of a CNN word feature encoder and a bi-directional RNN document feature encoder. The results achieved are on par with the character embedding-based models, and close to the state-of-the-art word embedding-based models, with 90% smaller vocabulary, and at least 13% and 80% fewer parameters than the character embedding-based models and word embedding-based models respectively. The results suggest that the radical embedding-based approach is cost-effective for machine learning on Chinese and Japanese.",
+      "score": 0.03076923076923077,
+      "dense_score": 0.466518759727478,
+      "bm25_score": 10.220393722068547,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1708.03312:c0001",
+      "paper_id": "1708.03312",
+      "paper_title": "Radical-level Ideograph Encoder for RNN-based Sentiment Analysis of Chinese and Japanese",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1708.03312:s1:p0",
+        "1708.03312:s1:p1",
+        "1708.03312:s1:p2"
+      ],
+      "paragraph_texts": {
+        "1708.03312:s1:p0": "Word embeddings have been widely used for natural language processing (NLP) tasks BIBREF0 . However, the large word vocabulary makes word embeddings expensive to train. Some people argue that we can model languages at the character-level BIBREF1 . For alphabetic languages such as English, where the characters are much fewer than the words, the character embeddings achieved the state-of-the-art results with much fewer parameters.",
+        "1708.03312:s1:p1": "Unfortunately, for the other languages that use non-alphabetic systems, the character vocabulary can be also large. Moreover, Chinese and Japanese, two of the most widely used non-alphabetic languages, especially contain large numbers of ideographs: hanzi of Chinese and kanji of Japanese. The character vocabulary can be as scalable as the word vocabulary (e.g., see the datasets introduced in Section SECREF11 ). Hence the conventional character embedding-based method is not able to give us a slim vocabulary on Chinese and Japanese.",
+        "1708.03312:s1:p2": "For convenience, let us collectively call hanzi and kanji as Chinese characters. Chinese characters are ideographs composed with semantic and phonetic radicals, both of which are available for character recognition, and the semantic information may be embedded in Chinese characters by the semantic radicals BIBREF2 . Besides, though the character vocabulary is huge, the number of the radicals is much fewer. Accordingly, we explored a model that represents the Chinese characters by the sequence of the radicals. We applied our proposed model to sentiment classification tasks on Chinese and Japanese and achieved the follows:"
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Word embeddings have been widely used for natural language processing (NLP) tasks BIBREF0 . However, the large word vocabulary makes word embeddings expensive to train. Some people argue that we can model languages at the character-level BIBREF1 . For alphabetic languages such as English, where the characters are much fewer than the words, the character embeddings achieved the state-of-the-art results with much fewer parameters.\n\nUnfortunately, for the other languages that use non-alphabetic systems, the character vocabulary can be also large. Moreover, Chinese and Japanese, two of the most widely used non-alphabetic languages, especially contain large numbers of ideographs: hanzi of Chinese and kanji of Japanese. The character vocabulary can be as scalable as the word vocabulary (e.g., see the datasets introduced in Section SECREF11 ). Hence the conventional character embedding-based method is not able to give us a slim vocabulary on Chinese and Japanese.\n\nFor convenience, let us collectively call hanzi",
+      "score": 0.03055037313432836,
+      "dense_score": 0.4699597954750061,
+      "bm25_score": 8.91903102069601,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1708.03312:c0017",
+      "paper_id": "1708.03312",
+      "paper_title": "Radical-level Ideograph Encoder for RNN-based Sentiment Analysis of Chinese and Japanese",
+      "section": "Results",
+      "paragraph_ids": [
+        "1708.03312:s10:p0"
+      ],
+      "paragraph_texts": {
+        "1708.03312:s10:p0": "The number of parameters, test accuracy, and cross entropy loss of each model are as shown in Fig. FIGREF28 . The proposed model has 13% fewer parameters than the character embedding-based model, 91% and 82% fewer parameters than the word embedding-based models for Ctrip dataset and Rakuten dataset, respectively. The accuracy is statistically the same as the character embedding-based model, approximately 98% of the word embedding-based model. The losses of the models are also close. The hierarchical attention networks and fastText achieved approximately 11% and 19% lower loss on Ctrip dataset. But on Rakuten dataset whose percentage of Chinese characters is higher, the differences between them and the proposed model drops to 0% and 9% respectively."
+      },
+      "page_number": null,
+      "token_count": 167,
+      "text": "The number of parameters, test accuracy, and cross entropy loss of each model are as shown in Fig. FIGREF28 . The proposed model has 13% fewer parameters than the character embedding-based model, 91% and 82% fewer parameters than the word embedding-based models for Ctrip dataset and Rakuten dataset, respectively. The accuracy is statistically the same as the character embedding-based model, approximately 98% of the word embedding-based model. The losses of the models are also close. The hierarchical attention networks and fastText achieved approximately 11% and 19% lower loss on Ctrip dataset. But on Rakuten dataset whose percentage of Chinese characters is higher, the differences between them and the proposed model drops to 0% and 9% respectively.",
+      "score": 0.029857397504456328,
+      "dense_score": 0.4367712736129761,
+      "bm25_score": 9.004446259386427,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1708.03312:c0021",
+      "paper_id": "1708.03312",
+      "paper_title": "Radical-level Ideograph Encoder for RNN-based Sentiment Analysis of Chinese and Japanese",
+      "section": "Related Works",
+      "paragraph_ids": [
+        "1708.03312:s14:p0"
+      ],
+      "paragraph_texts": {
+        "1708.03312:s14:p0": "The computational cost brought by the large word vocabulary is a classical problem when neural networks are employed for NLP. In the earliest works, people limited the size of the vocabulary, which is not able to exploit the potential generalization ability on the rare words BIBREF15 . It has made people explore alternative methods for the softmax function to efficiently train all the words, e.g., hierarchical softmax BIBREF16 , noise-contrastive estimation BIBREF17 and negative sampling BIBREF18 . However, the temporal complexity of the softmax function is not the only thing suffering the high-dimension vocabulary. Scalable word vocabulary leads to a large embedding layer, hence huge neural network with millions of parameters, which costs quite a few gigabytes to store. BIBREF19 proposed a convolutional neural network (CNN) that takes characters as the input for text classification and outperforms the previous models for large datasets. They showed the character-level CNNs are effective for text classification without the need for words. BIBREF1 introduced a recurrent neural network (RNN) language model that takes character embeddings encoded by convolutional layers as the input. Their model has much fewer parameters than the models using word embeddings, and reached the performance of the state-of-the-art on English, and outperformed baselines on morphologically rich languages. However, for Chinese and Japanese, the character vocabulary is also large, and the character embeddings are blind to the semantic information of the radicals."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "The computational cost brought by the large word vocabulary is a classical problem when neural networks are employed for NLP. In the earliest works, people limited the size of the vocabulary, which is not able to exploit the potential generalization ability on the rare words BIBREF15 . It has made people explore alternative methods for the softmax function to efficiently train all the words, e.g., hierarchical softmax BIBREF16 , noise-contrastive estimation BIBREF17 and negative sampling BIBREF18 . However, the temporal complexity of the softmax function is not the only thing suffering the high-dimension vocabulary. Scalable word vocabulary leads to a large embedding layer, hence huge neural network with millions of parameters, which costs quite a few gigabytes to store. BIBREF19 proposed a convolutional neural network (CNN) that takes characters as the input for text classification and outperforms the previous models for large datasets. They showed the character-level CNNs are effective for text classification without the need for words. BIBREF1",
+      "score": 0.029418126757516764,
+      "dense_score": 0.4488532543182373,
+      "bm25_score": 8.814732315137412,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1708.03312:c0026",
+      "paper_id": "1708.03312",
+      "paper_title": "Radical-level Ideograph Encoder for RNN-based Sentiment Analysis of Chinese and Japanese",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1708.03312:caption2"
+      ],
+      "paragraph_texts": {
+        "1708.03312:caption2": "Table 2: The setup of the hyperparameters tuned for the experiments. w = the filter width; r = the filter stride; a = the number of the output channels, as a function of wr ; g = the nonlinear activation function; dc = the dimensions of the radical-level embeddings or the character embeddings, in the proposed model and Kim et al. (2016)’s model respectively; dx = the dimension of the word embedding, or the output of the CNN encoder in the proposed model and Kim et al. (2016); dz = the dimension of the document feature vector. They were tuned on the development set of totally 4,000 reviews."
+      },
+      "page_number": null,
+      "token_count": 147,
+      "text": "Table 2: The setup of the hyperparameters tuned for the experiments. w = the filter width; r = the filter stride; a = the number of the output channels, as a function of wr ; g = the nonlinear activation function; dc = the dimensions of the radical-level embeddings or the character embeddings, in the proposed model and Kim et al. (2016)’s model respectively; dx = the dimension of the word embedding, or the output of the CNN encoder in the proposed model and Kim et al. (2016); dz = the dimension of the document feature vector. They were tuned on the development set of totally 4,000 reviews.",
+      "score": 0.029206349206349208,
+      "dense_score": 0.3785263001918793,
+      "bm25_score": 10.266750521248937,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 2,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "what are the state of the art models?",
+    "jobs": [
+      {
+        "paper_id": "1708.03312",
+        "dimension": "model",
+        "query": "what are the state of the art models?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "what are the state of the art models?",
+      "output": {
+        "task": "qa",
+        "question": "what are the state of the art models?",
+        "jobs": [
+          {
+            "paper_id": "1708.03312",
+            "dimension": "model",
+            "query": "what are the state of the art models?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "what are the state of the art models?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1708.03312",
+        "section": null
+      },
+      "output": [
+        "1708.03312:c0024",
+        "1708.03312:c0027",
+        "1708.03312:c0009",
+        "1708.03312:c0015",
+        "1708.03312:c0008"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1708.03312",
+        "dimension": "model",
+        "query": "what are the state of the art models?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1708.03312:c0024",
+          "1708.03312:c0027",
+          "1708.03312:c0009",
+          "1708.03312:c0015",
+          "1708.03312:c0008"
+        ],
+        "reason": "model: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "retry",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "what are the state of the art models? Which neural model or language model is used?",
+        "method": "hybrid",
+        "top_k": 10,
+        "paper_id": "1708.03312",
+        "section": null
+      },
+      "output": [
+        "1708.03312:c0003",
+        "1708.03312:c0022",
+        "1708.03312:c0013",
+        "1708.03312:c0000",
+        "1708.03312:c0001",
+        "1708.03312:c0017",
+        "1708.03312:c0021",
+        "1708.03312:c0026",
+        "1708.03312:c0009",
+        "1708.03312:c0024"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1708.03312",
+        "dimension": "model",
+        "query": "what are the state of the art models?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1708.03312:c0001",
+          "1708.03312:c0017",
+          "1708.03312:c0026",
+          "1708.03312:c0024"
+        ],
+        "reason": "model: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "The character vocabulary can be very large in non-alphabetic languages such as Chinese and Japanese, which makes neural network models huge to process such languages."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1708.03312:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "The state of the art models [E1]",
+        "fallback": true,
+        "citation_mode": "Extractive answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1708.03312",
+      "dimension": "model",
+      "found": true
+    }
+  ],
+  "retry_count": 1,
+  "elapsed_seconds": 2.63,
+  "verification_enabled": true,
+  "trace_id": "043b87fbf27c",
+  "timestamp_utc": "2026-12-20T15:53:42.483295+00:00"
+}

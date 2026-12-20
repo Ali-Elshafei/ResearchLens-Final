@@ -1,0 +1,287 @@
+{
+  "answer": "pre-trained language models [E1]",
+  "answer_body": "pre-trained language models",
+  "answer_type": "Generated answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "2004.02105:c0028",
+      "paper_id": "2004.02105",
+      "paper_title": "Unsupervised Domain Clusters in Pretrained Language Models",
+      "section": "Domain Data Selection with Pretrained Language Models",
+      "paragraph_ids": [
+        "2004.02105:s11:p1"
+      ],
+      "paragraph_texts": {
+        "2004.02105:s11:p0": "As shown in the previous section, using the right data is critical for achieving good performance on an in-domain test set, and more data is not necessarily better. However, in real-world scenarios, the availability of data labeled by domain is limited, e.g. when working with large scale, web-crawled data. In this section we focus on a data-selection scenario where only a very small number of in-domain sentences are used to select data from a larger unlabeled parallel corpus. An established method for data selection was proposed by BIBREF4, which was also used in training the winning systems in WMT 2019 BIBREF39, BIBREF40. This method compares the cross-entropy, according to domain-specific and non-domain-specific language models, for each candidate sentence for selection. The sentences are then ranked by the cross-entropy difference, and only the top sentences are selected for training.",
+        "2004.02105:s11:p1": "While the method by BIBREF4 is tried-and-true, it is based on simple n-gram language models which cannot generalize beyond the n-grams that are seen in the in-domain set. In addition, it is restricted to the in-domain and general-domain datasets it is trained on, which are usually small. On the contrary, pre-trained language models are trained on massive amounts of text, and, as we showed through unsupervised clustering, learn representations with domain-relevant information. In the following sections, we investigate whether this property of pretrained language models makes them useful for domain data selection."
+      },
+      "page_number": null,
+      "token_count": 146,
+      "text": "On the contrary, pre-trained language models are trained on massive amounts of text, and, as we showed through unsupervised clustering, learn representations with domain-relevant information.",
+      "score": 0.03252247488101534,
+      "dense_score": 0.5462236404418945,
+      "bm25_score": 4.769078990594529,
+      "method": "hybrid",
+      "quotes": [
+        "On the contrary, pre-trained language models are trained on massive amounts of text, and, as we showed through unsupervised clustering, learn representations with domain-relevant information."
+      ]
+    }
+  },
+  "raw_answer": "pre-trained language models [E1]",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Generated answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "2004.02105:c0028",
+      "paper_id": "2004.02105",
+      "paper_title": "Unsupervised Domain Clusters in Pretrained Language Models",
+      "section": "Domain Data Selection with Pretrained Language Models",
+      "paragraph_ids": [
+        "2004.02105:s11:p0",
+        "2004.02105:s11:p1"
+      ],
+      "paragraph_texts": {
+        "2004.02105:s11:p0": "As shown in the previous section, using the right data is critical for achieving good performance on an in-domain test set, and more data is not necessarily better. However, in real-world scenarios, the availability of data labeled by domain is limited, e.g. when working with large scale, web-crawled data. In this section we focus on a data-selection scenario where only a very small number of in-domain sentences are used to select data from a larger unlabeled parallel corpus. An established method for data selection was proposed by BIBREF4, which was also used in training the winning systems in WMT 2019 BIBREF39, BIBREF40. This method compares the cross-entropy, according to domain-specific and non-domain-specific language models, for each candidate sentence for selection. The sentences are then ranked by the cross-entropy difference, and only the top sentences are selected for training.",
+        "2004.02105:s11:p1": "While the method by BIBREF4 is tried-and-true, it is based on simple n-gram language models which cannot generalize beyond the n-grams that are seen in the in-domain set. In addition, it is restricted to the in-domain and general-domain datasets it is trained on, which are usually small. On the contrary, pre-trained language models are trained on massive amounts of text, and, as we showed through unsupervised clustering, learn representations with domain-relevant information. In the following sections, we investigate whether this property of pretrained language models makes them useful for domain data selection."
+      },
+      "page_number": null,
+      "token_count": 146,
+      "text": ", and only the top sentences are selected for training.\n\nWhile the method by BIBREF4 is tried-and-true, it is based on simple n-gram language models which cannot generalize beyond the n-grams that are seen in the in-domain set. In addition, it is restricted to the in-domain and general-domain datasets it is trained on, which are usually small. On the contrary, pre-trained language models are trained on massive amounts of text, and, as we showed through unsupervised clustering, learn representations with domain-relevant information. In the following sections, we investigate whether this property of pretrained language models makes them useful for domain data selection.",
+      "score": 0.03252247488101534,
+      "dense_score": 0.5462236404418945,
+      "bm25_score": 4.769078990594529,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.02105:c0013",
+      "paper_id": "2004.02105",
+      "paper_title": "Unsupervised Domain Clusters in Pretrained Language Models",
+      "section": "Emerging Domain Clusters in Pretrained Language Models ::: Results and Discussion",
+      "paragraph_ids": [
+        "2004.02105:s6:p0",
+        "2004.02105:s6:p1"
+      ],
+      "paragraph_texts": {
+        "2004.02105:s6:p0": "As can be seen in Table TABREF7, pre-trained language models are indeed highly capable of generating sentence representations that cluster by domains, resulting in up to 87.66%, 89.04% and 89.94% accuracy when using k=5, k=10 and k=15 clusters, respectively, across 10,000 sentences in 5 domains. We find these scores remarkably high given our straight-forward average-pooling strategy and that no domain-supervision was involved in the process of learning the pre-trained representations. Figure FIGREF15 also demonstrates the quality of the obtained clusters in 2D using the BERT-base model, where the ellipses describe the mean and variance parameters learned for each cluster by the GMM with $k=5$.",
+        "2004.02105:s6:p1": "We note that some classes of models did better than others: while all vector-based models did far better than the random and LDA baselines, the MLM-based models dominated in all cases over word2vec and the auto-regressive models. This may be explained by the fact that the MLM-based models use the entire sentence context when generating the representations for each token, while the auto-regressive models only use the past context, and word2vec uses a limited window context. Using PCA improved performance in most cases and especially for the auto-regressive models, although the results for the MLMs remain high in both cases – suggesting that these models encode the information very differently."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "As can be seen in Table TABREF7, pre-trained language models are indeed highly capable of generating sentence representations that cluster by domains, resulting in up to 87.66%, 89.04% and 89.94% accuracy when using k=5, k=10 and k=15 clusters, respectively, across 10,000 sentences in 5 domains. We find these scores remarkably high given our straight-forward average-pooling strategy and that no domain-supervision was involved in the process of learning the pre-trained representations. Figure FIGREF15 also demonstrates the quality of the obtained clusters in 2D using the BERT-base model, where the ellipses describe the mean and variance parameters learned for each cluster by the GMM with $k=5$.\n\nWe note that some classes of models did better than others: while all vector-based models did far better than the random and LDA baselines, the MLM-based models dominated in all cases over word2vec and the auto-regressive models. This may be explained by the fact that the",
+      "score": 0.030886196246139225,
+      "dense_score": 0.5946973562240601,
+      "bm25_score": 2.9320693556063677,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.02105:c0019",
+      "paper_id": "2004.02105",
+      "paper_title": "Unsupervised Domain Clusters in Pretrained Language Models",
+      "section": "Neural Machine Translation in a Multi-Domain Scenario",
+      "paragraph_ids": [
+        "2004.02105:s8:p0"
+      ],
+      "paragraph_texts": {
+        "2004.02105:s8:p0": "As we showed that pre-trained language models are indeed very useful in clustering sentence representations by domains in an unsupervised manner, we now seek to harness this property for a down-stream task – domain data selection for machine translation. Domain data selection is the task of selecting examples from a large corpus which are as close as possible to the domain of interest, given a smaller set of in-domain examples. The selected examples can be used to either (1) train a domain-specific model from scratch BIBREF5, (2) fine-tune a pre-trained general-domain model BIBREF26, BIBREF7, or (3) prioritize data for annotation as in an Active-Learning framework, if only monolingual data is available BIBREF27. To demonstrate the need for domain data selection and set the stage for our data selection experiments, we perform preliminary experiments with NMT in a multi-domain scenario."
+      },
+      "page_number": null,
+      "token_count": 198,
+      "text": "As we showed that pre-trained language models are indeed very useful in clustering sentence representations by domains in an unsupervised manner, we now seek to harness this property for a down-stream task – domain data selection for machine translation. Domain data selection is the task of selecting examples from a large corpus which are as close as possible to the domain of interest, given a smaller set of in-domain examples. The selected examples can be used to either (1) train a domain-specific model from scratch BIBREF5, (2) fine-tune a pre-trained general-domain model BIBREF26, BIBREF7, or (3) prioritize data for annotation as in an Active-Learning framework, if only monolingual data is available BIBREF27. To demonstrate the need for domain data selection and set the stage for our data selection experiments, we perform preliminary experiments with NMT in a multi-domain scenario.",
+      "score": 0.030834914611005692,
+      "dense_score": 0.4945317506790161,
+      "bm25_score": 4.714524793709037,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.02105:c0048",
+      "paper_id": "2004.02105",
+      "paper_title": "Unsupervised Domain Clusters in Pretrained Language Models",
+      "section": "Appendix ::: Additional Visualizations",
+      "paragraph_ids": [
+        "2004.02105:s24:p0"
+      ],
+      "paragraph_texts": {
+        "2004.02105:s24:p0": "Figure FIGREF46 shows visualizations of the multi-domain dataset from additional pre-trained masked language models (BERT large and RoBERTa), and Figure FIGREF47 shows the same visualization for autoregressive models (XLNet and GPT2)."
+      },
+      "page_number": null,
+      "token_count": 57,
+      "text": "Figure FIGREF46 shows visualizations of the multi-domain dataset from additional pre-trained masked language models (BERT large and RoBERTa), and Figure FIGREF47 shows the same visualization for autoregressive models (XLNet and GPT2).",
+      "score": 0.030536130536130537,
+      "dense_score": 0.49913838505744934,
+      "bm25_score": 3.6814314052201467,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.02105:c0037",
+      "paper_id": "2004.02105",
+      "paper_title": "Unsupervised Domain Clusters in Pretrained Language Models",
+      "section": "Related Work",
+      "paragraph_ids": [
+        "2004.02105:s16:p4",
+        "2004.02105:s16:p5",
+        "2004.02105:s16:p6"
+      ],
+      "paragraph_texts": {
+        "2004.02105:s16:p4": "Other related works on domain adaptation include BIBREF30 that adapts multi-domain NMT models with domain-aware feature embeddings, which are learned via an auxiliary language modeling task. BIBREF54 proposed neural-network based classifiers for data selection in SMT. For more related work on data selection and domain adaptation in the context of MT, see the surveys by BIBREF55 for SMT and more recently BIBREF56 for NMT.",
+        "2004.02105:s16:p5": "Unrelated to MT, BIBREF57 used BERT to select data for tasks from the GLUE benchmark BIBREF12. However, they assumed supervision for all the different tasks/domains, while we propose an unsupervised method requiring only a small set of in-domain data. Also in the context of pretrained language models, BIBREF58 show the importance of additional pretraining with in-domain data to improve the down-stream task-specific performance.",
+        "2004.02105:s16:p6": "While previous work made important contributions to domain data selection, our work is the first to explore massive pretrained language models for both unsupervised domain clustering and for data selection in NMT."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "multi-domain NMT models with domain-aware feature embeddings, which are learned via an auxiliary language modeling task. BIBREF54 proposed neural-network based classifiers for data selection in SMT. For more related work on data selection and domain adaptation in the context of MT, see the surveys by BIBREF55 for SMT and more recently BIBREF56 for NMT.\n\nUnrelated to MT, BIBREF57 used BERT to select data for tasks from the GLUE benchmark BIBREF12. However, they assumed supervision for all the different tasks/domains, while we propose an unsupervised method requiring only a small set of in-domain data. Also in the context of pretrained language models, BIBREF58 show the importance of additional pretraining with in-domain data to improve the down-stream task-specific performance.\n\nWhile previous work made important contributions to domain data selection, our work is the first to explore massive pretrained language models for both unsupervised domain clustering and for data selection in NM",
+      "score": 0.029850746268656716,
+      "dense_score": 0.4976065158843994,
+      "bm25_score": 3.0550513721556976,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "Which pre-trained language models are used?",
+    "jobs": [
+      {
+        "paper_id": "2004.02105",
+        "dimension": "model",
+        "query": "Which pre-trained language models are used?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Which pre-trained language models are used?",
+      "output": {
+        "task": "qa",
+        "question": "Which pre-trained language models are used?",
+        "jobs": [
+          {
+            "paper_id": "2004.02105",
+            "dimension": "model",
+            "query": "Which pre-trained language models are used?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "Which pre-trained language models are used?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "2004.02105",
+        "section": null
+      },
+      "output": [
+        "2004.02105:c0028",
+        "2004.02105:c0013",
+        "2004.02105:c0019",
+        "2004.02105:c0048",
+        "2004.02105:c0037"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2004.02105",
+        "dimension": "model",
+        "query": "Which pre-trained language models are used?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "model: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "On the contrary, pre-trained language models are trained on massive amounts of text, and, as we showed through unsupervised clustering, learn representations with domain-relevant information."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "2004.02105:c0028"
+        ]
+      },
+      "output": {
+        "raw_answer": "pre-trained language models [E1]",
+        "fallback": false,
+        "citation_mode": "Generated answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "2004.02105",
+      "dimension": "model",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 1.828,
+  "verification_enabled": true,
+  "trace_id": "ca01c2b825ca",
+  "timestamp_utc": "2026-12-20T15:53:55.306564+00:00"
+}

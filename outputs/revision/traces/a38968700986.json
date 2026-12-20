@@ -1,0 +1,427 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "answer_body": "unanswerable",
+  "answer_type": "Abstention",
+  "sources": {},
+  "raw_answer": "",
+  "generation_error": null,
+  "generation_attempted": false,
+  "abstained": true,
+  "citation_mode": "Abstention",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "1708.01065:c0005",
+      "paper_id": "1708.01065",
+      "paper_title": "Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1708.01065:s1:p4",
+        "1708.01065:s1:p5"
+      ],
+      "paragraph_texts": {
+        "1708.01065:s1:p4": "There is a lack of high-quality dataset suitable for RA-MDS. Existing datasets from DUC and TAC are not appropriate. Therefore, we introduce a new dataset for RA-MDS. We employed some experts to conduct the tasks of data collection, aspect annotation, and summary writing as well as scrutinizing. To our best knowledge, this is the first dataset for RA-MDS.",
+        "1708.01065:s1:p5": "Our contributions are as follows: (1) We investigate the RA-MDS problem and introduce a new dataset for the problem of RA-MDS. To our best knowledge, it is the first dataset for RA-MDS. (2) To tackle the RA-MDS, we extend a VAEs-based MDS framework by jointly considering news documents and reader comments. (3) Experimental results show that reader comments can improve the summarization performance, which also demonstrates the usefulness of the dataset."
+      },
+      "page_number": null,
+      "token_count": 176,
+      "text": "s from DUC and TAC are not appropriate. Therefore, we introduce a new dataset for RA-MDS. We employed some experts to conduct the tasks of data collection, aspect annotation, and summary writing as well as scrutinizing. To our best knowledge, this is the first dataset for RA-MDS.\n\nOur contributions are as follows: (1) We investigate the RA-MDS problem and introduce a new dataset for the problem of RA-MDS. To our best knowledge, it is the first dataset for RA-MDS. (2) To tackle the RA-MDS, we extend a VAEs-based MDS framework by jointly considering news documents and reader comments. (3) Experimental results show that reader comments can improve the summarization performance, which also demonstrates the usefulness of the dataset.",
+      "score": 0.030834914611005692,
+      "dense_score": 0.31069236993789673,
+      "bm25_score": 1.8825656261983048,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1708.01065:c0000",
+      "paper_id": "1708.01065",
+      "paper_title": "Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1708.01065:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1708.01065:s0:p0": "We investigate the problem of reader-aware multi-document summarization (RA-MDS) and introduce a new dataset for this problem. To tackle RA-MDS, we extend a variational auto-encodes (VAEs) based MDS framework by jointly considering news documents and reader comments. To conduct evaluation for summarization performance, we prepare a new dataset. We describe the methods for data collection, aspect annotation, and summary writing as well as scrutinizing by experts. Experimental results show that reader comments can improve the summarization performance, which also demonstrates the usefulness of the proposed dataset. The annotated dataset for RA-MDS is available online."
+      },
+      "page_number": null,
+      "token_count": 146,
+      "text": "We investigate the problem of reader-aware multi-document summarization (RA-MDS) and introduce a new dataset for this problem. To tackle RA-MDS, we extend a variational auto-encodes (VAEs) based MDS framework by jointly considering news documents and reader comments. To conduct evaluation for summarization performance, we prepare a new dataset. We describe the methods for data collection, aspect annotation, and summary writing as well as scrutinizing by experts. Experimental results show that reader comments can improve the summarization performance, which also demonstrates the usefulness of the proposed dataset. The annotated dataset for RA-MDS is available online.",
+      "score": 0.03055037313432836,
+      "dense_score": 0.29737675189971924,
+      "bm25_score": 2.0882255696702465,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1708.01065:c0030",
+      "paper_id": "1708.01065",
+      "paper_title": "Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset",
+      "section": "Conclusions",
+      "paragraph_ids": [
+        "1708.01065:s15:p0"
+      ],
+      "paragraph_texts": {
+        "1708.01065:s15:p0": "We investigate the problem of reader-aware multi-document summarization (RA-MDS) and introduce a new dataset. To tackle the RA-MDS, we extend a variational auto-encodes (VAEs) based MDS framework by jointly considering news documents and reader comments. The methods for data collection, aspect annotation, and summary writing and scrutinizing by experts are described. Experimental results show that reader comments can improve the summarization performance, which demonstrate the usefulness of the proposed dataset."
+      },
+      "page_number": null,
+      "token_count": 110,
+      "text": "We investigate the problem of reader-aware multi-document summarization (RA-MDS) and introduce a new dataset. To tackle the RA-MDS, we extend a variational auto-encodes (VAEs) based MDS framework by jointly considering news documents and reader comments. The methods for data collection, aspect annotation, and summary writing and scrutinizing by experts are described. Experimental results show that reader comments can improve the summarization performance, which demonstrate the usefulness of the proposed dataset.",
+      "score": 0.030330882352941176,
+      "dense_score": 0.2706741690635681,
+      "bm25_score": 2.3443308217657672,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1708.01065:c0008",
+      "paper_id": "1708.01065",
+      "paper_title": "Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset",
+      "section": "Reader-Aware Salience Estimation",
+      "paragraph_ids": [
+        "1708.01065:s3:p0",
+        "1708.01065:s3:p1",
+        "1708.01065:s3:p2",
+        "1708.01065:s3:p3",
+        "1708.01065:s3:p4",
+        "1708.01065:s3:p5"
+      ],
+      "paragraph_texts": {
+        "1708.01065:s3:p0": "Variational Autoencoders (VAEs) BIBREF10 , BIBREF11 is a generative model based on neural networks which can be used to conduct latent semantic modeling. BIBREF6 employ VAEs to map the news sentences into a latent semantic space, which is helpful in improving the MDS performance. Similarly, we also employ VAEs to conduct the semantic modeling for news sentences and comment sentences. Assume that both the prior and posterior of the latent variables are Gaussian, i.e., INLINEFORM0 and INLINEFORM1 , where INLINEFORM2 and INLINEFORM3 denote the variational mean and standard deviation respectively, which can be calculated with a multilayer perceptron (MLP). VAEs can be divided into two phases, namely, encoding (inference), and decoding (generation). All the operations are depicted as follows: DISPLAYFORM0",
+        "1708.01065:s3:p1": "Based on the reparameterization trick in Equation EQREF9 , we can get the analytical representation of the variational lower bound INLINEFORM0 : DISPLAYFORM0",
+        "1708.01065:s3:p2": "where INLINEFORM0 denotes a general sentence, and it can be a news sentence INLINEFORM1 or a comment sentnece INLINEFORM2 .",
+        "1708.01065:s3:p3": "By feeding both the news documents and the reader comments into VAEs, we equip the model a ability of capturing the information from them jointly. However, there is a large amount of noisy information hidden in the comments. Hence we design a weighted combination mechanism for fusing news and comments in the VAEs. Precisely, we split the variational lower bound INLINEFORM0 into two parts and fuse them using the comment weight INLINEFORM1 : DISPLAYFORM0",
+        "1708.01065:s3:p4": "The calculation of INLINEFORM0 will be discussed later.",
+        "1708.01065:s3:p5": "The news sentence salience estimation is conducted by an unsupervised data reconstruction framework. Assume that INLINEFORM0 are INLINEFORM1 latent aspect vectors used for reconstructing all the latent semantic vectors INLINEFORM2 . Thereafter, the variational-decoding progress of VAEs can map the latent aspect vector INLINEFORM3 to INLINEFORM4 , and then produce INLINEFORM5 new aspect term vectors INLINEFORM6 : DISPLAYFORM0"
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "as follows: DISPLAYFORM0\n\nBased on the reparameterization trick in Equation EQREF9 , we can get the analytical representation of the variational lower bound INLINEFORM0 : DISPLAYFORM0\n\nwhere INLINEFORM0 denotes a general sentence, and it can be a news sentence INLINEFORM1 or a comment sentnece INLINEFORM2 .\n\nBy feeding both the news documents and the reader comments into VAEs, we equip the model a ability of capturing the information from them jointly. However, there is a large amount of noisy information hidden in the comments. Hence we design a weighted combination mechanism for fusing news and comments in the VAEs. Precisely, we split the variational lower bound INLINEFORM0 into two parts and fuse them using the comment weight INLINEFORM1 : DISPLAYFORM0\n\nThe calculation of INLINEFORM0 will be discussed later.\n\nThe news sentence salience estimation is conducted by an unsupervised data reconstruction framework. Assume that INLINEFORM0 are INLINEFORM1 latent aspect vectors used for reconstructing all the latent semantic vectors INLINEFORM2 .",
+      "score": 0.030303030303030304,
+      "dense_score": 0.2807418406009674,
+      "bm25_score": 2.167900120323921,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1708.01065:c0002",
+      "paper_id": "1708.01065",
+      "paper_title": "Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1708.01065:s1:p1",
+        "1708.01065:s1:p2"
+      ],
+      "paragraph_texts": {
+        "1708.01065:s1:p1": "With the development of social media and mobile equipments, more and more user generated content is available. Figure FIGREF2 is a snapshot of reader comments under the news report “The most important announcements from Google's big developers' conference”. The content of the original news report talks about some new products based on AI techniques. The news report generally conveys an enthusiastic tone. However, while some readers share similar enthusiasms, some others express their worries about new products and technologies and these comments can also reflect their interests which may not be very salient in the original news reports. Unfortunately, existing MDS approaches cannot handle this issue. We investigate this problem known as reader-aware multi-document summarization (RA-MDS). Under the RA-MDS setting, one should jointly consider news documents and reader comments when generating the summaries.",
+        "1708.01065:s1:p2": "One challenge of the RA-MDS problem is how to conduct salience estimation by jointly considering the focus of news reports and the reader interests revealed by comments. Meanwhile, the model should be insensitive to the availability of diverse aspects of reader comments. Another challenge is that reader comments are very noisy, not fully grammatical and often expressed in informal expressions. Some previous works explore the effect of comments or social contexts in single document summarization such as blog summarization BIBREF7 , BIBREF8 . However, the problem setting of RA-MDS is more challenging because the considered comments are about an event which is described by multiple documents spanning a time period. Another challenge is that reader comments are very diverse and noisy. Recently, BIBREF9 employed a sparse coding based framework for RA-MDS jointly considering news documents and reader comments via an unsupervised data reconstruction strategy. However, they only used the bag-of-words method to represent texts, which cannot capture the complex relationship between documents and comments."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "new products based on AI techniques. The news report generally conveys an enthusiastic tone. However, while some readers share similar enthusiasms, some others express their worries about new products and technologies and these comments can also reflect their interests which may not be very salient in the original news reports. Unfortunately, existing MDS approaches cannot handle this issue. We investigate this problem known as reader-aware multi-document summarization (RA-MDS). Under the RA-MDS setting, one should jointly consider news documents and reader comments when generating the summaries.\n\nOne challenge of the RA-MDS problem is how to conduct salience estimation by jointly considering the focus of news reports and the reader interests revealed by comments. Meanwhile, the model should be insensitive to the availability of diverse aspects of reader comments. Another challenge is that reader comments are very noisy, not fully grammatical and often expressed in informal expressions. Some previous works explore the effect of comments or social contexts in single document summarization such as blog summarization BIBREF7 , BIBREF8 . However",
+      "score": 0.02964254577157803,
+      "dense_score": 0.24688485264778137,
+      "bm25_score": 2.4921466799063205,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1708.01065:c0029",
+      "paper_id": "1708.01065",
+      "paper_title": "Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset",
+      "section": "Case Study",
+      "paragraph_ids": [
+        "1708.01065:s14:p0"
+      ],
+      "paragraph_texts": {
+        "1708.01065:s14:p0": "Based on the news and comments of the topic “Sony Virtual Reality PS4”, we generate two summaries with our model considering comments (RAVAESum) and ignoring comments (RAVAESum-noC) respectively. The summaries and ROUGE evaluation are given in Table TABREF45 . All the ROUGE values of our model considering comments are better than those ignoring comments with large gaps. The sentences in italic bold of the two summaries are different. By reviewing the comments of this topic, we find that many readers talked about “Oculus”, the other product with virtual reality techniques. This issue is well identified by our model and select the sentence “Mr. Yoshida said that Sony was inspired and encouraged to do its own virtual reality project after the enthusiastic response to the efforts of Oculus VR and Valve, another game company working on the technology.”."
+      },
+      "page_number": null,
+      "token_count": 181,
+      "text": "Based on the news and comments of the topic “Sony Virtual Reality PS4”, we generate two summaries with our model considering comments (RAVAESum) and ignoring comments (RAVAESum-noC) respectively. The summaries and ROUGE evaluation are given in Table TABREF45 . All the ROUGE values of our model considering comments are better than those ignoring comments with large gaps. The sentences in italic bold of the two summaries are different. By reviewing the comments of this topic, we find that many readers talked about “Oculus”, the other product with virtual reality techniques. This issue is well identified by our model and select the sentence “Mr. Yoshida said that Sony was inspired and encouraged to do its own virtual reality project after the enthusiastic response to the efforts of Oculus VR and Valve, another game company working on the technology.”.",
+      "score": 0.02815814850530376,
+      "dense_score": 0.2029930055141449,
+      "bm25_score": 2.7873675258339676,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1708.01065:c0009",
+      "paper_id": "1708.01065",
+      "paper_title": "Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset",
+      "section": "Reader-Aware Salience Estimation",
+      "paragraph_ids": [
+        "1708.01065:s3:p5",
+        "1708.01065:s3:p6"
+      ],
+      "paragraph_texts": {
+        "1708.01065:s3:p5": "The news sentence salience estimation is conducted by an unsupervised data reconstruction framework. Assume that INLINEFORM0 are INLINEFORM1 latent aspect vectors used for reconstructing all the latent semantic vectors INLINEFORM2 . Thereafter, the variational-decoding progress of VAEs can map the latent aspect vector INLINEFORM3 to INLINEFORM4 , and then produce INLINEFORM5 new aspect term vectors INLINEFORM6 : DISPLAYFORM0",
+        "1708.01065:s3:p6": "VAESum BIBREF6 employs an alignment mechanism BIBREF12 , BIBREF13 to recall the lost detailed information from the input sentence. Inspired this idea, we design a jointly weighted alignment mechanism by considering the news sentence and the comment sentence simultaneously. For each decoder hidden state INLINEFORM0 , we align it with each news encoder hidden state INLINEFORM1 by an alignment vector INLINEFORM2 . We also align it with each comments encoder hidden state INLINEFORM3 by an alignment vector INLINEFORM4 . In order to filter the noisy information from the comments, we again employ the comment weight INLINEFORM5 to adjust the alignment vector of comments: DISPLAYFORM0"
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "conducted by an unsupervised data reconstruction framework. Assume that INLINEFORM0 are INLINEFORM1 latent aspect vectors used for reconstructing all the latent semantic vectors INLINEFORM2 . Thereafter, the variational-decoding progress of VAEs can map the latent aspect vector INLINEFORM3 to INLINEFORM4 , and then produce INLINEFORM5 new aspect term vectors INLINEFORM6 : DISPLAYFORM0\n\nVAESum BIBREF6 employs an alignment mechanism BIBREF12 , BIBREF13 to recall the lost detailed information from the input sentence. Inspired this idea, we design a jointly weighted alignment mechanism by considering the news sentence and the comment sentence simultaneously. For each decoder hidden state INLINEFORM0 , we align it with each news encoder hidden state INLINEFORM1 by an alignment vector INLINEFORM2 . We also align it with each comments encoder hidden state INLINEFORM3 by an alignment vector INLINEFORM4 . In order to filter the noisy information from the comments, we again employ the comment weight INLINEFORM5 to adjust the alignment vector of comments:",
+      "score": 0.02804284323271665,
+      "dense_score": 0.22418467700481415,
+      "bm25_score": 2.215426036127334,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1708.01065:c0011",
+      "paper_id": "1708.01065",
+      "paper_title": "Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset",
+      "section": "Reader-Aware Salience Estimation",
+      "paragraph_ids": [
+        "1708.01065:s3:p9",
+        "1708.01065:s3:p10",
+        "1708.01065:s3:p11",
+        "1708.01065:s3:p12",
+        "1708.01065:s3:p13"
+      ],
+      "paragraph_texts": {
+        "1708.01065:s3:p9": "INLINEFORM0 , INLINEFORM1 , and INLINEFORM2 can be used to reconstruct the space to which they belong respectively. In order to capture the information from comments, we design a joint reconstruction approach here. Let INLINEFORM3 be the reconstruction coefficient matrix for news sentences, and INLINEFORM4 be the reconstruction coefficient matrix for comment sentences. The optimization objective contains three reconstruction terms, jointly considering the latent semantic reconstruction and the term vector space reconstruction for news and comments respectively: DISPLAYFORM0",
+        "1708.01065:s3:p10": "This objective is integrated with the variational lower bound of VAEs INLINEFORM0 and optimized in a multi-task learning fashion. Then the new optimization objective is: DISPLAYFORM0",
+        "1708.01065:s3:p11": "where INLINEFORM0 is a set of all the parameters related to this task. We define the magnitude of each row of INLINEFORM1 as the salience scores for the corresponding news sentences.",
+        "1708.01065:s3:p12": "We should note that the most important variable in our framework is the comment weight vector INLINEFORM0 , which appears in all the three components of our framework. The basic idea for calculating INLINEFORM1 is that if the comment sentence is more similar to the news content, then it contains less noisy information. For all the news sentences INLINEFORM2 and all the comment sentences INLINEFORM3 , calculate the relation matrix INLINEFORM4 by: DISPLAYFORM0",
+        "1708.01065:s3:p13": "Then we add an average pooling layer to get the coefficient value for each comment sentence: DISPLAYFORM0"
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "the reconstruction coefficient matrix for comment sentences. The optimization objective contains three reconstruction terms, jointly considering the latent semantic reconstruction and the term vector space reconstruction for news and comments respectively: DISPLAYFORM0\n\nThis objective is integrated with the variational lower bound of VAEs INLINEFORM0 and optimized in a multi-task learning fashion. Then the new optimization objective is: DISPLAYFORM0\n\nwhere INLINEFORM0 is a set of all the parameters related to this task. We define the magnitude of each row of INLINEFORM1 as the salience scores for the corresponding news sentences.\n\nWe should note that the most important variable in our framework is the comment weight vector INLINEFORM0 , which appears in all the three components of our framework. The basic idea for calculating INLINEFORM1 is that if the comment sentence is more similar to the news content, then it contains less noisy information. For all the news sentences INLINEFORM2 and all the comment sentences INLINEFORM3 , calculate the relation matrix INLINEFORM4 by: DISPLAYFORM0\n\nThen we add an average pooling layer to get the coefficient value for each comment sentence",
+      "score": 0.027108970929195647,
+      "dense_score": 0.17022374272346497,
+      "bm25_score": 2.41780126318893,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1708.01065:c0004",
+      "paper_id": "1708.01065",
+      "paper_title": "Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1708.01065:s1:p3",
+        "1708.01065:s1:p4"
+      ],
+      "paragraph_texts": {
+        "1708.01065:s1:p3": "Recently, BIBREF6 proposed a sentence salience estimation framework known as VAESum based on a neural generative model called Variational Auto-Encoders (VAEs) BIBREF10 , BIBREF11 . During our investigation, we find that the Gaussian based VAEs have a strong ability to capture the salience information and filter the noise from texts. Intuitively, if we feed both the news sentences and the comment sentences into the VAEs, commonly existed latent aspect information from both of them will be enhanced and become salient. Inspired by this consideration, to address the sentence salience estimation problem for RA-MDS by jointly considering news documents and reader comments, we extend the VAESum framework by training the news sentence latent model and the comment sentence latent model simultaneously by sharing the neural parameters. After estimating the sentence salience, we employ a phrase based compressive unified optimization framework to generate a final summary.",
+        "1708.01065:s1:p4": "There is a lack of high-quality dataset suitable for RA-MDS. Existing datasets from DUC and TAC are not appropriate. Therefore, we introduce a new dataset for RA-MDS. We employed some experts to conduct the tasks of data collection, aspect annotation, and summary writing as well as scrutinizing. To our best knowledge, this is the first dataset for RA-MDS."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Es) BIBREF10 , BIBREF11 . During our investigation, we find that the Gaussian based VAEs have a strong ability to capture the salience information and filter the noise from texts. Intuitively, if we feed both the news sentences and the comment sentences into the VAEs, commonly existed latent aspect information from both of them will be enhanced and become salient. Inspired by this consideration, to address the sentence salience estimation problem for RA-MDS by jointly considering news documents and reader comments, we extend the VAESum framework by training the news sentence latent model and the comment sentence latent model simultaneously by sharing the neural parameters. After estimating the sentence salience, we employ a phrase based compressive unified optimization framework to generate a final summary.\n\nThere is a lack of high-quality dataset suitable for RA-MDS. Existing datasets from DUC and TAC are not appropriate. Therefore, we introduce a new dataset for RA-MDS. We employed some experts to conduct the tasks of data collection, aspect annotation",
+      "score": 0.026397515527950312,
+      "dense_score": 0.20671123266220093,
+      "bm25_score": 1.594642206243841,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1708.01065:c0019",
+      "paper_id": "1708.01065",
+      "paper_title": "Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset",
+      "section": "Data Collection",
+      "paragraph_ids": [
+        "1708.01065:s7:p2",
+        "1708.01065:s7:p3"
+      ],
+      "paragraph_texts": {
+        "1708.01065:s7:p2": "Each topic is assigned to 4 experts, who are major in journalism, to conduct the summary writing. The task of summary writing is divided into two phases, namely, aspect facet identification, and summary generation. For the aspect facet identification, the experts read and digested all the news documents and reader comments under the topic. Then for each aspect, the experts extracted the related facets from the news document. The summaries were generated based on the annotated aspect facets. When selecting facets, one consideration is those facets that are popular in both news documents and reader comments have higher priority. Next, the facets that are popular in news documents have the next priority. The generated summary should cover as many aspects as possible, and should be well-organized using complete sentences with a length restriction of 100 words.",
+        "1708.01065:s7:p3": "After finishing the summary writing procedure, we employed another expert for scrutinizing the summaries. Each summary is checked from five linguistic quality perspectives: grammaticality, non-redundancy, referential clarity, focus, and coherence. Finally, all the model summaries are stored in XML files."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "journalism, to conduct the summary writing. The task of summary writing is divided into two phases, namely, aspect facet identification, and summary generation. For the aspect facet identification, the experts read and digested all the news documents and reader comments under the topic. Then for each aspect, the experts extracted the related facets from the news document. The summaries were generated based on the annotated aspect facets. When selecting facets, one consideration is those facets that are popular in both news documents and reader comments have higher priority. Next, the facets that are popular in news documents have the next priority. The generated summary should cover as many aspects as possible, and should be well-organized using complete sentences with a length restriction of 100 words.\n\nAfter finishing the summary writing procedure, we employed another expert for scrutinizing the summaries. Each summary is checked from five linguistic quality perspectives: grammaticality, non-redundancy, referential clarity, focus, and coherence. Finally, all the model summaries are stored in XML files",
+      "score": 0.01639344262295082,
+      "dense_score": 0.35192492604255676,
+      "bm25_score": 0.0,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 2,
+  "spans": 0,
+  "stop": "budget exhausted",
+  "plan": {
+    "task": "qa",
+    "question": "how was annotation conducted?",
+    "jobs": [
+      {
+        "paper_id": "1708.01065",
+        "dimension": "question",
+        "query": "how was annotation conducted?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "how was annotation conducted?",
+      "output": {
+        "task": "qa",
+        "question": "how was annotation conducted?",
+        "jobs": [
+          {
+            "paper_id": "1708.01065",
+            "dimension": "question",
+            "query": "how was annotation conducted?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "how was annotation conducted?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1708.01065",
+        "section": null
+      },
+      "output": [
+        "1708.01065:c0005",
+        "1708.01065:c0000",
+        "1708.01065:c0030",
+        "1708.01065:c0008",
+        "1708.01065:c0002"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1708.01065",
+        "dimension": "question",
+        "query": "how was annotation conducted?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1708.01065:c0005",
+          "1708.01065:c0000",
+          "1708.01065:c0030",
+          "1708.01065:c0008",
+          "1708.01065:c0002"
+        ],
+        "reason": "question: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "retry",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "Define how was annotation conducted?",
+        "method": "hybrid",
+        "top_k": 10,
+        "paper_id": "1708.01065",
+        "section": null
+      },
+      "output": [
+        "1708.01065:c0005",
+        "1708.01065:c0000",
+        "1708.01065:c0030",
+        "1708.01065:c0008",
+        "1708.01065:c0002",
+        "1708.01065:c0029",
+        "1708.01065:c0009",
+        "1708.01065:c0011",
+        "1708.01065:c0004",
+        "1708.01065:c0019"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1708.01065",
+        "dimension": "question",
+        "query": "how was annotation conducted?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1708.01065:c0005",
+          "1708.01065:c0000",
+          "1708.01065:c0030",
+          "1708.01065:c0008",
+          "1708.01065:c0002",
+          "1708.01065:c0029",
+          "1708.01065:c0009",
+          "1708.01065:c0011",
+          "1708.01065:c0004",
+          "1708.01065:c0019"
+        ],
+        "reason": "question: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": []
+      },
+      "output": {
+        "raw_answer": "",
+        "fallback": false,
+        "citation_mode": "Abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": false,
+        "cited_ids": [],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1708.01065",
+      "dimension": "question",
+      "found": false
+    }
+  ],
+  "retry_count": 1,
+  "elapsed_seconds": 0.03,
+  "verification_enabled": true,
+  "trace_id": "a38968700986",
+  "timestamp_utc": "2026-12-20T15:52:26.424267+00:00"
+}

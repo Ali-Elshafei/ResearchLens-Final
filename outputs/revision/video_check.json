@@ -1,0 +1,13 @@
+{
+  "file": "demo\\ResearchLens_Demo.webm",
+  "bytes": 5627714,
+  "duration": "00:05:00.00",
+  "full_decode_passed": true,
+  "decode_errors": "",
+  "review_frames": [
+    "outputs\\figures\\demo_frame_qa.png",
+    "outputs\\figures\\demo_frame_comparison.png",
+    "outputs\\figures\\demo_frame_results.png"
+  ],
+  "recording_type": "Condensed walkthrough of real completed Edge interactions, assembled from captured app screenshots; inference waits omitted; silent captions."
+}

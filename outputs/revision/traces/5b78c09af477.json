@@ -1,0 +1,407 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "answer_body": "unanswerable",
+  "answer_type": "Abstention",
+  "sources": {},
+  "raw_answer": "",
+  "generation_error": null,
+  "generation_attempted": false,
+  "abstained": true,
+  "citation_mode": "Abstention",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "2002.04745:c0044",
+      "paper_id": "2002.04745",
+      "paper_title": "On Layer Normalization in the Transformer Architecture",
+      "section": "Optimization for the Transformer ::: Empirical verification of the theory and discussion",
+      "paragraph_ids": [
+        "2002.04745:s16:p0"
+      ],
+      "paragraph_texts": {
+        "2002.04745:s16:p0": "As our theory is derived based on several simplifications of the problem, we conduct experiments to study whether our theoretical insights are consistent with what we observe in real scenarios. The general model and training configuration exactly follow Section 3.2. The experiments are repeated ten times using different random seeds."
+      },
+      "page_number": null,
+      "token_count": 59,
+      "text": "As our theory is derived based on several simplifications of the problem, we conduct experiments to study whether our theoretical insights are consistent with what we observe in real scenarios. The general model and training configuration exactly follow Section 3.2. The experiments are repeated ten times using different random seeds.",
+      "score": 0.03278688524590164,
+      "dense_score": 0.30159205198287964,
+      "bm25_score": 7.255023691913831,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2002.04745:c0051",
+      "paper_id": "2002.04745",
+      "paper_title": "On Layer Normalization in the Transformer Architecture",
+      "section": "Experiments ::: Experiment Settings ::: Machine Translation",
+      "paragraph_ids": [
+        "2002.04745:s22:p0",
+        "2002.04745:s22:p1"
+      ],
+      "paragraph_texts": {
+        "2002.04745:s22:p0": "We conduct our experiments on two widely used tasks: the IWSLT14 German-to-English (De-En) task and the WMT14 English-to-German (En-De) task. For the IWSLT14 De-En task, we use the same model configuration as in Section 3. For the WMT14 En-De task, we use the Transformer base setting. More details can be found in the supplementary material.",
+        "2002.04745:s22:p1": "For training the Pre-LN Transformer, we remove the learning rate warm-up stage. On the IWSLT14 De-En task, we set the initial learning rate to be $5e^{-4}$ and decay the learning rate at the 8-th epoch by 0.1. On the WMT14 En-De task, we run two experiments in which the initial learning rates are set to be $7e^{-4}/1.5e^{-3}$ respectively. Both learning rates are decayed at the 6-th epoch followed by the inverse square root learning rate scheduler."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We conduct our experiments on two widely used tasks: the IWSLT14 German-to-English (De-En) task and the WMT14 English-to-German (En-De) task. For the IWSLT14 De-En task, we use the same model configuration as in Section 3. For the WMT14 En-De task, we use the Transformer base setting. More details can be found in the supplementary material.\n\nFor training the Pre-LN Transformer, we remove the learning rate warm-up stage. On the IWSLT14 De-En task, we set the initial learning rate to be $5e^{-4}$ and decay the learning rate at the 8-th epoch by 0.1. On the WMT14 En-De task, we run two experiments in which the initial learning rates are set to be $7e^{-4}/1.5e^{-3}$ respectively. Both learning rates are decayed at the 6-th epoch followed by the inverse square root",
+      "score": 0.029857397504456328,
+      "dense_score": 0.12547600269317627,
+      "bm25_score": 1.9049168779759122,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2002.04745:c0021",
+      "paper_id": "2002.04745",
+      "paper_title": "On Layer Normalization in the Transformer Architecture",
+      "section": "Optimization for the Transformer ::: The learning rate warm-up stage",
+      "paragraph_ids": [
+        "2002.04745:s8:p1"
+      ],
+      "paragraph_texts": {
+        "2002.04745:s8:p1": "After this warm-up stage, the learning rate will be set by classical learning rate schedulers, such as the linear decay, the inverse square-root decay, or forced decay at particular iterations. We conduct experiments to show that this learning rate warm-up stage is essential for training Post-LN Transformer models."
+      },
+      "page_number": null,
+      "token_count": 61,
+      "text": "stage, the learning rate will be set by classical learning rate schedulers, such as the linear decay, the inverse square-root decay, or forced decay at particular iterations. We conduct experiments to show that this learning rate warm-up stage is essential for training Post-LN Transformer models.",
+      "score": 0.029437229437229435,
+      "dense_score": 0.10381768643856049,
+      "bm25_score": 1.9792114220270867,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2002.04745:c0053",
+      "paper_id": "2002.04745",
+      "paper_title": "On Layer Normalization in the Transformer Architecture",
+      "section": "Experiments ::: Experiment Settings ::: Machine Translation",
+      "paragraph_ids": [
+        "2002.04745:s22:p2"
+      ],
+      "paragraph_texts": {
+        "2002.04745:s22:p2": "We train the Post-LN Transformer using the learning rate warm-up stage as the baseline. In both IWSLT14 De-En task and WMT14 En-De task, we set the number of the warm-up stage to be 4000 following BIBREF0 and then use the inverse square root learning rate scheduler. For all experiments above, we use the Adam optimizer and set the hyper-parameter $\\beta $ to be $(0.9,0.98)$. We set $lr_{max}$ as same as the initial learning rates of the Pre-LN Transformer in each corresponding experiment. Since BIBREF11 suggests that the learning rate warm-up stage can be removed using RAdam, we try this optimizer on the IWSLT14 De-En task. We use linear learning rate decay suggested by BIBREF11 and keep all other hyper-parameters to be the same as in other experiments."
+      },
+      "page_number": null,
+      "token_count": 67,
+      "text": ". Since BIBREF11 suggests that the learning rate warm-up stage can be removed using RAdam, we try this optimizer on the IWSLT14 De-En task. We use linear learning rate decay suggested by BIBREF11 and keep all other hyper-parameters to be the same as in other experiments.",
+      "score": 0.028258706467661692,
+      "dense_score": 0.09119633585214615,
+      "bm25_score": 1.9792114220270867,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2002.04745:c0052",
+      "paper_id": "2002.04745",
+      "paper_title": "On Layer Normalization in the Transformer Architecture",
+      "section": "Experiments ::: Experiment Settings ::: Machine Translation",
+      "paragraph_ids": [
+        "2002.04745:s22:p1",
+        "2002.04745:s22:p2"
+      ],
+      "paragraph_texts": {
+        "2002.04745:s22:p1": "For training the Pre-LN Transformer, we remove the learning rate warm-up stage. On the IWSLT14 De-En task, we set the initial learning rate to be $5e^{-4}$ and decay the learning rate at the 8-th epoch by 0.1. On the WMT14 En-De task, we run two experiments in which the initial learning rates are set to be $7e^{-4}/1.5e^{-3}$ respectively. Both learning rates are decayed at the 6-th epoch followed by the inverse square root learning rate scheduler.",
+        "2002.04745:s22:p2": "We train the Post-LN Transformer using the learning rate warm-up stage as the baseline. In both IWSLT14 De-En task and WMT14 En-De task, we set the number of the warm-up stage to be 4000 following BIBREF0 and then use the inverse square root learning rate scheduler. For all experiments above, we use the Adam optimizer and set the hyper-parameter $\\beta $ to be $(0.9,0.98)$. We set $lr_{max}$ as same as the initial learning rates of the Pre-LN Transformer in each corresponding experiment. Since BIBREF11 suggests that the learning rate warm-up stage can be removed using RAdam, we try this optimizer on the IWSLT14 De-En task. We use linear learning rate decay suggested by BIBREF11 and keep all other hyper-parameters to be the same as in other experiments."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "be $7e^{-4}/1.5e^{-3}$ respectively. Both learning rates are decayed at the 6-th epoch followed by the inverse square root learning rate scheduler.\n\nWe train the Post-LN Transformer using the learning rate warm-up stage as the baseline. In both IWSLT14 De-En task and WMT14 En-De task, we set the number of the warm-up stage to be 4000 following BIBREF0 and then use the inverse square root learning rate scheduler. For all experiments above, we use the Adam optimizer and set the hyper-parameter $\\beta $ to be $(0.9,0.98)$. We set $lr_{max}$ as same as the initial learning rates of the Pre-LN Transformer in each corresponding experiment. Since BIBREF11 suggests that the learning rate warm-up stage can be removed using RAdam, we try this optimizer on the IWSLT14 De-En task. We",
+      "score": 0.02803921568627451,
+      "dense_score": 0.11267443001270294,
+      "bm25_score": 1.27218019497373,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2002.04745:c0057",
+      "paper_id": "2002.04745",
+      "paper_title": "On Layer Normalization in the Transformer Architecture",
+      "section": "Experiments ::: Experiment Results ::: Machine Translation",
+      "paragraph_ids": [
+        "2002.04745:s24:p2"
+      ],
+      "paragraph_texts": {
+        "2002.04745:s24:p2": "Second, the Pre-LN Transformer converges faster than the Post-LN Transformer using the same $\\text{lr}_{max}$. On the IWSLT14 De-En task, the 9-th checkpoint of the Pre-LN Transformer achieves nearly the same performance (validation loss/BLEU score) as 15-th checkpoint of the Post-LN Transformer. Similar observations can be found in the WMT14 En-De task. Third, compared with RAdam, we find that the change of the position of layer normalization “dominates” the change of the optimizer. According to our experiments on the IWSLT14 De-En task, we can see that although RAdam trains the Post-LN Transformer well without the warm-up stage, it has little difference with Adam when training the Pre-LN Transformer."
+      },
+      "page_number": null,
+      "token_count": 145,
+      "text": "-En task, the 9-th checkpoint of the Pre-LN Transformer achieves nearly the same performance (validation loss/BLEU score) as 15-th checkpoint of the Post-LN Transformer. Similar observations can be found in the WMT14 En-De task. Third, compared with RAdam, we find that the change of the position of layer normalization “dominates” the change of the optimizer. According to our experiments on the IWSLT14 De-En task, we can see that although RAdam trains the Post-LN Transformer well without the warm-up stage, it has little difference with Adam when training the Pre-LN Transformer.",
+      "score": 0.02758751902587519,
+      "dense_score": 0.09611471742391586,
+      "bm25_score": 1.525675639251685,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2002.04745:c0022",
+      "paper_id": "2002.04745",
+      "paper_title": "On Layer Normalization in the Transformer Architecture",
+      "section": "Optimization for the Transformer ::: The learning rate warm-up stage ::: Experimental setting",
+      "paragraph_ids": [
+        "2002.04745:s9:p0"
+      ],
+      "paragraph_texts": {
+        "2002.04745:s9:p0": "We conduct experiments on the IWSLT14 German-to-English (De-En) machine translation task. We mainly investigate two aspects: whether the learning rate warm-up stage is essential and whether the final model performance is sensitive to the value of $T_{\\text{warmup}}$. To study the first aspect, we train the model with the Adam optimizer BIBREF20 and the vanilla SGD optimizer BIBREF35 respectively. For both optimziers, we check whether the warm-up stage can be removed. We follow BIBREF0 to set hyper-parameter $\\beta $ to be $(0.9,0.98)$ in Adam. We also test different $\\text{lr}_{max}$ for both optimizers. For Adam, we set $\\text{lr}_{max}=5e^{-4}$ or $1e^{-3}$, and for SGD, we set $\\text{lr}_{max}=5e^{-3}$ or $1e^{-3}$. When the warm-up stage is used, we set $T_{\\text{warmup}}=4000$ as suggested by the original paper BIBREF0. To study the second aspect, we set $T_{\\text{warmup}}$ to be 1/500/4000 (“1” refers to the no warm-up setting) and use $\\text{lr}_{max}=5e^{-4}$ or $1e^{-3}$ with Adam. For all experiments, a same inverse square root learning rate scheduler is used after the warm-up stage. We use both validation loss and BLEU BIBREF36 as the evaluation measure of the model performance. All other details can be found in the supplementary material."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We conduct experiments on the IWSLT14 German-to-English (De-En) machine translation task. We mainly investigate two aspects: whether the learning rate warm-up stage is essential and whether the final model performance is sensitive to the value of $T_{\\text{warmup}}$. To study the first aspect, we train the model with the Adam optimizer BIBREF20 and the vanilla SGD optimizer BIBREF35 respectively. For both optimziers, we check whether the warm-up stage can be removed. We follow BIBREF0 to set hyper-parameter $\\beta $ to be $(0.9,0.98)$ in Adam. We also test different $\\text{lr}_{max}$ for both optimizers. For Adam, we set $\\text{lr}_{max}=5e^{-4}$ or $1e^{-3}$, and for SGD, we set $\\text{lr}",
+      "score": 0.02702702702702703,
+      "dense_score": 0.09328635036945343,
+      "bm25_score": 1.3567133987191675,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2002.04745:c0028",
+      "paper_id": "2002.04745",
+      "paper_title": "On Layer Normalization in the Transformer Architecture",
+      "section": "Optimization for the Transformer ::: Understanding the Transformer at initialization",
+      "paragraph_ids": [
+        "2002.04745:s11:p0"
+      ],
+      "paragraph_texts": {
+        "2002.04745:s11:p0": "We can see that the Post-LN Transformer cannot be trained with a large learning rate from scratch. This motivates us to investigate what happens at the model initialization. We first introduce the parameter initialization setting for our theoretical analysis and then present our theoretical findings."
+      },
+      "page_number": null,
+      "token_count": 56,
+      "text": "We can see that the Post-LN Transformer cannot be trained with a large learning rate from scratch. This motivates us to investigate what happens at the model initialization. We first introduce the parameter initialization setting for our theoretical analysis and then present our theoretical findings.",
+      "score": 0.026881720430107527,
+      "dense_score": 0.04775938019156456,
+      "bm25_score": 4.849852509491692,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2002.04745:c0009",
+      "paper_id": "2002.04745",
+      "paper_title": "On Layer Normalization in the Transformer Architecture",
+      "section": "Related work",
+      "paragraph_ids": [
+        "2002.04745:s2:p1",
+        "2002.04745:s2:p2"
+      ],
+      "paragraph_texts": {
+        "2002.04745:s2:p1": "However, the learning rate warm-up stage is essential and critical when optimizing the Transformer models in a majority of scenarios BIBREF0, BIBREF8, BIBREF3, BIBREF7, BIBREF31. BIBREF10 investigated the influence of different warm-up strategies for the optimization of the Post-LN Transformer model and found that without or with relatively less warm-up iterations, the optimization diverges. The Pre-LN Transformer has been proposed in several recent works BIBREF18, BIBREF19, BIBREF2 to alleviate some optimization issues when training deeper models, but the troublesome warm-up stage still remains in their training pipelines.",
+        "2002.04745:s2:p2": "In a concurrent and independent work BIBREF11, the authors claimed that the benefit of the warm-up stage comes from reducing the variance for the adaptive learning rate in the Adam optimizer BIBREF20. They proposed to rectify the variance of adaptive learning rate by a new variant of Adam called RAdam. However, we find that not only for Adam, the learning rate warm-up stage also helps quite a lot for other optimizers. This may indicate that Adam is not the prerequisite for the necessity of the warm-up stage. Therefore, we re-identify the problem and find that it highly relates to the architecture, in particular, the position of layer normalization."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "models in a majority of scenarios BIBREF0, BIBREF8, BIBREF3, BIBREF7, BIBREF31. BIBREF10 investigated the influence of different warm-up strategies for the optimization of the Post-LN Transformer model and found that without or with relatively less warm-up iterations, the optimization diverges. The Pre-LN Transformer has been proposed in several recent works BIBREF18, BIBREF19, BIBREF2 to alleviate some optimization issues when training deeper models, but the troublesome warm-up stage still remains in their training pipelines.\n\nIn a concurrent and independent work BIBREF11, the authors claimed that the benefit of the warm-up stage comes from reducing the variance for the adaptive learning rate in the Adam optimizer BIBREF20. They proposed to rectify the variance of adaptive learning rate by a new variant of Adam called RAdam. However, we find that not only for Adam, the learning rate warm-up stage also helps quite a lot for other optimi",
+      "score": 0.026860955056179775,
+      "dense_score": 0.05978958308696747,
+      "bm25_score": 3.366605222532907,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2002.04745:c0058",
+      "paper_id": "2002.04745",
+      "paper_title": "On Layer Normalization in the Transformer Architecture",
+      "section": "Experiments ::: Experiment Results ::: Unsupervised Pre-training (BERT)",
+      "paragraph_ids": [
+        "2002.04745:s25:p0",
+        "2002.04745:s25:p1"
+      ],
+      "paragraph_texts": {
+        "2002.04745:s25:p0": "We record validation loss of the model checkpoints and plot them in Figure FIGREF47. Similar to the machine translation tasks, the learning rate warm-up stage can be removed for the Pre-LN model. The Pre-LN model can be trained faster. For example, the Post-LN model achieves 1.69 validation loss at 500k updates while the Pre-LN model achieves similar validation loss at 700k updates, which suggests there is a 40% speed-up rate. Note that $T_{warmup}$ (10k) is far less than the acceleration (200k) which suggests the Pre-LN Transformer is easier to optimize using larger learning rates. We also evaluate different model checkpoints on the downstream task MRPC and RTE (more details can be found in the supplementary material). The experiments results are plotted in Figure FIGREF48 and FIGREF49. We can see that the Pre-LN model also converges faster on the downstream tasks.",
+        "2002.04745:s25:p1": "As a summary, all the experiments on different tasks show that training the Pre-LN Transformer does not rely on the learning rate warm-up stage and can be trained much faster than the Post-LN Transformer."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We record validation loss of the model checkpoints and plot them in Figure FIGREF47. Similar to the machine translation tasks, the learning rate warm-up stage can be removed for the Pre-LN model. The Pre-LN model can be trained faster. For example, the Post-LN model achieves 1.69 validation loss at 500k updates while the Pre-LN model achieves similar validation loss at 700k updates, which suggests there is a 40% speed-up rate. Note that $T_{warmup}$ (10k) is far less than the acceleration (200k) which suggests the Pre-LN Transformer is easier to optimize using larger learning rates. We also evaluate different model checkpoints on the downstream task MRPC and RTE (more details can be found in the supplementary material). The experiments results are plotted in Figure FIGREF48 and FIGREF49. We can see that the Pre-LN model also converges faster on the downstream tasks.\n\nAs a summary, all the experiments on different",
+      "score": 0.0264808362369338,
+      "dense_score": 0.07611723244190216,
+      "bm25_score": 1.809264380477992,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 2,
+  "spans": 0,
+  "stop": "budget exhausted",
+  "plan": {
+    "task": "qa",
+    "question": "What experiments do they perform?",
+    "jobs": [
+      {
+        "paper_id": "2002.04745",
+        "dimension": "question",
+        "query": "What experiments do they perform?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What experiments do they perform?",
+      "output": {
+        "task": "qa",
+        "question": "What experiments do they perform?",
+        "jobs": [
+          {
+            "paper_id": "2002.04745",
+            "dimension": "question",
+            "query": "What experiments do they perform?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "What experiments do they perform?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "2002.04745",
+        "section": null
+      },
+      "output": [
+        "2002.04745:c0044",
+        "2002.04745:c0051",
+        "2002.04745:c0021",
+        "2002.04745:c0053",
+        "2002.04745:c0052"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2002.04745",
+        "dimension": "question",
+        "query": "What experiments do they perform?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "2002.04745:c0044",
+          "2002.04745:c0051",
+          "2002.04745:c0021",
+          "2002.04745:c0053",
+          "2002.04745:c0052"
+        ],
+        "reason": "question: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "retry",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "Define What experiments do they perform?",
+        "method": "hybrid",
+        "top_k": 10,
+        "paper_id": "2002.04745",
+        "section": null
+      },
+      "output": [
+        "2002.04745:c0044",
+        "2002.04745:c0051",
+        "2002.04745:c0021",
+        "2002.04745:c0053",
+        "2002.04745:c0052",
+        "2002.04745:c0057",
+        "2002.04745:c0022",
+        "2002.04745:c0028",
+        "2002.04745:c0009",
+        "2002.04745:c0058"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2002.04745",
+        "dimension": "question",
+        "query": "What experiments do they perform?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "2002.04745:c0044",
+          "2002.04745:c0051",
+          "2002.04745:c0021",
+          "2002.04745:c0053",
+          "2002.04745:c0052",
+          "2002.04745:c0057",
+          "2002.04745:c0022",
+          "2002.04745:c0028",
+          "2002.04745:c0009",
+          "2002.04745:c0058"
+        ],
+        "reason": "question: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": []
+      },
+      "output": {
+        "raw_answer": "",
+        "fallback": false,
+        "citation_mode": "Abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": false,
+        "cited_ids": [],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "2002.04745",
+      "dimension": "question",
+      "found": false
+    }
+  ],
+  "retry_count": 1,
+  "elapsed_seconds": 0.048,
+  "verification_enabled": true,
+  "trace_id": "5b78c09af477",
+  "timestamp_utc": "2026-12-20T15:54:06.355364+00:00"
+}

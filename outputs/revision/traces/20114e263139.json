@@ -1,0 +1,202 @@
+{
+  "answer": "In this paper, we propose to propagate affective polarity using discourse relations. [E1]\n\nOur method is simple and only requires a very small seed lexicon and a large raw corpus. [E1]\n\nOur experiments using Japanese data show that our method learns affective events effectively without manually labeled data. [E1]",
+  "answer_body": "In this paper, we propose to propagate affective polarity using discourse relations.\nOur method is simple and only requires a very small seed lexicon and a large raw corpus.\nOur experiments using Japanese data show that our method learns affective events effectively without manually labeled data.",
+  "answer_type": "Extractive summary",
+  "sources": {
+    "E1": {
+      "chunk_id": "1909.00694:c0000",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1909.00694:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s0:p0": "Recognizing affective events that trigger positive or negative sentiment has a wide range of natural language processing applications but remains a challenging problem mainly because the polarity of an event is not necessarily predictable from its constituent words. In this paper, we propose to propagate affective polarity using discourse relations. Our method is simple and only requires a very small seed lexicon and a large raw corpus. Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data. It also improves supervised learning results when labeled data are small."
+      },
+      "page_number": null,
+      "token_count": 109,
+      "text": "In this paper, we propose to propagate affective polarity using discourse relations.\nOur method is simple and only requires a very small seed lexicon and a large raw corpus.\nOur experiments using Japanese data show that our method learns affective events effectively without manually labeled data.",
+      "score": 0.01639344262295082,
+      "dense_score": 0.13491195440292358,
+      "bm25_score": 0.0,
+      "method": "hybrid",
+      "quotes": [
+        "In this paper, we propose to propagate affective polarity using discourse relations.",
+        "Our method is simple and only requires a very small seed lexicon and a large raw corpus.",
+        "Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data."
+      ]
+    }
+  },
+  "raw_answer": "",
+  "generation_error": null,
+  "generation_attempted": false,
+  "abstained": false,
+  "citation_mode": "Extractive summary",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "1909.00694:c0000",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1909.00694:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s0:p0": "Recognizing affective events that trigger positive or negative sentiment has a wide range of natural language processing applications but remains a challenging problem mainly because the polarity of an event is not necessarily predictable from its constituent words. In this paper, we propose to propagate affective polarity using discourse relations. Our method is simple and only requires a very small seed lexicon and a large raw corpus. Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data. It also improves supervised learning results when labeled data are small."
+      },
+      "page_number": null,
+      "token_count": 109,
+      "text": "Recognizing affective events that trigger positive or negative sentiment has a wide range of natural language processing applications but remains a challenging problem mainly because the polarity of an event is not necessarily predictable from its constituent words. In this paper, we propose to propagate affective polarity using discourse relations. Our method is simple and only requires a very small seed lexicon and a large raw corpus. Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data. It also improves supervised learning results when labeled data are small.",
+      "score": 0.01639344262295082,
+      "dense_score": 0.13491195440292358,
+      "bm25_score": 0.0,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 3,
+  "stop": "complete",
+  "plan": {
+    "task": "summary",
+    "question": "Summarize Abstract",
+    "jobs": [
+      {
+        "paper_id": "1909.00694",
+        "dimension": "summary",
+        "query": "Summarize Abstract",
+        "section": "Abstract"
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Summarize Abstract",
+      "output": {
+        "task": "summary",
+        "question": "Summarize Abstract",
+        "jobs": [
+          {
+            "paper_id": "1909.00694",
+            "dimension": "summary",
+            "query": "Summarize Abstract",
+            "section": "Abstract"
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "Summarize Abstract",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1909.00694",
+        "section": "Abstract"
+      },
+      "output": [
+        "1909.00694:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "summary",
+        "query": "Summarize Abstract",
+        "section": "Abstract"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "summary: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "In this paper, we propose to propagate affective polarity using discourse relations.",
+          "Our method is simple and only requires a very small seed lexicon and a large raw corpus.",
+          "Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1909.00694:c0000",
+          "1909.00694:c0000",
+          "1909.00694:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "",
+        "fallback": false,
+        "citation_mode": "Extractive summary"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1909.00694",
+      "dimension": "summary",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 0.013,
+  "verification_enabled": true,
+  "trace_id": "20114e263139",
+  "timestamp_utc": "2026-12-20T16:18:43.499913+00:00"
+}

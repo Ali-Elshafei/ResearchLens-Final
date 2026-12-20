@@ -1,0 +1,415 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "answer_body": "unanswerable",
+  "answer_type": "Abstention",
+  "sources": {},
+  "raw_answer": "",
+  "generation_error": null,
+  "generation_attempted": false,
+  "abstained": true,
+  "citation_mode": "Abstention",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "1806.09652:c0001",
+      "paper_id": "1806.09652",
+      "paper_title": "Neural Machine Translation for Low Resource Languages using Bilingual Lexicon Induced from Comparable Corpora",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1806.09652:s1:p0",
+        "1806.09652:s1:p1"
+      ],
+      "paragraph_texts": {
+        "1806.09652:s1:p0": "Both neural and statistical machine translation approaches are highly reliant on the availability of large amounts of data and are known to perform poorly in low resource settings. Recent crowd-sourcing efforts and workshops on machine translation have resulted in small amounts of parallel texts for building viable machine translation systems for low-resource pairs BIBREF0 . But, they have been shown to suffer from low accuracy (incorrect translation) and low coverage (high out-of-vocabulary rates), due to insufficient training data. In this project, we try to address the high OOV rates in low-resource machine translation systems by leveraging the increasing amount of multilingual content available on the Internet for enriching the bilingual lexicon.",
+        "1806.09652:s1:p1": "Comparable corpora such as Wikipedia, are collections of topic-aligned but non-sentence-aligned multilingual documents which are rich resources for extracting parallel sentences from. For example, Figure FIGREF1 shows that there are equivalent sentences on the page about Donald Trump in Tamil and English, and the phrase alignment for an example sentence is shown in Table TABREF4 ."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Both neural and statistical machine translation approaches are highly reliant on the availability of large amounts of data and are known to perform poorly in low resource settings. Recent crowd-sourcing efforts and workshops on machine translation have resulted in small amounts of parallel texts for building viable machine translation systems for low-resource pairs BIBREF0 . But, they have been shown to suffer from low accuracy (incorrect translation) and low coverage (high out-of-vocabulary rates), due to insufficient training data. In this project, we try to address the high OOV rates in low-resource machine translation systems by leveraging the increasing amount of multilingual content available on the Internet for enriching the bilingual lexicon.\n\nComparable corpora such as Wikipedia, are collections of topic-aligned but non-sentence-aligned multilingual documents which are rich resources for extracting parallel sentences from. For example, Figure FIGREF1 shows that there are equivalent sentences on the page about Donald Trump in Tamil and English, and the phrase alignment for an example sentence is shown in Table TABREF4 .",
+      "score": 0.032018442622950824,
+      "dense_score": 0.1543055921792984,
+      "bm25_score": 5.005357117395793,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1806.09652:c0002",
+      "paper_id": "1806.09652",
+      "paper_title": "Neural Machine Translation for Low Resource Languages using Bilingual Lexicon Induced from Comparable Corpora",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1806.09652:s1:p1",
+        "1806.09652:s1:p2",
+        "1806.09652:s1:p3"
+      ],
+      "paragraph_texts": {
+        "1806.09652:s1:p1": "Comparable corpora such as Wikipedia, are collections of topic-aligned but non-sentence-aligned multilingual documents which are rich resources for extracting parallel sentences from. For example, Figure FIGREF1 shows that there are equivalent sentences on the page about Donald Trump in Tamil and English, and the phrase alignment for an example sentence is shown in Table TABREF4 .",
+        "1806.09652:s1:p2": "Table TABREF2 shows that there are at least tens of thousands of bilingual articles on Wikipedia which could potentially have at least as many parallel sentences that could be mined to address the scarcity of parallel sentences as indicated in column 2 which shows the number of sentence-pairs in the largest available bilingual corpora for xx-en. As shown by BIBREF1 ( BIBREF1 ), the illustrated data sparsity can be addressed by extending the scarce parallel sentence-pairs with those automatically extracted from Wikipedia and thereby improving the performance of statistical machine translation systems.",
+        "1806.09652:s1:p3": "In this paper, we will propose a neural approach to parallel sentence extraction and compare the BLEU scores of machine translation systems with and without the use of the extracted sentence pairs to justify the effectiveness of this method. Compared to previous approaches which require specialized meta-data from document structure or significant amount of hand-engineered features, the neural model for extracting parallel sentences is learned end-to-end using only a small bootstrap set of parallel sentence pairs."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": ", Figure FIGREF1 shows that there are equivalent sentences on the page about Donald Trump in Tamil and English, and the phrase alignment for an example sentence is shown in Table TABREF4 .\n\nTable TABREF2 shows that there are at least tens of thousands of bilingual articles on Wikipedia which could potentially have at least as many parallel sentences that could be mined to address the scarcity of parallel sentences as indicated in column 2 which shows the number of sentence-pairs in the largest available bilingual corpora for xx-en. As shown by BIBREF1 ( BIBREF1 ), the illustrated data sparsity can be addressed by extending the scarce parallel sentence-pairs with those automatically extracted from Wikipedia and thereby improving the performance of statistical machine translation systems.\n\nIn this paper, we will propose a neural approach to parallel sentence extraction and compare the BLEU scores of machine translation systems with and without the use of the extracted sentence pairs to justify the effectiveness of this method. Compared to previous approaches which require specialized meta-data from document structure or significant amount of hand-engineered features, the",
+      "score": 0.030117753623188408,
+      "dense_score": 0.09385509788990021,
+      "bm25_score": 2.3439714459414076,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1806.09652:c0005",
+      "paper_id": "1806.09652",
+      "paper_title": "Neural Machine Translation for Low Resource Languages using Bilingual Lexicon Induced from Comparable Corpora",
+      "section": "Related Work",
+      "paragraph_ids": [
+        "1806.09652:s2:p1",
+        "1806.09652:s2:p2"
+      ],
+      "paragraph_texts": {
+        "1806.09652:s2:p1": "BIBREF4 ( BIBREF4 ) proposed a parallel sentence extraction system which used comparable corpora from newspaper articles to extract the parallel sentence pairs. In this procedure, a maximum entropy classifier is designed for all sentence pairs possible from the Cartesian product of a pair of documents and passed through a sentence-length ratio filter in order to obtain candidate sentence pairs. SMT systems were trained on the extracted sentence pairs using the additional features from the comparable corpora like distortion and position of current and previously aligned sentences. This resulted in a state of the art approach with respect to the translation performance of low resource languages.",
+        "1806.09652:s2:p2": "Similar to our proposed approach, BIBREF5 ( BIBREF5 ) showed how using parallel documents from Wikipedia for domain specific alignment would improve translation quality of SMT systems on in-domain data. In this method, similarity between all pairs of cross-language sentences with different text similarity measures are estimated. The issue of domain definition is overcome by the use of IR techniques which use the characteristic vocabulary of the domain to query a Lucene search engine over the entire corpus. The candidate sentences are defined based on word overlap and the decision whether a sentence pair is parallel or not using the maximum entropy classifier. The difference in the BLEU scores between out of domain and domain-specific translation is proved clearly using the word embeddings from characteristic vocabulary extracted using the extracted additional bitexts."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "maximum entropy classifier is designed for all sentence pairs possible from the Cartesian product of a pair of documents and passed through a sentence-length ratio filter in order to obtain candidate sentence pairs. SMT systems were trained on the extracted sentence pairs using the additional features from the comparable corpora like distortion and position of current and previously aligned sentences. This resulted in a state of the art approach with respect to the translation performance of low resource languages.\n\nSimilar to our proposed approach, BIBREF5 ( BIBREF5 ) showed how using parallel documents from Wikipedia for domain specific alignment would improve translation quality of SMT systems on in-domain data. In this method, similarity between all pairs of cross-language sentences with different text similarity measures are estimated. The issue of domain definition is overcome by the use of IR techniques which use the characteristic vocabulary of the domain to query a Lucene search engine over the entire corpus. The candidate sentences are defined based on word overlap and the decision whether a sentence pair is parallel or not using the maximum entropy classifier. The difference in the BLEU scores between out",
+      "score": 0.03021353930031804,
+      "dense_score": 0.08439233899116516,
+      "bm25_score": 4.297450042680731,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1806.09652:c0013",
+      "paper_id": "1806.09652",
+      "paper_title": "Neural Machine Translation for Low Resource Languages using Bilingual Lexicon Induced from Comparable Corpora",
+      "section": "Model",
+      "paragraph_ids": [
+        "1806.09652:s6:p4",
+        "1806.09652:s6:p5",
+        "1806.09652:s6:p6"
+      ],
+      "paragraph_texts": {
+        "1806.09652:s6:p4": "where INLINEFORM0 is the sigmoid function, INLINEFORM1 , INLINEFORM2 , INLINEFORM3 , INLINEFORM4 and INLINEFORM5 are model parameters. The model is trained by minimizing the cross entropy of our labeled sentence pairs: DISPLAYFORM0",
+        "1806.09652:s6:p5": "where INLINEFORM0 is the number of source sentences and INLINEFORM1 is the number of candidate target sentences being considered.",
+        "1806.09652:s6:p6": "For prediction, a sentence pair is classified as parallel if the probability score is greater than or equal to a decision threshold INLINEFORM0 that we need to fix. We found that to get high precision sentence pairs, we had to use INLINEFORM1 , and if we were able to sacrifice some precision for recall, a lower INLINEFORM2 of 0.80 would work in the favor of reducing OOV rates. DISPLAYFORM0"
+      },
+      "page_number": null,
+      "token_count": 161,
+      "text": "FORM0 is the sigmoid function, INLINEFORM1 , INLINEFORM2 , INLINEFORM3 , INLINEFORM4 and INLINEFORM5 are model parameters. The model is trained by minimizing the cross entropy of our labeled sentence pairs: DISPLAYFORM0\n\nwhere INLINEFORM0 is the number of source sentences and INLINEFORM1 is the number of candidate target sentences being considered.\n\nFor prediction, a sentence pair is classified as parallel if the probability score is greater than or equal to a decision threshold INLINEFORM0 that we need to fix. We found that to get high precision sentence pairs, we had to use INLINEFORM1 , and if we were able to sacrifice some precision for recall, a lower INLINEFORM2 of 0.80 would work in the favor of reducing OOV rates. DISPLAYFORM0",
+      "score": 0.03007688828584351,
+      "dense_score": 0.10605370998382568,
+      "bm25_score": 1.105101468051312,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1806.09652:c0008",
+      "paper_id": "1806.09652",
+      "paper_title": "Neural Machine Translation for Low Resource Languages using Bilingual Lexicon Induced from Comparable Corpora",
+      "section": "Approach",
+      "paragraph_ids": [
+        "1806.09652:s3:p0"
+      ],
+      "paragraph_texts": {
+        "1806.09652:s3:p0": "In this section, we will describe the entire pipeline, depicted in Figure FIGREF5 , which is involved in training a parallel sentence extraction system, and also to infer and decode high-precision nearly-parallel sentence-pairs from bilingual article pages collected from Wikipedia."
+      },
+      "page_number": null,
+      "token_count": 55,
+      "text": "In this section, we will describe the entire pipeline, depicted in Figure FIGREF5 , which is involved in training a parallel sentence extraction system, and also to infer and decode high-precision nearly-parallel sentence-pairs from bilingual article pages collected from Wikipedia.",
+      "score": 0.028484848484848488,
+      "dense_score": 0.11524967104196548,
+      "bm25_score": 0.8119705644667538,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1806.09652:c0000",
+      "paper_id": "1806.09652",
+      "paper_title": "Neural Machine Translation for Low Resource Languages using Bilingual Lexicon Induced from Comparable Corpora",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1806.09652:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1806.09652:s0:p0": "Resources for the non-English languages are scarce and this paper addresses this problem in the context of machine translation, by automatically extracting parallel sentence pairs from the multilingual articles available on the Internet. In this paper, we have used an end-to-end Siamese bidirectional recurrent neural network to generate parallel sentences from comparable multilingual articles in Wikipedia. Subsequently, we have showed that using the harvested dataset improved BLEU scores on both NMT and phrase-based SMT systems for the low-resource language pairs: English--Hindi and English--Tamil, when compared to training exclusively on the limited bilingual corpora collected for these language pairs."
+      },
+      "page_number": null,
+      "token_count": 138,
+      "text": "Resources for the non-English languages are scarce and this paper addresses this problem in the context of machine translation, by automatically extracting parallel sentence pairs from the multilingual articles available on the Internet. In this paper, we have used an end-to-end Siamese bidirectional recurrent neural network to generate parallel sentences from comparable multilingual articles in Wikipedia. Subsequently, we have showed that using the harvested dataset improved BLEU scores on both NMT and phrase-based SMT systems for the low-resource language pairs: English--Hindi and English--Tamil, when compared to training exclusively on the limited bilingual corpora collected for these language pairs.",
+      "score": 0.02817460317460317,
+      "dense_score": 0.08457581698894501,
+      "bm25_score": 0.8379574867560526,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1806.09652:c0020",
+      "paper_id": "1806.09652",
+      "paper_title": "Neural Machine Translation for Low Resource Languages using Bilingual Lexicon Induced from Comparable Corpora",
+      "section": "Conclusion",
+      "paragraph_ids": [
+        "1806.09652:s11:p2",
+        "1806.09652:s11:p3"
+      ],
+      "paragraph_texts": {
+        "1806.09652:s11:p2": "The experiments are shown for English-Tamil and English-Hindi language pairs. Our model achieved a marked percentage increase in the BLEU score for both en–ta and en–hi language pairs. We demonstrated a percentage increase in BLEU scores of 11.03% and 14.7% for en–ta and en–hi pairs respectively, due to the use of parallel-sentence pairs extracted from comparable corpora using the neural architecture.",
+        "1806.09652:s11:p3": "As a follow-up to this work, we would be comparing our framework against other sentence alignment methods described in BIBREF20 , BIBREF21 , BIBREF22 and BIBREF23 . It has also been interesting to note that the 2018 edition of the Workshop on Machine Translation (WMT) has released a new shared task called Parallel Corpus Filtering where participants develop methods to filter a given noisy parallel corpus (crawled from the web), to a smaller size of high quality sentence pairs. This would be the perfect avenue to test the efficacy of our neural network based approach of extracting parallel sentences from unaligned corpora."
+      },
+      "page_number": null,
+      "token_count": 142,
+      "text": "-sentence pairs extracted from comparable corpora using the neural architecture.\n\nAs a follow-up to this work, we would be comparing our framework against other sentence alignment methods described in BIBREF20 , BIBREF21 , BIBREF22 and BIBREF23 . It has also been interesting to note that the 2018 edition of the Workshop on Machine Translation (WMT) has released a new shared task called Parallel Corpus Filtering where participants develop methods to filter a given noisy parallel corpus (crawled from the web), to a smaller size of high quality sentence pairs. This would be the perfect avenue to test the efficacy of our neural network based approach of extracting parallel sentences from unaligned corpora.",
+      "score": 0.027884615384615386,
+      "dense_score": 0.0502823181450367,
+      "bm25_score": 1.118865202418603,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1806.09652:c0022",
+      "paper_id": "1806.09652",
+      "paper_title": "Neural Machine Translation for Low Resource Languages using Bilingual Lexicon Induced from Comparable Corpora",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1806.09652:caption1"
+      ],
+      "paragraph_texts": {
+        "1806.09652:caption1": "Figure 1. The EN-TA parallel pairs aligned word by word. This corresponds to the Figure 2."
+      },
+      "page_number": null,
+      "token_count": 21,
+      "text": "Figure 1. The EN-TA parallel pairs aligned word by word. This corresponds to the Figure 2.",
+      "score": 0.027479766610201392,
+      "dense_score": 0.06494492292404175,
+      "bm25_score": 0.9535652147555675,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1806.09652:c0007",
+      "paper_id": "1806.09652",
+      "paper_title": "Neural Machine Translation for Low Resource Languages using Bilingual Lexicon Induced from Comparable Corpora",
+      "section": "Related Work",
+      "paragraph_ids": [
+        "1806.09652:s2:p3",
+        "1806.09652:s2:p4"
+      ],
+      "paragraph_texts": {
+        "1806.09652:s2:p3": "BIBREF2 ( BIBREF2 ) extract parallel sentences without the use of a classifier. Target language candidate sentences are found using the translation of source side comparable corpora. Sentence tail removal is used to strip the tail parts of sentence pairs which differ only at the end. This, along with the use of parallel sentences enhanced the BLEU score and helped to determine if the translated source sentence and candidate target sentence are parallel by measuring the word and translation error rate. This method succeeds in eliminating the need for domain specific text by using the target side as a source of candidate sentences. However, this approach is not feasible if there isn't a good source side translation system to begin with, like in our case.",
+        "1806.09652:s2:p4": "Yet another approach which uses an existing translation system to extract parallel sentences from comparable documents was proposed by BIBREF3 ( BIBREF3 ). They describe a framework for machine translation using multilingual Wikipedia articles. The parallel corpus is assembled iteratively, by using a statistical machine translation system trained on a preliminary sentence-aligned corpus, to score sentence-level en–jp BLEU scores. After filtering out the unaligned pairs based on the MT evaluation metric, the SMT is retrained on the filtered pairs."
+      },
+      "page_number": null,
+      "token_count": 144,
+      "text": "side as a source of candidate sentences. However, this approach is not feasible if there isn't a good source side translation system to begin with, like in our case.\n\nYet another approach which uses an existing translation system to extract parallel sentences from comparable documents was proposed by BIBREF3 ( BIBREF3 ). They describe a framework for machine translation using multilingual Wikipedia articles. The parallel corpus is assembled iteratively, by using a statistical machine translation system trained on a preliminary sentence-aligned corpus, to score sentence-level en–jp BLEU scores. After filtering out the unaligned pairs based on the MT evaluation metric, the SMT is retrained on the filtered pairs.",
+      "score": 0.02736726874657909,
+      "dense_score": 0.024784378707408905,
+      "bm25_score": 3.183266548184942,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1806.09652:c0003",
+      "paper_id": "1806.09652",
+      "paper_title": "Neural Machine Translation for Low Resource Languages using Bilingual Lexicon Induced from Comparable Corpora",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1806.09652:s1:p3"
+      ],
+      "paragraph_texts": {
+        "1806.09652:s1:p3": "In this paper, we will propose a neural approach to parallel sentence extraction and compare the BLEU scores of machine translation systems with and without the use of the extracted sentence pairs to justify the effectiveness of this method. Compared to previous approaches which require specialized meta-data from document structure or significant amount of hand-engineered features, the neural model for extracting parallel sentences is learned end-to-end using only a small bootstrap set of parallel sentence pairs."
+      },
+      "page_number": null,
+      "token_count": 67,
+      "text": "and without the use of the extracted sentence pairs to justify the effectiveness of this method. Compared to previous approaches which require specialized meta-data from document structure or significant amount of hand-engineered features, the neural model for extracting parallel sentences is learned end-to-end using only a small bootstrap set of parallel sentence pairs.",
+      "score": 0.027364110201042444,
+      "dense_score": 0.053006015717983246,
+      "bm25_score": 0.9935156829150262,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 2,
+  "spans": 0,
+  "stop": "budget exhausted",
+  "plan": {
+    "task": "qa",
+    "question": "How much data do they manage to gather online?",
+    "jobs": [
+      {
+        "paper_id": "1806.09652",
+        "dimension": "question",
+        "query": "How much data do they manage to gather online?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "How much data do they manage to gather online?",
+      "output": {
+        "task": "qa",
+        "question": "How much data do they manage to gather online?",
+        "jobs": [
+          {
+            "paper_id": "1806.09652",
+            "dimension": "question",
+            "query": "How much data do they manage to gather online?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "How much data do they manage to gather online?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1806.09652",
+        "section": null
+      },
+      "output": [
+        "1806.09652:c0001",
+        "1806.09652:c0002",
+        "1806.09652:c0005",
+        "1806.09652:c0013",
+        "1806.09652:c0008"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1806.09652",
+        "dimension": "question",
+        "query": "How much data do they manage to gather online?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1806.09652:c0001",
+          "1806.09652:c0002",
+          "1806.09652:c0005",
+          "1806.09652:c0013",
+          "1806.09652:c0008"
+        ],
+        "reason": "question: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "retry",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "Define How much data do they manage to gather online?",
+        "method": "hybrid",
+        "top_k": 10,
+        "paper_id": "1806.09652",
+        "section": null
+      },
+      "output": [
+        "1806.09652:c0001",
+        "1806.09652:c0005",
+        "1806.09652:c0002",
+        "1806.09652:c0013",
+        "1806.09652:c0008",
+        "1806.09652:c0000",
+        "1806.09652:c0020",
+        "1806.09652:c0022",
+        "1806.09652:c0007",
+        "1806.09652:c0003"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1806.09652",
+        "dimension": "question",
+        "query": "How much data do they manage to gather online?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1806.09652:c0001",
+          "1806.09652:c0005",
+          "1806.09652:c0002",
+          "1806.09652:c0013",
+          "1806.09652:c0008",
+          "1806.09652:c0000",
+          "1806.09652:c0020",
+          "1806.09652:c0022",
+          "1806.09652:c0007",
+          "1806.09652:c0003"
+        ],
+        "reason": "question: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": []
+      },
+      "output": {
+        "raw_answer": "",
+        "fallback": false,
+        "citation_mode": "Abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": false,
+        "cited_ids": [],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1806.09652",
+      "dimension": "question",
+      "found": false
+    }
+  ],
+  "retry_count": 1,
+  "elapsed_seconds": 0.032,
+  "verification_enabled": true,
+  "trace_id": "d294cb398d74",
+  "timestamp_utc": "2026-12-20T15:54:00.525491+00:00"
+}

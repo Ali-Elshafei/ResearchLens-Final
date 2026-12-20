@@ -1,0 +1,415 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "answer_body": "unanswerable",
+  "answer_type": "Abstention",
+  "sources": {},
+  "raw_answer": "",
+  "generation_error": null,
+  "generation_attempted": false,
+  "abstained": true,
+  "citation_mode": "Abstention",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "1607.00167:c0008",
+      "paper_id": "1607.00167",
+      "paper_title": "SentiBubbles: Topic Modeling and Sentiment Visualization of Entity-centric Tweets",
+      "section": "Sentiment Analysis",
+      "paragraph_ids": [
+        "1607.00167:s6:p0"
+      ],
+      "paragraph_texts": {
+        "1607.00167:s6:p0": "A word-level sentiment analysis was made, using Sentilex-PT BIBREF7 - a sentiment lexicon for the portuguese language, which can be used to determine the sentiment polarity of each word, i.e. a value of -1 for negative words, 0 for neutral words and 1 for positive words. A visualization system was created that displays the most mentioned words for each entity/day and their respective polarity using correspondingly colored and sized circles, which are called SentiBubbles."
+      },
+      "page_number": null,
+      "token_count": 104,
+      "text": "A word-level sentiment analysis was made, using Sentilex-PT BIBREF7 - a sentiment lexicon for the portuguese language, which can be used to determine the sentiment polarity of each word, i.e. a value of -1 for negative words, 0 for neutral words and 1 for positive words. A visualization system was created that displays the most mentioned words for each entity/day and their respective polarity using correspondingly colored and sized circles, which are called SentiBubbles.",
+      "score": 0.03252247488101534,
+      "dense_score": 0.5059844255447388,
+      "bm25_score": 8.50616231965036,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1607.00167:c0002",
+      "paper_id": "1607.00167",
+      "paper_title": "SentiBubbles: Topic Modeling and Sentiment Visualization of Entity-centric Tweets",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1607.00167:s1:p1",
+        "1607.00167:s1:p2"
+      ],
+      "paragraph_texts": {
+        "1607.00167:s1:p1": "With this in mind and using text mining techniques, this work explores and evaluates ways to characterize given entities by finding: (a) the main terms that define that entity and (b) the sentiment associated with it. To accomplish these goals we use topic modeling BIBREF1 to extract topics and relevant terms and phrases of daily entity-tweets aggregations, as well as, sentiment analysis BIBREF2 to extract polarity of frequent subjective terms associated with the entities. Since public opinion is, in most cases, not constant through time, this analysis is performed on a daily basis. Finally we create a data visualization of topics and sentiment that aims to display these two dimensions in an unified and intelligible way.",
+        "1607.00167:s1:p2": "The combination of Topic Modeling and Sentiment Analysis has been attempted before: one example is a model called TSM - Topic-Sentiment Mixture Model BIBREF3 that can be applied to any Weblog to determine a correlation between topic and sentiment. Another similar model has been proposed proposed BIBREF4 in which the topic extraction is achieved using LDA, similarly to the model that will be presented. Our work distinguishes from previous work by relying on daily entity-centric aggregations of tweets to create a meta-document which will be used as input for topic modeling and sentiment analysis."
+      },
+      "page_number": null,
+      "token_count": 193,
+      "text": "s, as well as, sentiment analysis BIBREF2 to extract polarity of frequent subjective terms associated with the entities. Since public opinion is, in most cases, not constant through time, this analysis is performed on a daily basis. Finally we create a data visualization of topics and sentiment that aims to display these two dimensions in an unified and intelligible way.\n\nThe combination of Topic Modeling and Sentiment Analysis has been attempted before: one example is a model called TSM - Topic-Sentiment Mixture Model BIBREF3 that can be applied to any Weblog to determine a correlation between topic and sentiment. Another similar model has been proposed proposed BIBREF4 in which the topic extraction is achieved using LDA, similarly to the model that will be presented. Our work distinguishes from previous work by relying on daily entity-centric aggregations of tweets to create a meta-document which will be used as input for topic modeling and sentiment analysis.",
+      "score": 0.03252247488101534,
+      "dense_score": 0.4132329821586609,
+      "bm25_score": 10.095866694416788,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1607.00167:c0001",
+      "paper_id": "1607.00167",
+      "paper_title": "SentiBubbles: Topic Modeling and Sentiment Visualization of Entity-centric Tweets",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1607.00167:s1:p0",
+        "1607.00167:s1:p1"
+      ],
+      "paragraph_texts": {
+        "1607.00167:s1:p0": "Entities play a central role in the interplay between social media and online news BIBREF0 . Everyday millions of tweets are generated about local and global news, including people reactions and opinions regarding the events displayed on those news stories. Trending personalities, organizations, companies or geographic locations are building blocks of news stories and their comments. We propose to extract entities from tweets and their associated context in order to understand what is being said on Twitter about those entities and consequently to create a picture of people reactions to recent events.",
+        "1607.00167:s1:p1": "With this in mind and using text mining techniques, this work explores and evaluates ways to characterize given entities by finding: (a) the main terms that define that entity and (b) the sentiment associated with it. To accomplish these goals we use topic modeling BIBREF1 to extract topics and relevant terms and phrases of daily entity-tweets aggregations, as well as, sentiment analysis BIBREF2 to extract polarity of frequent subjective terms associated with the entities. Since public opinion is, in most cases, not constant through time, this analysis is performed on a daily basis. Finally we create a data visualization of topics and sentiment that aims to display these two dimensions in an unified and intelligible way."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Entities play a central role in the interplay between social media and online news BIBREF0 . Everyday millions of tweets are generated about local and global news, including people reactions and opinions regarding the events displayed on those news stories. Trending personalities, organizations, companies or geographic locations are building blocks of news stories and their comments. We propose to extract entities from tweets and their associated context in order to understand what is being said on Twitter about those entities and consequently to create a picture of people reactions to recent events.\n\nWith this in mind and using text mining techniques, this work explores and evaluates ways to characterize given entities by finding: (a) the main terms that define that entity and (b) the sentiment associated with it. To accomplish these goals we use topic modeling BIBREF1 to extract topics and relevant terms and phrases of daily entity-tweets aggregations, as well as, sentiment analysis BIBREF2 to extract polarity of frequent subjective terms associated with the entities. Since public opinion is, in most cases, not constant through time, this",
+      "score": 0.03149801587301587,
+      "dense_score": 0.38808220624923706,
+      "bm25_score": 3.373123616749142,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1607.00167:c0003",
+      "paper_id": "1607.00167",
+      "paper_title": "SentiBubbles: Topic Modeling and Sentiment Visualization of Entity-centric Tweets",
+      "section": "Methodology",
+      "paragraph_ids": [
+        "1607.00167:s2:p0"
+      ],
+      "paragraph_texts": {
+        "1607.00167:s2:p0": "The main goal of the proposed system is to obtain a characterization of a certain entity regarding both mentioned topics and sentiment throughout time, i.e. obtain a classification for each entity/day combination."
+      },
+      "page_number": null,
+      "token_count": 39,
+      "text": "The main goal of the proposed system is to obtain a characterization of a certain entity regarding both mentioned topics and sentiment throughout time, i.e. obtain a classification for each entity/day combination.",
+      "score": 0.030117753623188408,
+      "dense_score": 0.38371050357818604,
+      "bm25_score": 1.3125758659110651,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1607.00167:c0007",
+      "paper_id": "1607.00167",
+      "paper_title": "SentiBubbles: Topic Modeling and Sentiment Visualization of Entity-centric Tweets",
+      "section": "Topic Modeling",
+      "paragraph_ids": [
+        "1607.00167:s5:p0"
+      ],
+      "paragraph_texts": {
+        "1607.00167:s5:p0": "Topic extraction is achieved using LDA, BIBREF1 which can determine the topics in a set of documents (a corpus) and a document-topic distribution. Since we create each document in the corpus containing every word used in tweets related to an entity, during one day, we can retrieve the most relevant topics about an entity on a daily basis. From each of those topics we select the most related words in order to identify it. The system supports three different approaches with LDA, yielding varying results: (a) creating a single model for all entities (i.e. a single corpus), (b) creating a model for each group of entities that fit in a similar category (e.g. sports, politics) and (c) creating a single model for each entity."
+      },
+      "page_number": null,
+      "token_count": 162,
+      "text": "Topic extraction is achieved using LDA, BIBREF1 which can determine the topics in a set of documents (a corpus) and a document-topic distribution. Since we create each document in the corpus containing every word used in tweets related to an entity, during one day, we can retrieve the most relevant topics about an entity on a daily basis. From each of those topics we select the most related words in order to identify it. The system supports three different approaches with LDA, yielding varying results: (a) creating a single model for all entities (i.e. a single corpus), (b) creating a model for each group of entities that fit in a similar category (e.g. sports, politics) and (c) creating a single model for each entity.",
+      "score": 0.030158730158730156,
+      "dense_score": 0.28377386927604675,
+      "bm25_score": 8.081122482439737,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1607.00167:c0000",
+      "paper_id": "1607.00167",
+      "paper_title": "SentiBubbles: Topic Modeling and Sentiment Visualization of Entity-centric Tweets",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1607.00167:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1607.00167:s0:p0": "Social Media users tend to mention entities when reacting to news events. The main purpose of this work is to create entity-centric aggregations of tweets on a daily basis. By applying topic modeling and sentiment analysis, we create data visualization insights about current events and people reactions to those events from an entity-centric perspective."
+      },
+      "page_number": null,
+      "token_count": 68,
+      "text": "Social Media users tend to mention entities when reacting to news events. The main purpose of this work is to create entity-centric aggregations of tweets on a daily basis. By applying topic modeling and sentiment analysis, we create data visualization insights about current events and people reactions to those events from an entity-centric perspective.",
+      "score": 0.030090497737556562,
+      "dense_score": 0.3527752757072449,
+      "bm25_score": 1.5942137389356856,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1607.00167:c0005",
+      "paper_id": "1607.00167",
+      "paper_title": "SentiBubbles: Topic Modeling and Sentiment Visualization of Entity-centric Tweets",
+      "section": "Tweets Pre-processing",
+      "paragraph_ids": [
+        "1607.00167:s4:p0",
+        "1607.00167:s4:p1",
+        "1607.00167:s4:p2",
+        "1607.00167:s4:p3",
+        "1607.00167:s4:p4",
+        "1607.00167:s4:p5",
+        "1607.00167:s4:p6"
+      ],
+      "paragraph_texts": {
+        "1607.00167:s4:p0": "Before actually analyzing the text in the tweets, we apply the following operations:",
+        "1607.00167:s4:p1": "If any tweet has less than 40 characters it is discarded. These tweets are considered too small to have any meaningful content;",
+        "1607.00167:s4:p2": "Remove all hyperlinks and special characters and convert all alphabetic characters to lower case;",
+        "1607.00167:s4:p3": "Keywords used to find a particular entity are removed from tweets associated to it. This is done because these words do not contribute to either topic or sentiment;",
+        "1607.00167:s4:p4": "A set of portuguese and english stopwords are removed - these contain very common and not meaningful words such as “the\" or “a\";",
+        "1607.00167:s4:p5": "Every word with less than three characters is removed, except some whitelisted words that can actually be meaningful (e.g. “PSD\" may refer to a portuguese political party);",
+        "1607.00167:s4:p6": "These steps serve the purpose of sanitizing and improving the text, as well as eliminating some words that may undermine the results of the remaining steps. The remaining words are then stored, organized by entity and day, e.g. all of the words in tweets related to Cristiano Ronaldo on the 10th of July, 2015."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Before actually analyzing the text in the tweets, we apply the following operations:\n\nIf any tweet has less than 40 characters it is discarded. These tweets are considered too small to have any meaningful content;\n\nRemove all hyperlinks and special characters and convert all alphabetic characters to lower case;\n\nKeywords used to find a particular entity are removed from tweets associated to it. This is done because these words do not contribute to either topic or sentiment;\n\nA set of portuguese and english stopwords are removed - these contain very common and not meaningful words such as “the\" or “a\";\n\nEvery word with less than three characters is removed, except some whitelisted words that can actually be meaningful (e.g. “PSD\" may refer to a portuguese political party);\n\nThese steps serve the purpose of sanitizing and improving the text, as well as eliminating some words that may undermine the results of the remaining steps. The remaining words are then stored, organized by entity and day, e.g. all of the words in tweets related",
+      "score": 0.030090497737556562,
+      "dense_score": 0.29282325506210327,
+      "bm25_score": 2.429998418923071,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1607.00167:c0009",
+      "paper_id": "1607.00167",
+      "paper_title": "SentiBubbles: Topic Modeling and Sentiment Visualization of Entity-centric Tweets",
+      "section": "Visualization",
+      "paragraph_ids": [
+        "1607.00167:s7:p0"
+      ],
+      "paragraph_texts": {
+        "1607.00167:s7:p0": "The user interface allows the user to input an entity and a time period he wants to learn about, displaying four sections. In the first one, the most frequent terms used that day are shown inside circles. These circles have two properties: size and color. Size is defined by the term's frequency and the color by it's polarity, with green being positive, red negative and blue neutral. Afterwards, it displays some example tweets with the words contained in the circles highlighted with their respective sentiment color. The user may click a circle to display tweets containing that word. A trendline is also created, displaying in a chart the number of tweets per day, throughout the two years analyzed. Finally, the main topics identified are shown, displaying the identifying set of words for each topic."
+      },
+      "page_number": null,
+      "token_count": 164,
+      "text": "The user interface allows the user to input an entity and a time period he wants to learn about, displaying four sections. In the first one, the most frequent terms used that day are shown inside circles. These circles have two properties: size and color. Size is defined by the term's frequency and the color by it's polarity, with green being positive, red negative and blue neutral. Afterwards, it displays some example tweets with the words contained in the circles highlighted with their respective sentiment color. The user may click a circle to display tweets containing that word. A trendline is also created, displaying in a chart the number of tweets per day, throughout the two years analyzed. Finally, the main topics identified are shown, displaying the identifying set of words for each topic.",
+      "score": 0.03007688828584351,
+      "dense_score": 0.308233380317688,
+      "bm25_score": 1.5991626626910584,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1607.00167:c0004",
+      "paper_id": "1607.00167",
+      "paper_title": "SentiBubbles: Topic Modeling and Sentiment Visualization of Entity-centric Tweets",
+      "section": "Tweets Collection",
+      "paragraph_ids": [
+        "1607.00167:s3:p0"
+      ],
+      "paragraph_texts": {
+        "1607.00167:s3:p0": "Figure 1 depicts an overview of the data mining process pipeline applied in this work. To collect and process raw Twitter data, we use an online reputation monitoring platform BIBREF5 which can be used by researchers interested in tracking entities on the web. It collects tweets from a pre-defined sample of users and applies named entity disambiguation BIBREF6 . In this particular scenario, we use tweets from January 2014 to December 2015. In order to extract tweets related to an entity, two main characteristics must be defined: its canonical name, that should clearly identify it (e.g. “Cristiano Ronaldo\") and a set of keywords that most likely refer to that particular entity when mentioned in a sentence (e.g.“Ronaldo\", “CR7\"). Entity related data is provided from a knowledge base of Portuguese entities. These can then be used to retrieve tweets from that entity, by selecting the ones that contain one or more of these keywords."
+      },
+      "page_number": null,
+      "token_count": 210,
+      "text": "Figure 1 depicts an overview of the data mining process pipeline applied in this work. To collect and process raw Twitter data, we use an online reputation monitoring platform BIBREF5 which can be used by researchers interested in tracking entities on the web. It collects tweets from a pre-defined sample of users and applies named entity disambiguation BIBREF6 . In this particular scenario, we use tweets from January 2014 to December 2015. In order to extract tweets related to an entity, two main characteristics must be defined: its canonical name, that should clearly identify it (e.g. “Cristiano Ronaldo\") and a set of keywords that most likely refer to that particular entity when mentioned in a sentence (e.g.“Ronaldo\", “CR7\"). Entity related data is provided from a knowledge base of Portuguese entities. These can then be used to retrieve tweets from that entity, by selecting the ones that contain one or more of these keywords.",
+      "score": 0.02964426877470356,
+      "dense_score": 0.2851752042770386,
+      "bm25_score": 2.363133731397632,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1607.00167:c0006",
+      "paper_id": "1607.00167",
+      "paper_title": "SentiBubbles: Topic Modeling and Sentiment Visualization of Entity-centric Tweets",
+      "section": "Tweets Pre-processing",
+      "paragraph_ids": [
+        "1607.00167:s4:p6"
+      ],
+      "paragraph_texts": {
+        "1607.00167:s4:p6": "These steps serve the purpose of sanitizing and improving the text, as well as eliminating some words that may undermine the results of the remaining steps. The remaining words are then stored, organized by entity and day, e.g. all of the words in tweets related to Cristiano Ronaldo on the 10th of July, 2015."
+      },
+      "page_number": null,
+      "token_count": 54,
+      "text": "as eliminating some words that may undermine the results of the remaining steps. The remaining words are then stored, organized by entity and day, e.g. all of the words in tweets related to Cristiano Ronaldo on the 10th of July, 2015.",
+      "score": 0.014925373134328358,
+      "dense_score": 0.3064759373664856,
+      "bm25_score": 0.0,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 2,
+  "spans": 0,
+  "stop": "budget exhausted",
+  "plan": {
+    "task": "qa",
+    "question": "What model was used for sentiment analysis?",
+    "jobs": [
+      {
+        "paper_id": "1607.00167",
+        "dimension": "model",
+        "query": "What model was used for sentiment analysis?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What model was used for sentiment analysis?",
+      "output": {
+        "task": "qa",
+        "question": "What model was used for sentiment analysis?",
+        "jobs": [
+          {
+            "paper_id": "1607.00167",
+            "dimension": "model",
+            "query": "What model was used for sentiment analysis?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "What model was used for sentiment analysis?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1607.00167",
+        "section": null
+      },
+      "output": [
+        "1607.00167:c0008",
+        "1607.00167:c0002",
+        "1607.00167:c0001",
+        "1607.00167:c0003",
+        "1607.00167:c0007"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1607.00167",
+        "dimension": "model",
+        "query": "What model was used for sentiment analysis?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1607.00167:c0008",
+          "1607.00167:c0002",
+          "1607.00167:c0001",
+          "1607.00167:c0003",
+          "1607.00167:c0007"
+        ],
+        "reason": "model: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "retry",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "What model was used for sentiment analysis? Which neural model or language model is used?",
+        "method": "hybrid",
+        "top_k": 10,
+        "paper_id": "1607.00167",
+        "section": null
+      },
+      "output": [
+        "1607.00167:c0002",
+        "1607.00167:c0008",
+        "1607.00167:c0001",
+        "1607.00167:c0007",
+        "1607.00167:c0003",
+        "1607.00167:c0000",
+        "1607.00167:c0005",
+        "1607.00167:c0009",
+        "1607.00167:c0004",
+        "1607.00167:c0006"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1607.00167",
+        "dimension": "model",
+        "query": "What model was used for sentiment analysis?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1607.00167:c0002",
+          "1607.00167:c0008",
+          "1607.00167:c0001",
+          "1607.00167:c0007",
+          "1607.00167:c0003",
+          "1607.00167:c0000",
+          "1607.00167:c0005",
+          "1607.00167:c0009",
+          "1607.00167:c0004",
+          "1607.00167:c0006"
+        ],
+        "reason": "model: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": []
+      },
+      "output": {
+        "raw_answer": "",
+        "fallback": false,
+        "citation_mode": "Abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": false,
+        "cited_ids": [],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1607.00167",
+      "dimension": "model",
+      "found": false
+    }
+  ],
+  "retry_count": 1,
+  "elapsed_seconds": 0.042,
+  "verification_enabled": true,
+  "trace_id": "e61ec92d6c30",
+  "timestamp_utc": "2026-12-20T15:53:32.500711+00:00"
+}

@@ -1,0 +1,446 @@
+{
+  "answer": "For English, we use the model trained only on English data, whereas for all other languages we use the multilingual model. [E1]",
+  "answer_body": "For English, we use the model trained only on English data, whereas for all other languages we use the multilingual model.",
+  "answer_type": "Extractive answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "1908.09892:c0016",
+      "paper_id": "1908.09892",
+      "paper_title": "Does BERT agree? Evaluating knowledge of structure dependence through agreement relations",
+      "section": "Experiment",
+      "paragraph_ids": [
+        "1908.09892:s6:p1"
+      ],
+      "paragraph_texts": {
+        "1908.09892:s6:p0": "Our experiment is designed to measure BERT's ability to model syntactic structure. Our experimental set up is an adaptation of that of BIBREF17. As in previous work, we mask one word involved in an agreement relation and ask BERT to predict it. BIBREF17, following BIBREF13, considered a correct prediction to be one in which the masked word receives a higher probability than other inflected forms of the lemma. For example, when dogs is masked, a correct response gives more probability to dogs than dog. This evaluation leaves open the possibility that selectional restrictions or frequency are responsible for the results rather than sensitivity to syntactic structure BIBREF11. To remove this possibility, we take into account all words of the same part-of-speech as the masked word. Concretely, we consider a correct prediction to be one in which the average probability of all possible correct words is higher than that of all incorrect words. By “correct words”, we mean words with the exact same feature values and the same part of speech as the masked word. By “incorrect words”, we mean words of the same part of speech as the masked word but that differ from the masked word with respect to at least one feature value. We ignore cloze examples in which there are fewer than 10 possible correct and 10 incorrect answers in our feature data. The average example in our cloze data is evaluated using 1,468 words, compared with 2 in BIBREF17.",
+        "1908.09892:s6:p1": "Following BIBREF17, we use the pre-trained BERT models from the original authors, but through the PyTorch implementation. BIBREF17 showed that in his experiments the base BERT model performed better than the larger model, so we restrict our attention to the base model. For English, we use the model trained only on English data, whereas for all other languages we use the multilingual model."
+      },
+      "page_number": null,
+      "token_count": 210,
+      "text": "For English, we use the model trained only on English data, whereas for all other languages we use the multilingual model.",
+      "score": 0.02964426877470356,
+      "dense_score": 0.556769847869873,
+      "bm25_score": 3.143430598582563,
+      "method": "hybrid",
+      "quotes": [
+        "For English, we use the model trained only on English data, whereas for all other languages we use the multilingual model."
+      ]
+    }
+  },
+  "raw_answer": "No, single-language BERT does not outperform multilingual BERT.",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Extractive answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "context": [
+    {
+      "chunk_id": "1908.09892:c0017",
+      "paper_id": "1908.09892",
+      "paper_title": "Does BERT agree? Evaluating knowledge of structure dependence through agreement relations",
+      "section": "Results",
+      "paragraph_ids": [
+        "1908.09892:s7:p0",
+        "1908.09892:s7:p1",
+        "1908.09892:s7:p2"
+      ],
+      "paragraph_texts": {
+        "1908.09892:s7:p0": "Overall, BERT performs well on our experimental task, suggesting that it is able to model syntactic structure. BERT was correct in 94.3% of all cloze examples. This high performance is found across all four types of agreement relations. Figure FIGREF13 shows that BERT performed above 90% accuracy in each type. Performance is best on determiner and attributive agreement relations, while worst on subject-verb and predicate adjective.",
+        "1908.09892:s7:p1": "In figure FIGREF14, we see BERT's performance for each language. BERT performs well for the majority of languages, although some fare much worse than others. It is important to note that it is an unfair comparison because even though the datasets were curated using the same methodology, each language's dataset is different. It is possible, for example, that the examples we have for Basque are simply harder than they are for Portuguese.",
+        "1908.09892:s7:p2": "Finally, we ask how BERT's performance is affected by distance between the controller and the target, as well as the number of distractors. Figure FIGREF15 shows BERT's performance, aggregated over all languages and types, as a function of the distance involved in the agreement, while figure FIGREF16 shows the same for number of distractors. There is a slight but consistent decrease in performance as the distance and the number of distractors increase. The decline in performance begins later in figure FIGREF16 but drops more rapidly once it does."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Overall, BERT performs well on our experimental task, suggesting that it is able to model syntactic structure. BERT was correct in 94.3% of all cloze examples. This high performance is found across all four types of agreement relations. Figure FIGREF13 shows that BERT performed above 90% accuracy in each type. Performance is best on determiner and attributive agreement relations, while worst on subject-verb and predicate adjective.\n\nIn figure FIGREF14, we see BERT's performance for each language. BERT performs well for the majority of languages, although some fare much worse than others. It is important to note that it is an unfair comparison because even though the datasets were curated using the same methodology, each language's dataset is different. It is possible, for example, that the examples we have for Basque are simply harder than they are for Portuguese.\n\nFinally, we ask how BERT's performance is affected by distance between the controller and the target, as well as the number of distractors. Figure FIGREF15 shows BERT'",
+      "score": 0.030679156908665108,
+      "dense_score": 0.7193569540977478,
+      "bm25_score": 2.261533206790298,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.09892:c0000",
+      "paper_id": "1908.09892",
+      "paper_title": "Does BERT agree? Evaluating knowledge of structure dependence through agreement relations",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1908.09892:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1908.09892:s0:p0": "Learning representations that accurately model semantics is an important goal of natural language processing research. Many semantic phenomena depend on syntactic structure. Recent work examines the extent to which state-of-the-art models for pre-training representations, such as BERT, capture such structure-dependent phenomena, but is largely restricted to one phenomenon in English: number agreement between subjects and verbs. We evaluate BERT's sensitivity to four types of structure-dependent agreement relations in a new semi-automatically curated dataset across 26 languages. We show that both the single-language and multilingual BERT models capture syntax-sensitive agreement patterns well in general, but we also highlight the specific linguistic contexts in which their performance degrades."
+      },
+      "page_number": null,
+      "token_count": 143,
+      "text": "Learning representations that accurately model semantics is an important goal of natural language processing research. Many semantic phenomena depend on syntactic structure. Recent work examines the extent to which state-of-the-art models for pre-training representations, such as BERT, capture such structure-dependent phenomena, but is largely restricted to one phenomenon in English: number agreement between subjects and verbs. We evaluate BERT's sensitivity to four types of structure-dependent agreement relations in a new semi-automatically curated dataset across 26 languages. We show that both the single-language and multilingual BERT models capture syntax-sensitive agreement patterns well in general, but we also highlight the specific linguistic contexts in which their performance degrades.",
+      "score": 0.03047794966520434,
+      "dense_score": 0.5535101890563965,
+      "bm25_score": 5.631280654770688,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.09892:c0002",
+      "paper_id": "1908.09892",
+      "paper_title": "Does BERT agree? Evaluating knowledge of structure dependence through agreement relations",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1908.09892:s1:p0",
+        "1908.09892:s1:p1",
+        "1908.09892:s1:p2"
+      ],
+      "paragraph_texts": {
+        "1908.09892:s1:p0": "Learning general-purpose sentence representations which accurately model sentential semantic content is a current goal of natural language processing research BIBREF0, BIBREF1, BIBREF2, BIBREF3. A prominent and successful approach is to pre-train neural networks to encode sentences into fixed length vectors BIBREF4, BIBREF5, with common architecture choices based on recurrent neural networks BIBREF6, BIBREF7, convolutional neural networks, or transformers BIBREF8. Many core linguistic phenomena that one would like to model in general-purpose sentence representations depend on syntactic structure BIBREF9, BIBREF10. Despite the fact that none of the aforementioned architectures have explicit syntactic structural representations, there is some evidence that these models can approximate such structure-dependent phenomena under certain conditions BIBREF11, BIBREF12, BIBREF13, BIBREF14, in addition to their widespread success in practical tasks.",
+        "1908.09892:s1:p1": "The recently introduced BERT model BIBREF15, which is based on transformers, achieves state-of-the-art results on eleven natural language processing tasks. In this work, we assess BERT's ability to learn structure-dependent linguistic phenomena of agreement relations. To test whether BERT is sensitive to agreement relations, we use the cloze test BIBREF16, in which we mask out one of two words in an agreement relation and ask BERT to predict the masked word, one of the two tasks on which BERT is initially trained.",
+        "1908.09892:s1:p2": "BIBREF17 adapted the experimental setup of BIBREF13, BIBREF11 and BIBREF18 to use the cloze test to assess BERT's sensitivity to number agreement in English subject-verb agreement relations. The results showed that the single-language BERT model performed surprisingly well at this task (above 80% accuracy in all experiments), even when there were multiple “distractors” in the sentence (other nouns that differed from the subject in number). This suggests that BERT is actually learning to approximate structure-dependent computation, and not simply relying on flawed heuristics."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "BREF12, BIBREF13, BIBREF14, in addition to their widespread success in practical tasks.\n\nThe recently introduced BERT model BIBREF15, which is based on transformers, achieves state-of-the-art results on eleven natural language processing tasks. In this work, we assess BERT's ability to learn structure-dependent linguistic phenomena of agreement relations. To test whether BERT is sensitive to agreement relations, we use the cloze test BIBREF16, in which we mask out one of two words in an agreement relation and ask BERT to predict the masked word, one of the two tasks on which BERT is initially trained.\n\nBIBREF17 adapted the experimental setup of BIBREF13, BIBREF11 and BIBREF18 to use the cloze test to assess BERT's sensitivity to number agreement in English subject-verb agreement relations. The results showed that the single-language BERT model performed surprisingly well at this task (above 80% accuracy in all experiments), even when there were multiple “distractors” in the sentence (",
+      "score": 0.030090497737556562,
+      "dense_score": 0.5593311786651611,
+      "bm25_score": 3.615108844731871,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.09892:c0003",
+      "paper_id": "1908.09892",
+      "paper_title": "Does BERT agree? Evaluating knowledge of structure dependence through agreement relations",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1908.09892:s1:p2",
+        "1908.09892:s1:p3",
+        "1908.09892:s1:p4"
+      ],
+      "paragraph_texts": {
+        "1908.09892:s1:p2": "BIBREF17 adapted the experimental setup of BIBREF13, BIBREF11 and BIBREF18 to use the cloze test to assess BERT's sensitivity to number agreement in English subject-verb agreement relations. The results showed that the single-language BERT model performed surprisingly well at this task (above 80% accuracy in all experiments), even when there were multiple “distractors” in the sentence (other nouns that differed from the subject in number). This suggests that BERT is actually learning to approximate structure-dependent computation, and not simply relying on flawed heuristics.",
+        "1908.09892:s1:p3": "However, English subject-verb agreement is a rather restricted phenomenon, with the majority of verbs having only two inflected forms and only one morphosyntactic feature (number) involved. To what extent does Goldberg's BIBREF17 result hold for subject-verb agreement in other languages, including more morphologically rich ones, as well as for other types of agreement relations? Building on Goldberg's BIBREF17 work, we expand the experiment to 26 languages and four types of agreement relations, which include more challenging examples.",
+        "1908.09892:s1:p4": "In Section 2, we define what is meant by agreement relations and outline the particular agreement relations under study. Section 3 introduces our newly curated cross-linguistic dataset of agreement relations, while section 4 discusses our experimental setup. We report the results of our experiments in section 5. All data and code are available at https://github.com/geoffbacon/does-bert-agree."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": ". The results showed that the single-language BERT model performed surprisingly well at this task (above 80% accuracy in all experiments), even when there were multiple “distractors” in the sentence (other nouns that differed from the subject in number). This suggests that BERT is actually learning to approximate structure-dependent computation, and not simply relying on flawed heuristics.\n\nHowever, English subject-verb agreement is a rather restricted phenomenon, with the majority of verbs having only two inflected forms and only one morphosyntactic feature (number) involved. To what extent does Goldberg's BIBREF17 result hold for subject-verb agreement in other languages, including more morphologically rich ones, as well as for other types of agreement relations? Building on Goldberg's BIBREF17 work, we expand the experiment to 26 languages and four types of agreement relations, which include more challenging examples.\n\nIn Section 2, we define what is meant by agreement relations and outline the particular agreement relations under study. Section 3 introduces our newly curated cross-linguistic dataset of agreement",
+      "score": 0.030090497737556562,
+      "dense_score": 0.5768464803695679,
+      "bm25_score": 2.73133822963137,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.09892:c0027",
+      "paper_id": "1908.09892",
+      "paper_title": "Does BERT agree? Evaluating knowledge of structure dependence through agreement relations",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1908.09892:caption4"
+      ],
+      "paragraph_texts": {
+        "1908.09892:caption4": "Figure 2: Accuracy per language aggregated across all four agreement types. In all 26 languages, BERT performs above 60% accuracy. In most languages BERT performs above 90% accuracy, although performance is significantly lower for a handful of languages. Error bars are bootstrapped 95% confidence intervals."
+      },
+      "page_number": null,
+      "token_count": 58,
+      "text": "Figure 2: Accuracy per language aggregated across all four agreement types. In all 26 languages, BERT performs above 60% accuracy. In most languages BERT performs above 90% accuracy, although performance is significantly lower for a handful of languages. Error bars are bootstrapped 95% confidence intervals.",
+      "score": 0.029827662395050816,
+      "dense_score": 0.6721718311309814,
+      "bm25_score": 2.069218569263898,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.09892:c0016",
+      "paper_id": "1908.09892",
+      "paper_title": "Does BERT agree? Evaluating knowledge of structure dependence through agreement relations",
+      "section": "Experiment",
+      "paragraph_ids": [
+        "1908.09892:s6:p0",
+        "1908.09892:s6:p1"
+      ],
+      "paragraph_texts": {
+        "1908.09892:s6:p0": "Our experiment is designed to measure BERT's ability to model syntactic structure. Our experimental set up is an adaptation of that of BIBREF17. As in previous work, we mask one word involved in an agreement relation and ask BERT to predict it. BIBREF17, following BIBREF13, considered a correct prediction to be one in which the masked word receives a higher probability than other inflected forms of the lemma. For example, when dogs is masked, a correct response gives more probability to dogs than dog. This evaluation leaves open the possibility that selectional restrictions or frequency are responsible for the results rather than sensitivity to syntactic structure BIBREF11. To remove this possibility, we take into account all words of the same part-of-speech as the masked word. Concretely, we consider a correct prediction to be one in which the average probability of all possible correct words is higher than that of all incorrect words. By “correct words”, we mean words with the exact same feature values and the same part of speech as the masked word. By “incorrect words”, we mean words of the same part of speech as the masked word but that differ from the masked word with respect to at least one feature value. We ignore cloze examples in which there are fewer than 10 possible correct and 10 incorrect answers in our feature data. The average example in our cloze data is evaluated using 1,468 words, compared with 2 in BIBREF17.",
+        "1908.09892:s6:p1": "Following BIBREF17, we use the pre-trained BERT models from the original authors, but through the PyTorch implementation. BIBREF17 showed that in his experiments the base BERT model performed better than the larger model, so we restrict our attention to the base model. For English, we use the model trained only on English data, whereas for all other languages we use the multilingual model."
+      },
+      "page_number": null,
+      "token_count": 210,
+      "text": "of all possible correct words is higher than that of all incorrect words. By “correct words”, we mean words with the exact same feature values and the same part of speech as the masked word. By “incorrect words”, we mean words of the same part of speech as the masked word but that differ from the masked word with respect to at least one feature value. We ignore cloze examples in which there are fewer than 10 possible correct and 10 incorrect answers in our feature data. The average example in our cloze data is evaluated using 1,468 words, compared with 2 in BIBREF17.\n\nFollowing BIBREF17, we use the pre-trained BERT models from the original authors, but through the PyTorch implementation. BIBREF17 showed that in his experiments the base BERT model performed better than the larger model, so we restrict our attention to the base model. For English, we use the model trained only on English data, whereas for all other languages we use the multilingual model.",
+      "score": 0.02964426877470356,
+      "dense_score": 0.556769847869873,
+      "bm25_score": 3.143430598582563,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.09892:c0021",
+      "paper_id": "1908.09892",
+      "paper_title": "Does BERT agree? Evaluating knowledge of structure dependence through agreement relations",
+      "section": "Conclusions & future work",
+      "paragraph_ids": [
+        "1908.09892:s9:p0"
+      ],
+      "paragraph_texts": {
+        "1908.09892:s9:p0": "Core linguistic phenomena depend on syntactic structure. Yet current state-of-the-art models in language representations, such as BERT, do not have explicit syntactic structural representations. Previous work by BIBREF17 showed that BERT captures English subject-verb number agreement well despite this lack of explicit structural representation. We replicated this result using a different evaluation methodology that addresses shortcomings in the original methodology and expanded the study to 26 languages. Our study further broadened existing work by considering the most cross-linguistically common agreement types as well as the most common morphosyntactic features. The main result of this expansion into more languages, types and features is that BERT, without explicit syntactic structure, is still able to capture syntax-sensitive agreement patterns well. However, our analysis highlights an important qualification of this result. We showed that BERT's ability to model syntax-sensitive agreement relations decreases slightly as the dependency becomes longer range, and as the number of distractors increases. We release our new curated cross-linguistic datasets and code in the hope that it is useful to future research that may probe why this pattern appears."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Core linguistic phenomena depend on syntactic structure. Yet current state-of-the-art models in language representations, such as BERT, do not have explicit syntactic structural representations. Previous work by BIBREF17 showed that BERT captures English subject-verb number agreement well despite this lack of explicit structural representation. We replicated this result using a different evaluation methodology that addresses shortcomings in the original methodology and expanded the study to 26 languages. Our study further broadened existing work by considering the most cross-linguistically common agreement types as well as the most common morphosyntactic features. The main result of this expansion into more languages, types and features is that BERT, without explicit syntactic structure, is still able to capture syntax-sensitive agreement patterns well. However, our analysis highlights an important qualification of this result. We showed that BERT's ability to model syntax-sensitive agreement relations decreases slightly as the dependency becomes longer range, and as the number of distractors increases. We release our new curated cross-linguistic datasets and code in the hope that",
+      "score": 0.0293236301369863,
+      "dense_score": 0.5458133816719055,
+      "bm25_score": 3.644936460239234,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.09892:c0010",
+      "paper_id": "1908.09892",
+      "paper_title": "Does BERT agree? Evaluating knowledge of structure dependence through agreement relations",
+      "section": "Data",
+      "paragraph_ids": [
+        "1908.09892:s3:p0",
+        "1908.09892:s3:p1"
+      ],
+      "paragraph_texts": {
+        "1908.09892:s3:p0": "Our study requires two types of data. First, we need sentences containing agreement relations. We mask out one of the words in the agreement relation and ask BERT to predict the masked word. We are interested in BERT's ability to predict words that respect the agreement relation, that is, words which share the morphosyntactic features of the word with which it agrees. To measure this, we need to know the feature values for each word in BERT's vocabulary. This is our second type of data. Throughout this paper, we refer to the first type of data as the cloze data, and the second as the feature data.",
+        "1908.09892:s3:p1": "In the design of our datasets, we followed two principles. First, we chose data sources that are available across multiple languages, because we are interested in cross-linguistic generality. The languages in this study are those with sufficiently large data sources that also appear in the multilingual BERT model. Second, we use naturally-occurring data (cf. BIBREF18)."
+      },
+      "page_number": null,
+      "token_count": 209,
+      "text": "Our study requires two types of data. First, we need sentences containing agreement relations. We mask out one of the words in the agreement relation and ask BERT to predict the masked word. We are interested in BERT's ability to predict words that respect the agreement relation, that is, words which share the morphosyntactic features of the word with which it agrees. To measure this, we need to know the feature values for each word in BERT's vocabulary. This is our second type of data. Throughout this paper, we refer to the first type of data as the cloze data, and the second as the feature data.\n\nIn the design of our datasets, we followed two principles. First, we chose data sources that are available across multiple languages, because we are interested in cross-linguistic generality. The languages in this study are those with sufficiently large data sources that also appear in the multilingual BERT model. Second, we use naturally-occurring data (cf. BIBREF18).",
+      "score": 0.029030910609857977,
+      "dense_score": 0.499062180519104,
+      "bm25_score": 3.6623325619367755,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.09892:c0025",
+      "paper_id": "1908.09892",
+      "paper_title": "Does BERT agree? Evaluating knowledge of structure dependence through agreement relations",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1908.09892:caption2"
+      ],
+      "paragraph_texts": {
+        "1908.09892:caption2": "Figure 1: Accuracy per agreement type aggregated across all languages. In all four types, BERT performed above 90% accuracy. Accuracy is slightly lower for predicate adjectives and subject-verb agreement relations, which typically have longer distance dependencies. Error bars are bootstrapped 95% confidence intervals."
+      },
+      "page_number": null,
+      "token_count": 60,
+      "text": "Figure 1: Accuracy per agreement type aggregated across all languages. In all four types, BERT performed above 90% accuracy. Accuracy is slightly lower for predicate adjectives and subject-verb agreement relations, which typically have longer distance dependencies. Error bars are bootstrapped 95% confidence intervals.",
+      "score": 0.029030910609857977,
+      "dense_score": 0.6130441427230835,
+      "bm25_score": 1.623744278393199,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.09892:c0014",
+      "paper_id": "1908.09892",
+      "paper_title": "Does BERT agree? Evaluating knowledge of structure dependence through agreement relations",
+      "section": "Data ::: Feature data",
+      "paragraph_ids": [
+        "1908.09892:s5:p1"
+      ],
+      "paragraph_texts": {
+        "1908.09892:s5:p1": "In this work, a word can take on a particular bundle of feature values (e.g. singular, feminine and third person) if it appears with those features in either UD or UniMorph. The UniMorph data directly specifies what bundles of feature values a word can take on. For the Universal Dependencies data, we say a word can take on a particular bundle if we ever see it with that bundle of feature values in a Universal Dependencies corpus for that language. Both sources individually allow for a word to have multiple feature bundles (e.g. sheep in English can be singular or plural). In these cases, we keep all possible feature bundles. Finally, we filter out words that do not appear in BERT's vocabulary."
+      },
+      "page_number": null,
+      "token_count": 47,
+      "text": "to have multiple feature bundles (e.g. sheep in English can be singular or plural). In these cases, we keep all possible feature bundles. Finally, we filter out words that do not appear in BERT's vocabulary.",
+      "score": 0.028949545078577336,
+      "dense_score": 0.4485263228416443,
+      "bm25_score": 4.6256076431434705,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 2,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "Do single-language BERT outperforms multilingual BERT?",
+    "jobs": [
+      {
+        "paper_id": "1908.09892",
+        "dimension": "language",
+        "query": "Do single-language BERT outperforms multilingual BERT?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Do single-language BERT outperforms multilingual BERT?",
+      "output": {
+        "task": "qa",
+        "question": "Do single-language BERT outperforms multilingual BERT?",
+        "jobs": [
+          {
+            "paper_id": "1908.09892",
+            "dimension": "language",
+            "query": "Do single-language BERT outperforms multilingual BERT?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "Do single-language BERT outperforms multilingual BERT?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1908.09892",
+        "section": null
+      },
+      "output": [
+        "1908.09892:c0017",
+        "1908.09892:c0000",
+        "1908.09892:c0002",
+        "1908.09892:c0003",
+        "1908.09892:c0027"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.09892",
+        "dimension": "language",
+        "query": "Do single-language BERT outperforms multilingual BERT?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1908.09892:c0017",
+          "1908.09892:c0000",
+          "1908.09892:c0002",
+          "1908.09892:c0003",
+          "1908.09892:c0027"
+        ],
+        "reason": "language: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "retry",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "Do single-language BERT outperforms multilingual BERT?",
+        "method": "hybrid",
+        "top_k": 10,
+        "paper_id": "1908.09892",
+        "section": null
+      },
+      "output": [
+        "1908.09892:c0017",
+        "1908.09892:c0000",
+        "1908.09892:c0002",
+        "1908.09892:c0003",
+        "1908.09892:c0027",
+        "1908.09892:c0016",
+        "1908.09892:c0021",
+        "1908.09892:c0010",
+        "1908.09892:c0025",
+        "1908.09892:c0014"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.09892",
+        "dimension": "language",
+        "query": "Do single-language BERT outperforms multilingual BERT?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1908.09892:c0017",
+          "1908.09892:c0000",
+          "1908.09892:c0002",
+          "1908.09892:c0003",
+          "1908.09892:c0027",
+          "1908.09892:c0021",
+          "1908.09892:c0010",
+          "1908.09892:c0025",
+          "1908.09892:c0014"
+        ],
+        "reason": "language: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "For English, we use the model trained only on English data, whereas for all other languages we use the multilingual model."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1908.09892:c0016"
+        ]
+      },
+      "output": {
+        "raw_answer": "No, single-language BERT does not outperform multilingual BERT.",
+        "fallback": true,
+        "citation_mode": "Extractive answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1908.09892",
+      "dimension": "language",
+      "found": true
+    }
+  ],
+  "retry_count": 1,
+  "elapsed_seconds": 2.634,
+  "verification_enabled": true,
+  "trace_id": "7576821edf2e",
+  "timestamp_utc": "2026-12-20T15:51:17.932266+00:00"
+}

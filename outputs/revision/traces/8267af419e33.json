@@ -1,0 +1,500 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "answer_body": "unanswerable",
+  "answer_type": "Abstention",
+  "sources": {},
+  "raw_answer": "",
+  "generation_error": null,
+  "generation_attempted": false,
+  "abstained": true,
+  "citation_mode": "Abstention",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "1705.09665:c0022",
+      "paper_id": "1705.09665",
+      "paper_title": "Community Identity and User Engagement in a Multi-Community Landscape",
+      "section": "Applying the typology to Reddit",
+      "paragraph_ids": [
+        "1705.09665:s6:p7",
+        "1705.09665:s6:p8"
+      ],
+      "paragraph_texts": {
+        "1705.09665:s6:p7": "Typology output on Reddit. The distribution of INLINEFORM0 and INLINEFORM1 across Reddit communities is shown in Figure FIGREF3 .B, along with examples of communities at the extremes of our typology. We find that interpretable groupings of communities emerge at various points within our axes. For instance, highly distinctive and dynamic communities tend to focus on rapidly-updating interests like sports teams and games, while generic and consistent communities tend to be large “link-sharing” hubs where users generally post content with no clear dominating themes. More examples of communities at the extremes of our typology are shown in Table TABREF9 .",
+        "1705.09665:s6:p8": "We note that these groupings capture abstract properties of a community's content that go beyond its topic. For instance, our typology relates topically contrasting communities such as yugioh (which is about a popular trading card game) and Seahawks through the shared trait that their content is particularly distinctive. Additionally, the axes can clarify differences between topically similar communities: while startrek and thewalkingdead both focus on TV shows, startrek is less dynamic than the median community, while thewalkingdead is among the most dynamic communities, as the show was still airing during the years considered."
+      },
+      "page_number": null,
+      "token_count": 130,
+      "text": "in Table TABREF9 .\n\nWe note that these groupings capture abstract properties of a community's content that go beyond its topic. For instance, our typology relates topically contrasting communities such as yugioh (which is about a popular trading card game) and Seahawks through the shared trait that their content is particularly distinctive. Additionally, the axes can clarify differences between topically similar communities: while startrek and thewalkingdead both focus on TV shows, startrek is less dynamic than the median community, while thewalkingdead is among the most dynamic communities, as the show was still airing during the years considered.",
+      "score": 0.025974025974025976,
+      "dense_score": 0.12726260721683502,
+      "bm25_score": 3.847290731330852,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1705.09665:c0017",
+      "paper_id": "1705.09665",
+      "paper_title": "Community Identity and User Engagement in a Multi-Community Landscape",
+      "section": "Applying the typology to Reddit",
+      "paragraph_ids": [
+        "1705.09665:s6:p0",
+        "1705.09665:s6:p1",
+        "1705.09665:s6:p2",
+        "1705.09665:s6:p3"
+      ],
+      "paragraph_texts": {
+        "1705.09665:s6:p0": "We now explain how our typology can be applied to the particular setting of Reddit, and describe the overall behaviour of our linguistic axes in this context.",
+        "1705.09665:s6:p1": "Dataset description. Reddit is a popular website where users form and participate in discussion-based communities called subreddits. Within these communities, users post content—such as images, URLs, or questions—which often spark vibrant lengthy discussions in thread-based comment sections.",
+        "1705.09665:s6:p2": "The website contains many highly active subreddits with thousands of active subscribers. These communities span an extremely rich variety of topical interests, as represented by the examples described earlier. They also vary along a rich multitude of structural dimensions, such as the number of users, the amount of conversation and social interaction, and the social norms determining which types of content become popular. The diversity and scope of Reddit's multicommunity ecosystem make it an ideal landscape in which to closely examine the relation between varying community identities and social dynamics.",
+        "1705.09665:s6:p3": "Our full dataset consists of all subreddits on Reddit from January 2013 to December 2014, for which there are at least 500 words in the vocabulary used to estimate our measures, in at least 4 months of the subreddit's history. We compute our measures over the comments written by users in a community in time windows of months, for each sufficiently active month, and manually remove communities where the bulk of the contributions are in a foreign language. This results in 283 communities ( INLINEFORM0 ), for a total of 4,872 community-months ( INLINEFORM1 )."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We now explain how our typology can be applied to the particular setting of Reddit, and describe the overall behaviour of our linguistic axes in this context.\n\nDataset description. Reddit is a popular website where users form and participate in discussion-based communities called subreddits. Within these communities, users post content—such as images, URLs, or questions—which often spark vibrant lengthy discussions in thread-based comment sections.\n\nThe website contains many highly active subreddits with thousands of active subscribers. These communities span an extremely rich variety of topical interests, as represented by the examples described earlier. They also vary along a rich multitude of structural dimensions, such as the number of users, the amount of conversation and social interaction, and the social norms determining which types of content become popular. The diversity and scope of Reddit's multicommunity ecosystem make it an ideal landscape in which to closely examine the relation between varying community identities and social dynamics.\n\nOur full dataset consists of all subreddits on Reddit from January 2013 to December 2014, for which there",
+      "score": 0.028006267136701922,
+      "dense_score": 0.061264023184776306,
+      "bm25_score": 4.532994860495178,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1705.09665:c0027",
+      "paper_id": "1705.09665",
+      "paper_title": "Community Identity and User Engagement in a Multi-Community Landscape",
+      "section": "Community-type and monthly retention",
+      "paragraph_ids": [
+        "1705.09665:s8:p2"
+      ],
+      "paragraph_texts": {
+        "1705.09665:s8:p2": "Importantly, we find that in the task of predicting community-level user retention our identity-based typology holds additional predictive value on top of strong baseline features based on community-size (# contributing users) and activity levels (mean # contributions per user), which are commonly used for churn prediction BIBREF7 . We compared out-of-sample predictive performance via leave-one-community-out cross validation using random forest regressors with ensembles of size 100, and otherwise default hyperparameters BIBREF26 . A model predicting average monthly retention based on a community's average distinctiveness and dynamicity achieves an average mean squared error ( INLINEFORM0 ) of INLINEFORM1 and INLINEFORM2 , while an analogous model predicting based on a community's size and average activity level (both log-transformed) achieves INLINEFORM4 and INLINEFORM5 . The difference between the two models is not statistically significant ( INLINEFORM6 , Wilcoxon signed-rank test). However, combining features from both models results in a large and statistically significant improvement over each independent model ( INLINEFORM7 , INLINEFORM8 , INLINEFORM9 Bonferroni-corrected pairwise Wilcoxon tests). These results indicate that our typology can explain variance in community-level retention rates, and provides information beyond what is present in standard activity-based features."
+      },
+      "page_number": null,
+      "token_count": 131,
+      "text": "analogous model predicting based on a community's size and average activity level (both log-transformed) achieves INLINEFORM4 and INLINEFORM5 . The difference between the two models is not statistically significant ( INLINEFORM6 , Wilcoxon signed-rank test). However, combining features from both models results in a large and statistically significant improvement over each independent model ( INLINEFORM7 , INLINEFORM8 , INLINEFORM9 Bonferroni-corrected pairwise Wilcoxon tests). These results indicate that our typology can explain variance in community-level retention rates, and provides information beyond what is present in standard activity-based features.",
+      "score": 0.026860955056179775,
+      "dense_score": 0.007086494937539101,
+      "bm25_score": 6.417335864189867,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1705.09665:c0025",
+      "paper_id": "1705.09665",
+      "paper_title": "Community Identity and User Engagement in a Multi-Community Landscape",
+      "section": "Community-type and monthly retention",
+      "paragraph_ids": [
+        "1705.09665:s8:p0",
+        "1705.09665:s8:p1",
+        "1705.09665:s8:p2"
+      ],
+      "paragraph_texts": {
+        "1705.09665:s8:p0": "We find that dynamic communities, such as Seahawks or starcraft, have substantially higher rates of monthly user retention than more stable communities (Spearman's INLINEFORM0 = 0.70, INLINEFORM1 0.001, computed with community points averaged over months; Figure FIGREF11 .A, left). Similarly, more distinctive communities, like Cooking and Naruto, exhibit moderately higher monthly retention rates than more generic communities (Spearman's INLINEFORM2 = 0.33, INLINEFORM3 0.001; Figure FIGREF11 .A, right).",
+        "1705.09665:s8:p1": "Monthly retention is formally defined as the proportion of users who contribute in month INLINEFORM0 and then return to contribute again in month INLINEFORM1 . Each monthly datapoint is treated as unique and the trends in Figure FIGREF11 show 95% bootstrapped confidence intervals, cluster-resampled at the level of subreddit BIBREF25 , to account for differences in the number of months each subreddit contributes to the data.",
+        "1705.09665:s8:p2": "Importantly, we find that in the task of predicting community-level user retention our identity-based typology holds additional predictive value on top of strong baseline features based on community-size (# contributing users) and activity levels (mean # contributions per user), which are commonly used for churn prediction BIBREF7 . We compared out-of-sample predictive performance via leave-one-community-out cross validation using random forest regressors with ensembles of size 100, and otherwise default hyperparameters BIBREF26 . A model predicting average monthly retention based on a community's average distinctiveness and dynamicity achieves an average mean squared error ( INLINEFORM0 ) of INLINEFORM1 and INLINEFORM2 , while an analogous model predicting based on a community's size and average activity level (both log-transformed) achieves INLINEFORM4 and INLINEFORM5 . The difference between the two models is not statistically significant ( INLINEFORM6 , Wilcoxon signed-rank test). However, combining features from both models results in a large and statistically significant improvement over each independent model ( INLINEFORM7 , INLINEFORM8 , INLINEFORM9 Bonferroni-corrected pairwise Wilcoxon tests). These results indicate that our typology can explain variance in community-level retention rates, and provides information beyond what is present in standard activity-based features."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We find that dynamic communities, such as Seahawks or starcraft, have substantially higher rates of monthly user retention than more stable communities (Spearman's INLINEFORM0 = 0.70, INLINEFORM1 0.001, computed with community points averaged over months; Figure FIGREF11 .A, left). Similarly, more distinctive communities, like Cooking and Naruto, exhibit moderately higher monthly retention rates than more generic communities (Spearman's INLINEFORM2 = 0.33, INLINEFORM3 0.001; Figure FIGREF11 .A, right).\n\nMonthly retention is formally defined as the proportion of users who contribute in month INLINEFORM0 and then return to contribute again in month INLINEFORM1 . Each monthly datapoint is treated as unique and the trends in Figure FIGREF11 show 95% bootstrapped confidence intervals, cluster-resampled at the level of subreddit BIBREF25 , to account for differences in the number of months each subreddit contributes to the data.\n\nImportantly, we find that in the task of predicting community-",
+      "score": 0.02684684684684685,
+      "dense_score": 0.03509800508618355,
+      "bm25_score": 5.268772505762882,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1705.09665:c0034",
+      "paper_id": "1705.09665",
+      "paper_title": "Community Identity and User Engagement in a Multi-Community Landscape",
+      "section": "Community identity and acculturation",
+      "paragraph_ids": [
+        "1705.09665:s10:p7",
+        "1705.09665:s10:p8"
+      ],
+      "paragraph_texts": {
+        "1705.09665:s10:p7": "Figure FIGREF13 .A shows that the acculturation gap varies substantially with how distinctive and dynamic a community is. Highly distinctive communities have far higher acculturation gaps, while dynamicity exhibits a non-linear relationship: relatively stable communities have a higher linguistic `entry barrier', as do very dynamic ones. Thus, in communities like IAmA (a general Q&A forum) that are very generic, with content that is highly, but not extremely dynamic, outsiders are at no disadvantage in matching the community's language. In contrast, the acculturation gap is large in stable, distinctive communities like Cooking that have consistent community-specific language. The gap is also large in extremely dynamic communities like Seahawks, which perhaps require more attention or interest on the part of active users to keep up-to-date with recent trends in content.",
+        "1705.09665:s10:p8": "These results show that phenomena like the acculturation gap, which were previously observed in individual communities BIBREF28 , BIBREF5 , cannot be easily generalized to a larger, heterogeneous set of communities. At the same time, we see that structuring the space of possible communities enables us to observe systematic patterns in how such phenomena vary."
+      },
+      "page_number": null,
+      "token_count": 166,
+      "text": ") that are very generic, with content that is highly, but not extremely dynamic, outsiders are at no disadvantage in matching the community's language. In contrast, the acculturation gap is large in stable, distinctive communities like Cooking that have consistent community-specific language. The gap is also large in extremely dynamic communities like Seahawks, which perhaps require more attention or interest on the part of active users to keep up-to-date with recent trends in content.\n\nThese results show that phenomena like the acculturation gap, which were previously observed in individual communities BIBREF28 , BIBREF5 , cannot be easily generalized to a larger, heterogeneous set of communities. At the same time, we see that structuring the space of possible communities enables us to observe systematic patterns in how such phenomena vary.",
+      "score": 0.026785714285714288,
+      "dense_score": 0.024433042854070663,
+      "bm25_score": 5.446094296066031,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1705.09665:c0016",
+      "paper_id": "1705.09665",
+      "paper_title": "Community Identity and User Engagement in a Multi-Community Landscape",
+      "section": "Community-level measures",
+      "paragraph_ids": [
+        "1705.09665:s5:p0",
+        "1705.09665:s5:p1",
+        "1705.09665:s5:p2",
+        "1705.09665:s5:p3"
+      ],
+      "paragraph_texts": {
+        "1705.09665:s5:p0": "Having described these word-level measures, we now proceed to establish the primary axes of our typology:",
+        "1705.09665:s5:p1": "Distinctiveness. A community with a very distinctive identity will tend to have distinctive interests, expressed through specialized language. Formally, we define the distinctiveness of a community INLINEFORM0 as the average specificity of all utterances in INLINEFORM1 . We refer to a community with a less distinctive identity as being generic.",
+        "1705.09665:s5:p2": "Dynamicity. A highly dynamic community constantly shifts interests from one time window to another, and these temporal variations are reflected in its use of volatile language. Formally, we define the dynamicity of a community INLINEFORM0 as the average volatility of all utterances in INLINEFORM1 . We refer to a community whose language is relatively consistent throughout time as being stable.",
+        "1705.09665:s5:p3": "In our subsequent analyses, we focus mostly on examing the average distinctiveness and dynamicity of a community over time, denoted INLINEFORM0 and INLINEFORM1 ."
+      },
+      "page_number": null,
+      "token_count": 192,
+      "text": "Having described these word-level measures, we now proceed to establish the primary axes of our typology:\n\nDistinctiveness. A community with a very distinctive identity will tend to have distinctive interests, expressed through specialized language. Formally, we define the distinctiveness of a community INLINEFORM0 as the average specificity of all utterances in INLINEFORM1 . We refer to a community with a less distinctive identity as being generic.\n\nDynamicity. A highly dynamic community constantly shifts interests from one time window to another, and these temporal variations are reflected in its use of volatile language. Formally, we define the dynamicity of a community INLINEFORM0 as the average volatility of all utterances in INLINEFORM1 . We refer to a community whose language is relatively consistent throughout time as being stable.\n\nIn our subsequent analyses, we focus mostly on examing the average distinctiveness and dynamicity of a community over time, denoted INLINEFORM0 and INLINEFORM1 .",
+      "score": 0.0315136476426799,
+      "dense_score": 0.10095696151256561,
+      "bm25_score": 7.04563926537055,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1705.09665:c0015",
+      "paper_id": "1705.09665",
+      "paper_title": "Community Identity and User Engagement in a Multi-Community Landscape",
+      "section": "Language-based formalization",
+      "paragraph_ids": [
+        "1705.09665:s4:p7",
+        "1705.09665:s4:p8"
+      ],
+      "paragraph_texts": {
+        "1705.09665:s4:p7": "A word INLINEFORM0 is volatile at time INLINEFORM1 in INLINEFORM2 if it occurs more frequently at INLINEFORM3 than in the entire history INLINEFORM4 , behaving as a fad within a small window of time. A word that occurs with similar frequency across time, and hence has INLINEFORM5 close to 0, is said to be stable.",
+        "1705.09665:s4:p8": "Extending to utterances. Using our word-level primitives, we define the specificity of an utterance INLINEFORM0 in INLINEFORM1 , INLINEFORM2 as the average specificity of each word in the utterance. The volatility of utterances is defined analogously."
+      },
+      "page_number": null,
+      "token_count": 61,
+      "text": "be stable.\n\nExtending to utterances. Using our word-level primitives, we define the specificity of an utterance INLINEFORM0 in INLINEFORM1 , INLINEFORM2 as the average specificity of each word in the utterance. The volatility of utterances is defined analogously.",
+      "score": 0.030679156908665108,
+      "dense_score": 0.07493238896131516,
+      "bm25_score": 7.480542632640072,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1705.09665:c0013",
+      "paper_id": "1705.09665",
+      "paper_title": "Community Identity and User Engagement in a Multi-Community Landscape",
+      "section": "Language-based formalization",
+      "paragraph_ids": [
+        "1705.09665:s4:p2",
+        "1705.09665:s4:p3",
+        "1705.09665:s4:p4",
+        "1705.09665:s4:p5"
+      ],
+      "paragraph_texts": {
+        "1705.09665:s4:p2": "In the following, we use INLINEFORM0 to denote one community within a set INLINEFORM1 of communities, and INLINEFORM2 to denote one time period within the entire history INLINEFORM3 of INLINEFORM4 . We account for temporal as well as inter-community variation by computing word-level measures for each time period of each community's history, INLINEFORM5 . Given a word INLINEFORM6 used within a particular community INLINEFORM7 at time INLINEFORM8 , we define two word-level measures:",
+        "1705.09665:s4:p3": "Specificity. We quantify the specificity INLINEFORM0 of INLINEFORM1 to INLINEFORM2 by calculating the PMI of INLINEFORM3 and INLINEFORM4 , relative to INLINEFORM5 , INLINEFORM6",
+        "1705.09665:s4:p4": "where INLINEFORM0 is INLINEFORM1 's frequency in INLINEFORM2 . INLINEFORM3 is specific to INLINEFORM4 if it occurs more frequently in INLINEFORM5 than in the entire set INLINEFORM6 , hence distinguishing this community from the rest. A word INLINEFORM7 whose occurrence is decoupled from INLINEFORM8 , and thus has INLINEFORM9 close to 0, is said to be generic.",
+        "1705.09665:s4:p5": "We compute values of INLINEFORM0 for each time period INLINEFORM1 in INLINEFORM2 ; in the above description we drop the time-based subscripts for clarity."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "to denote one time period within the entire history INLINEFORM3 of INLINEFORM4 . We account for temporal as well as inter-community variation by computing word-level measures for each time period of each community's history, INLINEFORM5 . Given a word INLINEFORM6 used within a particular community INLINEFORM7 at time INLINEFORM8 , we define two word-level measures:\n\nSpecificity. We quantify the specificity INLINEFORM0 of INLINEFORM1 to INLINEFORM2 by calculating the PMI of INLINEFORM3 and INLINEFORM4 , relative to INLINEFORM5 , INLINEFORM6\n\nwhere INLINEFORM0 is INLINEFORM1 's frequency in INLINEFORM2 . INLINEFORM3 is specific to INLINEFORM4 if it occurs more frequently in INLINEFORM5 than in the entire set INLINEFORM6 , hence distinguishing this community from the rest. A word INLINEFORM7 whose occurrence is decoupled from INLINEFORM8 , and thus has INLINEFORM9 close to 0, is said to be generic.\n\nWe compute values of INLINEFORM0 for each time period INLINEFORM1 in INLINEFORM",
+      "score": 0.029513888888888888,
+      "dense_score": 0.06852228939533234,
+      "bm25_score": 6.055136455981194,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1705.09665:c0014",
+      "paper_id": "1705.09665",
+      "paper_title": "Community Identity and User Engagement in a Multi-Community Landscape",
+      "section": "Language-based formalization",
+      "paragraph_ids": [
+        "1705.09665:s4:p4",
+        "1705.09665:s4:p5",
+        "1705.09665:s4:p6",
+        "1705.09665:s4:p7",
+        "1705.09665:s4:p8"
+      ],
+      "paragraph_texts": {
+        "1705.09665:s4:p4": "where INLINEFORM0 is INLINEFORM1 's frequency in INLINEFORM2 . INLINEFORM3 is specific to INLINEFORM4 if it occurs more frequently in INLINEFORM5 than in the entire set INLINEFORM6 , hence distinguishing this community from the rest. A word INLINEFORM7 whose occurrence is decoupled from INLINEFORM8 , and thus has INLINEFORM9 close to 0, is said to be generic.",
+        "1705.09665:s4:p5": "We compute values of INLINEFORM0 for each time period INLINEFORM1 in INLINEFORM2 ; in the above description we drop the time-based subscripts for clarity.",
+        "1705.09665:s4:p6": "Volatility. We quantify the volatility INLINEFORM0 of INLINEFORM1 to INLINEFORM2 as the PMI of INLINEFORM3 and INLINEFORM4 relative to INLINEFORM5 , the entire history of INLINEFORM6 : INLINEFORM7",
+        "1705.09665:s4:p7": "A word INLINEFORM0 is volatile at time INLINEFORM1 in INLINEFORM2 if it occurs more frequently at INLINEFORM3 than in the entire history INLINEFORM4 , behaving as a fad within a small window of time. A word that occurs with similar frequency across time, and hence has INLINEFORM5 close to 0, is said to be stable.",
+        "1705.09665:s4:p8": "Extending to utterances. Using our word-level primitives, we define the specificity of an utterance INLINEFORM0 in INLINEFORM1 , INLINEFORM2 as the average specificity of each word in the utterance. The volatility of utterances is defined analogously."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "upled from INLINEFORM8 , and thus has INLINEFORM9 close to 0, is said to be generic.\n\nWe compute values of INLINEFORM0 for each time period INLINEFORM1 in INLINEFORM2 ; in the above description we drop the time-based subscripts for clarity.\n\nVolatility. We quantify the volatility INLINEFORM0 of INLINEFORM1 to INLINEFORM2 as the PMI of INLINEFORM3 and INLINEFORM4 relative to INLINEFORM5 , the entire history of INLINEFORM6 : INLINEFORM7\n\nA word INLINEFORM0 is volatile at time INLINEFORM1 in INLINEFORM2 if it occurs more frequently at INLINEFORM3 than in the entire history INLINEFORM4 , behaving as a fad within a small window of time. A word that occurs with similar frequency across time, and hence has INLINEFORM5 close to 0, is said to be stable.\n\nExtending to utterances. Using our word-level primitives, we define the specificity of an utterance INLINEFORM0 in INLINEFORM1 , INLINEFORM2 as the average specific",
+      "score": 0.026625704045058884,
+      "dense_score": 0.013075342401862144,
+      "bm25_score": 6.393971974798033,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1705.09665:c0048",
+      "paper_id": "1705.09665",
+      "paper_title": "Community Identity and User Engagement in a Multi-Community Landscape",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1705.09665:caption0"
+      ],
+      "paragraph_texts": {
+        "1705.09665:caption0": "Figure 1: A: Within a community certain words are more community-specific and temporally volatile than others. For instance, words like onesies are highly specific to the BabyBumps community (top left corner), while words like easter are temporally ephemeral. B: Extending these word-level measures to communities, we can measure the overall distinctiveness and dynamicity of a community, which are highly associated with user retention rates (colored heatmap; see Section 3). Communities like Seahawks (a football team) and Cooking use highly distinctive language. Moreover, Seahawks uses very dynamic language, as the discussion continually shifts throughout the football season. In contrast, the content of Cooking remains stable over time, as does the content of pics; though these communities do have ephemeral fads, the overall themes discussed generally remain stable."
+      },
+      "page_number": null,
+      "token_count": 171,
+      "text": "Figure 1: A: Within a community certain words are more community-specific and temporally volatile than others. For instance, words like onesies are highly specific to the BabyBumps community (top left corner), while words like easter are temporally ephemeral. B: Extending these word-level measures to communities, we can measure the overall distinctiveness and dynamicity of a community, which are highly associated with user retention rates (colored heatmap; see Section 3). Communities like Seahawks (a football team) and Cooking use highly distinctive language. Moreover, Seahawks uses very dynamic language, as the discussion continually shifts throughout the football season. In contrast, the content of Cooking remains stable over time, as does the content of pics; though these communities do have ephemeral fads, the overall themes discussed generally remain stable.",
+      "score": 0.026470588235294117,
+      "dense_score": 0.07970529049634933,
+      "bm25_score": 4.229549376458255,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1705.09665:c0021",
+      "paper_id": "1705.09665",
+      "paper_title": "Community Identity and User Engagement in a Multi-Community Landscape",
+      "section": "Applying the typology to Reddit",
+      "paragraph_ids": [
+        "1705.09665:s6:p6",
+        "1705.09665:s6:p7",
+        "1705.09665:s6:p8"
+      ],
+      "paragraph_texts": {
+        "1705.09665:s6:p6": "Accounting for rare words. One complication when using measures such as PMI, which are based off of ratios of frequencies, is that estimates for very infrequent words could be overemphasized BIBREF24 . Words that only appear a few times in a community tend to score at the extreme ends of our measures (e.g. as highly specific or highly generic), obfuscating the impact of more frequent words in the community. To address this issue, we discard the long tail of infrequent words in our analyses, using only the top 5th percentile of words, by frequency within each INLINEFORM0 , to score comments and communities.",
+        "1705.09665:s6:p7": "Typology output on Reddit. The distribution of INLINEFORM0 and INLINEFORM1 across Reddit communities is shown in Figure FIGREF3 .B, along with examples of communities at the extremes of our typology. We find that interpretable groupings of communities emerge at various points within our axes. For instance, highly distinctive and dynamic communities tend to focus on rapidly-updating interests like sports teams and games, while generic and consistent communities tend to be large “link-sharing” hubs where users generally post content with no clear dominating themes. More examples of communities at the extremes of our typology are shown in Table TABREF9 .",
+        "1705.09665:s6:p8": "We note that these groupings capture abstract properties of a community's content that go beyond its topic. For instance, our typology relates topically contrasting communities such as yugioh (which is about a popular trading card game) and Seahawks through the shared trait that their content is particularly distinctive. Additionally, the axes can clarify differences between topically similar communities: while startrek and thewalkingdead both focus on TV shows, startrek is less dynamic than the median community, while thewalkingdead is among the most dynamic communities, as the show was still airing during the years considered."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "more frequent words in the community. To address this issue, we discard the long tail of infrequent words in our analyses, using only the top 5th percentile of words, by frequency within each INLINEFORM0 , to score comments and communities.\n\nTypology output on Reddit. The distribution of INLINEFORM0 and INLINEFORM1 across Reddit communities is shown in Figure FIGREF3 .B, along with examples of communities at the extremes of our typology. We find that interpretable groupings of communities emerge at various points within our axes. For instance, highly distinctive and dynamic communities tend to focus on rapidly-updating interests like sports teams and games, while generic and consistent communities tend to be large “link-sharing” hubs where users generally post content with no clear dominating themes. More examples of communities at the extremes of our typology are shown in Table TABREF9 .\n\nWe note that these groupings capture abstract properties of a community's content that go beyond its topic. For instance, our typology relates topically contrasting communities",
+      "score": 0.026356857985087564,
+      "dense_score": 0.06612750142812729,
+      "bm25_score": 4.320852011977889,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1705.09665:c0019",
+      "paper_id": "1705.09665",
+      "paper_title": "Community Identity and User Engagement in a Multi-Community Landscape",
+      "section": "Applying the typology to Reddit",
+      "paragraph_ids": [
+        "1705.09665:s6:p4",
+        "1705.09665:s6:p5"
+      ],
+      "paragraph_texts": {
+        "1705.09665:s6:p4": "Estimating linguistic measures. We estimate word frequencies INLINEFORM0 , and by extension each downstream measure, in a carefully controlled manner in order to ensure we capture robust and meaningful linguistic behaviour. First, we only consider top-level comments which are initial responses to a post, as the content of lower-level responses might reflect conventions of dialogue more than a community's high-level interests. Next, in order to prevent a few highly active users from dominating our frequency estimates, we count each unique word once per user, ignoring successive uses of the same word by the same user. This ensures that our word-level characterizations are not skewed by a small subset of highly active contributors.",
+        "1705.09665:s6:p5": "In our subsequent analyses, we will only look at these measures computed over the nouns used in comments. In principle, our framework can be applied to any choice of vocabulary. However, in the case of Reddit using nouns provides a convenient degree of interpretability. We can easily understand the implication of a community preferentially mentioning a noun such as gamer or feminist, but interpreting the overuse of verbs or function words such as take or of is less straightforward. Additionally, in focusing on nouns we adopt the view emphasized in modern “third wave” accounts of sociolinguistic variation, that stylistic variation is inseparable from topical content BIBREF23 . In the case of online communities, the choice of what people choose to talk about serves as a primary signal of social identity. That said, a typology based on more purely stylistic differences is an interesting avenue for future work."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "-level comments which are initial responses to a post, as the content of lower-level responses might reflect conventions of dialogue more than a community's high-level interests. Next, in order to prevent a few highly active users from dominating our frequency estimates, we count each unique word once per user, ignoring successive uses of the same word by the same user. This ensures that our word-level characterizations are not skewed by a small subset of highly active contributors.\n\nIn our subsequent analyses, we will only look at these measures computed over the nouns used in comments. In principle, our framework can be applied to any choice of vocabulary. However, in the case of Reddit using nouns provides a convenient degree of interpretability. We can easily understand the implication of a community preferentially mentioning a noun such as gamer or feminist, but interpreting the overuse of verbs or function words such as take or of is less straightforward. Additionally, in focusing on nouns we adopt the view emphasized in modern “third wave” accounts of sociolinguistic variation, that stylistic variation is inseparable",
+      "score": 0.0261986301369863,
+      "dense_score": 0.0434565395116806,
+      "bm25_score": 4.4745869308331265,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1705.09665:c0020",
+      "paper_id": "1705.09665",
+      "paper_title": "Community Identity and User Engagement in a Multi-Community Landscape",
+      "section": "Applying the typology to Reddit",
+      "paragraph_ids": [
+        "1705.09665:s6:p5",
+        "1705.09665:s6:p6"
+      ],
+      "paragraph_texts": {
+        "1705.09665:s6:p5": "In our subsequent analyses, we will only look at these measures computed over the nouns used in comments. In principle, our framework can be applied to any choice of vocabulary. However, in the case of Reddit using nouns provides a convenient degree of interpretability. We can easily understand the implication of a community preferentially mentioning a noun such as gamer or feminist, but interpreting the overuse of verbs or function words such as take or of is less straightforward. Additionally, in focusing on nouns we adopt the view emphasized in modern “third wave” accounts of sociolinguistic variation, that stylistic variation is inseparable from topical content BIBREF23 . In the case of online communities, the choice of what people choose to talk about serves as a primary signal of social identity. That said, a typology based on more purely stylistic differences is an interesting avenue for future work.",
+        "1705.09665:s6:p6": "Accounting for rare words. One complication when using measures such as PMI, which are based off of ratios of frequencies, is that estimates for very infrequent words could be overemphasized BIBREF24 . Words that only appear a few times in a community tend to score at the extreme ends of our measures (e.g. as highly specific or highly generic), obfuscating the impact of more frequent words in the community. To address this issue, we discard the long tail of infrequent words in our analyses, using only the top 5th percentile of words, by frequency within each INLINEFORM0 , to score comments and communities."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "as take or of is less straightforward. Additionally, in focusing on nouns we adopt the view emphasized in modern “third wave” accounts of sociolinguistic variation, that stylistic variation is inseparable from topical content BIBREF23 . In the case of online communities, the choice of what people choose to talk about serves as a primary signal of social identity. That said, a typology based on more purely stylistic differences is an interesting avenue for future work.\n\nAccounting for rare words. One complication when using measures such as PMI, which are based off of ratios of frequencies, is that estimates for very infrequent words could be overemphasized BIBREF24 . Words that only appear a few times in a community tend to score at the extreme ends of our measures (e.g. as highly specific or highly generic), obfuscating the impact of more frequent words in the community. To address this issue, we discard the long tail of infrequent words in our analyses, using only the top 5th percentile of words, by frequency",
+      "score": 0.02552166934189406,
+      "dense_score": 0.01838575303554535,
+      "bm25_score": 4.520750532484153,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 2,
+  "spans": 0,
+  "stop": "budget exhausted",
+  "plan": {
+    "task": "qa",
+    "question": "What is the title of the telescope catalogue?",
+    "jobs": [
+      {
+        "paper_id": "1705.09665",
+        "dimension": "question",
+        "query": "What is the title of the telescope catalogue?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What is the title of the telescope catalogue?",
+      "output": {
+        "task": "qa",
+        "question": "What is the title of the telescope catalogue?",
+        "jobs": [
+          {
+            "paper_id": "1705.09665",
+            "dimension": "question",
+            "query": "What is the title of the telescope catalogue?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "What is the title of the telescope catalogue?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1705.09665",
+        "section": null
+      },
+      "output": [
+        "1705.09665:c0022",
+        "1705.09665:c0017",
+        "1705.09665:c0027",
+        "1705.09665:c0025",
+        "1705.09665:c0034"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1705.09665",
+        "dimension": "question",
+        "query": "What is the title of the telescope catalogue?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1705.09665:c0022",
+          "1705.09665:c0017",
+          "1705.09665:c0027",
+          "1705.09665:c0025",
+          "1705.09665:c0034"
+        ],
+        "reason": "question: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "retry",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "Define the title of the telescope catalogue?",
+        "method": "hybrid",
+        "top_k": 10,
+        "paper_id": "1705.09665",
+        "section": null
+      },
+      "output": [
+        "1705.09665:c0016",
+        "1705.09665:c0015",
+        "1705.09665:c0013",
+        "1705.09665:c0017",
+        "1705.09665:c0014",
+        "1705.09665:c0048",
+        "1705.09665:c0021",
+        "1705.09665:c0019",
+        "1705.09665:c0022",
+        "1705.09665:c0020"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1705.09665",
+        "dimension": "question",
+        "query": "What is the title of the telescope catalogue?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1705.09665:c0016",
+          "1705.09665:c0015",
+          "1705.09665:c0013",
+          "1705.09665:c0017",
+          "1705.09665:c0014",
+          "1705.09665:c0048",
+          "1705.09665:c0021",
+          "1705.09665:c0019",
+          "1705.09665:c0022",
+          "1705.09665:c0020"
+        ],
+        "reason": "question: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": []
+      },
+      "output": {
+        "raw_answer": "",
+        "fallback": false,
+        "citation_mode": "Abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": false,
+        "cited_ids": [],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1705.09665",
+      "dimension": "question",
+      "found": false
+    }
+  ],
+  "retry_count": 1,
+  "elapsed_seconds": 0.038,
+  "verification_enabled": true,
+  "trace_id": "8267af419e33",
+  "timestamp_utc": "2026-12-20T16:18:43.483230+00:00"
+}

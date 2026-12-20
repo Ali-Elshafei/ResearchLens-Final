@@ -1,0 +1,291 @@
+{
+  "answer": "standard evaluation datasets [E1]",
+  "answer_body": "standard evaluation datasets",
+  "answer_type": "Generated answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "1603.09405:c0000",
+      "paper_id": "1603.09405",
+      "paper_title": "Enhancing Sentence Relation Modeling with Auxiliary Character-level Embedding",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1603.09405:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1603.09405:s0:p0": "Neural network based approaches for sentence relation modeling automatically generate hidden matching features from raw sentence pairs. However, the quality of matching feature representation may not be satisfied due to complex semantic relations such as entailment or contradiction. To address this challenge, we propose a new deep neural network architecture that jointly leverage pre-trained word embedding and auxiliary character embedding to learn sentence meanings. The two kinds of word sequence representations as inputs into multi-layer bidirectional LSTM to learn enhanced sentence representation. After that, we construct matching features followed by another temporal CNN to learn high-level hidden matching feature representations. Experimental results demonstrate that our approach consistently outperforms the existing methods on standard evaluation datasets."
+      },
+      "page_number": null,
+      "token_count": 145,
+      "text": "Experimental results demonstrate that our approach consistently outperforms the existing methods on standard evaluation datasets.",
+      "score": 0.02719970792259949,
+      "dense_score": 0.11038048565387726,
+      "bm25_score": 2.3177966187896626,
+      "method": "hybrid",
+      "quotes": [
+        "Experimental results demonstrate that our approach consistently outperforms the existing methods on standard evaluation datasets."
+      ]
+    }
+  },
+  "raw_answer": "standard evaluation datasets [E1]",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Generated answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "1603.09405:c0007",
+      "paper_id": "1603.09405",
+      "paper_title": "Enhancing Sentence Relation Modeling with Auxiliary Character-level Embedding",
+      "section": "Temporal Convolution",
+      "paragraph_ids": [
+        "1603.09405:s3:p1",
+        "1603.09405:s3:p2",
+        "1603.09405:s3:p3",
+        "1603.09405:s3:p4"
+      ],
+      "paragraph_texts": {
+        "1603.09405:s3:p1": "Usually, INLINEFORM0 is not a single value, but a INLINEFORM1 -dimensional vector so that INLINEFORM2 . There exist two types of 1d convolution operations. One is called Time Delay Neural Networks (TDNNs). The other one was introduced by BIBREF6 . In TDNN, weights INLINEFORM3 form a matrix. Each row of INLINEFORM4 is convolved with the corresponding row of INLINEFORM5 . In BIBREF6 architecture, a sequence of length INLINEFORM6 is represented as: DISPLAYFORM0",
+        "1603.09405:s3:p2": "where INLINEFORM0 is the concatenation operation. In general, let INLINEFORM1 refer to the concatenation of characters INLINEFORM2 . A convolution operation involves a filter INLINEFORM3 , which is applied to a window of INLINEFORM4 characters to produce the new feature. For example, a feature INLINEFORM5 is generated from a window of characters INLINEFORM6 by: DISPLAYFORM0",
+        "1603.09405:s3:p3": "Here INLINEFORM0 is a bias term and INLINEFORM1 is a non-linear function such as the thresholding function INLINEFORM2 . This filter is applied to each possible window of characters in the sequence INLINEFORM3 to produce a feature map: DISPLAYFORM0",
+        "1603.09405:s3:p4": "with INLINEFORM0 ."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "volution operations. One is called Time Delay Neural Networks (TDNNs). The other one was introduced by BIBREF6 . In TDNN, weights INLINEFORM3 form a matrix. Each row of INLINEFORM4 is convolved with the corresponding row of INLINEFORM5 . In BIBREF6 architecture, a sequence of length INLINEFORM6 is represented as: DISPLAYFORM0\n\nwhere INLINEFORM0 is the concatenation operation. In general, let INLINEFORM1 refer to the concatenation of characters INLINEFORM2 . A convolution operation involves a filter INLINEFORM3 , which is applied to a window of INLINEFORM4 characters to produce the new feature. For example, a feature INLINEFORM5 is generated from a window of characters INLINEFORM6 by: DISPLAYFORM0\n\nHere INLINEFORM0 is a bias term and INLINEFORM1 is a non-linear function such as the thresholding function INLINEFORM2 . This filter is applied to each possible window of characters in the sequence INLINEFORM3 to produce a feature map: DISPLAYFORM0\n\nwith INLINEFORM",
+      "score": 0.030679156908665108,
+      "dense_score": 0.2656417191028595,
+      "bm25_score": 1.236273185809713,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1603.09405:c0025",
+      "paper_id": "1603.09405",
+      "paper_title": "Enhancing Sentence Relation Modeling with Auxiliary Character-level Embedding",
+      "section": "Results and Discussions",
+      "paragraph_ids": [
+        "1603.09405:s14:p0",
+        "1603.09405:s14:p1"
+      ],
+      "paragraph_texts": {
+        "1603.09405:s14:p0": "Table TABREF31 and TABREF32 show the Pearson correlation and accuracy comparison results of semantic relatedness and text entailment tasks. We can see that combining CharCNN with multi-layer bidirectional LSTM yields better performance compared with other traditional machine learning methods such as SVM and MaxEnt approach BIBREF17 , BIBREF0 that served with many handcraft features. Note that our method doesn't need extra handcrafted feature extraction procedure. Also our method doesn't leverage external linguistic resources such as wordnet or parsing which get best results in BIBREF10 . More importantly, both task prediction results close to the state-of-the-art results. It proved that our approaches successfully simultaneously predict heterogeneous tasks. Note that for semantic relatedness task, the latest research BIBREF10 proposed a tree-structure based LSTM, the Pearson correlation score of their system can reach 0.863. Compared with their approach, our method didn't use dependency parsing and can be used to predict tasks contains multiple languages.",
+        "1603.09405:s14:p1": "We hope to point out that we implemented the method in BIBREF10 , but the results are not as good as our method. Here we use the results reported in their paper. Based on our experiments, we believe the method in BIBREF10 is very sensitive to the initializations, thus it may not achieve the good performance in different settings. However, our method is pretty stable which may benefit from the joint tasks training."
+      },
+      "page_number": null,
+      "token_count": 130,
+      "text": "LSTM, the Pearson correlation score of their system can reach 0.863. Compared with their approach, our method didn't use dependency parsing and can be used to predict tasks contains multiple languages.\n\nWe hope to point out that we implemented the method in BIBREF10 , but the results are not as good as our method. Here we use the results reported in their paper. Based on our experiments, we believe the method in BIBREF10 is very sensitive to the initializations, thus it may not achieve the good performance in different settings. However, our method is pretty stable which may benefit from the joint tasks training.",
+      "score": 0.029877369007803793,
+      "dense_score": 0.1901334524154663,
+      "bm25_score": 1.8093654016397687,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1603.09405:c0036",
+      "paper_id": "1603.09405",
+      "paper_title": "Enhancing Sentence Relation Modeling with Auxiliary Character-level Embedding",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1603.09405:caption4"
+      ],
+      "paragraph_texts": {
+        "1603.09405:caption4": "Table 3: Results of Tree LSTM vs Sequence LSTM on auxiliary char embedding."
+      },
+      "page_number": null,
+      "token_count": 21,
+      "text": "Table 3: Results of Tree LSTM vs Sequence LSTM on auxiliary char embedding.",
+      "score": 0.029386529386529386,
+      "dense_score": 0.2018601894378662,
+      "bm25_score": 0.6171036707303876,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1603.09405:c0019",
+      "paper_id": "1603.09405",
+      "paper_title": "Enhancing Sentence Relation Modeling with Auxiliary Character-level Embedding",
+      "section": "Experiments",
+      "paragraph_ids": [
+        "1603.09405:s11:p0"
+      ],
+      "paragraph_texts": {
+        "1603.09405:s11:p0": "We selected two related sentence relation modeling tasks: semantic relatedness task, which measures the degree of semantic relatedness of a sentence pair by assigning a relatedness score ranging from 1 (completely unrelated) to 5 ( very related); and textual entailment task, which determines whether the truth of a text entails the truth of another text called hypothesis. We use standard SICK (Sentences Involving Compositional Knowledge) dataset for evaluation. It consists of about 10,000 English sentence pairs annotated for relatedness in meaning and entailment."
+      },
+      "page_number": null,
+      "token_count": 111,
+      "text": "We selected two related sentence relation modeling tasks: semantic relatedness task, which measures the degree of semantic relatedness of a sentence pair by assigning a relatedness score ranging from 1 (completely unrelated) to 5 ( very related); and textual entailment task, which determines whether the truth of a text entails the truth of another text called hypothesis. We use standard SICK (Sentences Involving Compositional Knowledge) dataset for evaluation. It consists of about 10,000 English sentence pairs annotated for relatedness in meaning and entailment.",
+      "score": 0.028991596638655463,
+      "dense_score": 0.1694948822259903,
+      "bm25_score": 2.16786767531291,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1603.09405:c0000",
+      "paper_id": "1603.09405",
+      "paper_title": "Enhancing Sentence Relation Modeling with Auxiliary Character-level Embedding",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1603.09405:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1603.09405:s0:p0": "Neural network based approaches for sentence relation modeling automatically generate hidden matching features from raw sentence pairs. However, the quality of matching feature representation may not be satisfied due to complex semantic relations such as entailment or contradiction. To address this challenge, we propose a new deep neural network architecture that jointly leverage pre-trained word embedding and auxiliary character embedding to learn sentence meanings. The two kinds of word sequence representations as inputs into multi-layer bidirectional LSTM to learn enhanced sentence representation. After that, we construct matching features followed by another temporal CNN to learn high-level hidden matching feature representations. Experimental results demonstrate that our approach consistently outperforms the existing methods on standard evaluation datasets."
+      },
+      "page_number": null,
+      "token_count": 145,
+      "text": "Neural network based approaches for sentence relation modeling automatically generate hidden matching features from raw sentence pairs. However, the quality of matching feature representation may not be satisfied due to complex semantic relations such as entailment or contradiction. To address this challenge, we propose a new deep neural network architecture that jointly leverage pre-trained word embedding and auxiliary character embedding to learn sentence meanings. The two kinds of word sequence representations as inputs into multi-layer bidirectional LSTM to learn enhanced sentence representation. After that, we construct matching features followed by another temporal CNN to learn high-level hidden matching feature representations. Experimental results demonstrate that our approach consistently outperforms the existing methods on standard evaluation datasets.",
+      "score": 0.02719970792259949,
+      "dense_score": 0.11038048565387726,
+      "bm25_score": 2.3177966187896626,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "Which datasets do they evaluate on?",
+    "jobs": [
+      {
+        "paper_id": "1603.09405",
+        "dimension": "dataset",
+        "query": "Which datasets do they evaluate on?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Which datasets do they evaluate on?",
+      "output": {
+        "task": "qa",
+        "question": "Which datasets do they evaluate on?",
+        "jobs": [
+          {
+            "paper_id": "1603.09405",
+            "dimension": "dataset",
+            "query": "Which datasets do they evaluate on?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "Which datasets do they evaluate on?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1603.09405",
+        "section": null
+      },
+      "output": [
+        "1603.09405:c0007",
+        "1603.09405:c0025",
+        "1603.09405:c0036",
+        "1603.09405:c0019",
+        "1603.09405:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1603.09405",
+        "dimension": "dataset",
+        "query": "Which datasets do they evaluate on?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1603.09405:c0007",
+          "1603.09405:c0025",
+          "1603.09405:c0036",
+          "1603.09405:c0019"
+        ],
+        "reason": "dataset: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "Experimental results demonstrate that our approach consistently outperforms the existing methods on standard evaluation datasets."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1603.09405:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "standard evaluation datasets [E1]",
+        "fallback": false,
+        "citation_mode": "Generated answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1603.09405",
+      "dimension": "dataset",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 1.597,
+  "verification_enabled": true,
+  "trace_id": "ed1e6d2d7c70",
+  "timestamp_utc": "2026-12-20T15:53:59.085220+00:00"
+}

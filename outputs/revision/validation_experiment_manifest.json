@@ -1,0 +1,61 @@
+{
+  "seed": 42,
+  "split": "validation",
+  "retrieval_sample_size": 12,
+  "citation_policy": "Exact spans with IDs; semantic support requires review.",
+  "prior_exposed_test_questions_excluded": 0,
+  "excluded_question_manifest": null,
+  "qa_sample_size": 0,
+  "ablation_sample_size": 0,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "chunk_tokens": 220,
+  "overlap_tokens": 40,
+  "top_k": 5,
+  "cosine_threshold": 0.25,
+  "qa_retrieval_method": "hybrid",
+  "max_retries": 1,
+  "spans_per_field": 1,
+  "selection_basis": "Hybrid preselected for lexical and semantic coverage; validation reported separately.",
+  "max_new_tokens": 40,
+  "sampling": false,
+  "training": "No fine-tuning; pretrained models only.",
+  "metric_status": "Project-specific, not official QASPER scores.",
+  "retrieval_unit": "Unique original paragraphs touched by retrieved chunks; union of all annotators.",
+  "mrr": "Truncated to top 10 chunks.",
+  "excluded_from_retrieval_metrics": [
+    {
+      "question_id": "7438b6b146e41c08cf8f4c5e1d130c3b4cfc6d93",
+      "annotated_count": 0,
+      "float_count": 0,
+      "reason": "No gold evidence maps exactly to available textual paragraphs."
+    },
+    {
+      "question_id": "09a1173e971e0fcdbf2fbecb1b077158ab08f497",
+      "annotated_count": 1,
+      "float_count": 1,
+      "reason": "No gold evidence maps exactly to available textual paragraphs."
+    }
+  ],
+  "question_ids": [
+    "7438b6b146e41c08cf8f4c5e1d130c3b4cfc6d93",
+    "2007bfb8f66e88a235c3a8d8c0a3b3dd88734706",
+    "3de0487276bb5961586acc6e9f82934ef8cb668c",
+    "b85fc420eb2f77f6f14f375cc1fcc5155eb5c0a8",
+    "09a1173e971e0fcdbf2fbecb1b077158ab08f497",
+    "584af673429c7f8621c6bf83362a37048daa0e5d",
+    "03c967763e51ef2537793db7902e2c9c17e43e95",
+    "4cbe5a36b492b99f9f9fea8081fe4ba10a7a0e94",
+    "3c3807f226ba72fc41f59f0338f12a49a0c35605",
+    "bfc2dc913e7b78f3bd45e5449d71383d0aa4a890",
+    "5b551ba47d582f2e6467b1b91a8d4d6a30c343ec",
+    "f0848e7a339da0828278f6803ed7990366c975f0"
+  ],
+  "revisions": {
+    "sentence-transformers/all-MiniLM-L6-v2": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "Qwen/Qwen2.5-0.5B-Instruct": "7ae557604adf67be50417f59c2c2f167def9a775"
+  },
+  "status": "complete",
+  "runtime_seconds": 53.53976990003139,
+  "retrieval_evaluable_questions": 10
+}

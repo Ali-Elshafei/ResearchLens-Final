@@ -1,0 +1,255 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "answer_body": "unanswerable",
+  "answer_type": "Abstention",
+  "sources": {},
+  "raw_answer": "",
+  "generation_error": null,
+  "generation_attempted": false,
+  "abstained": true,
+  "citation_mode": "Abstention",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "1909.00694:c0011",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Proposed Method ::: Discourse Relation-Based Event Pairs ::: CA (Cause Pairs)",
+      "paragraph_ids": [
+        "1909.00694:s7:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s7:p0": "The seed lexicon matches neither the former nor the latter event, and their discourse relation type is Cause. We assume the two events have the same polarities."
+      },
+      "page_number": null,
+      "token_count": 32,
+      "text": "The seed lexicon matches neither the former nor the latter event, and their discourse relation type is Cause. We assume the two events have the same polarities.",
+      "score": 0.03252247488101534,
+      "dense_score": 0.5820120573043823,
+      "bm25_score": 5.440055194906013,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0010",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Proposed Method ::: Discourse Relation-Based Event Pairs ::: AL (Automatically Labeled Pairs)",
+      "paragraph_ids": [
+        "1909.00694:s6:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s6:p0": "The seed lexicon matches (1) the latter event but (2) not the former event, and (3) their discourse relation type is Cause or Concession. If the discourse relation type is Cause, the former event is given the same score as the latter. Likewise, if the discourse relation type is Concession, the former event is given the opposite of the latter's score. They are used as reference scores during training."
+      },
+      "page_number": null,
+      "token_count": 86,
+      "text": "The seed lexicon matches (1) the latter event but (2) not the former event, and (3) their discourse relation type is Cause or Concession. If the discourse relation type is Cause, the former event is given the same score as the latter. Likewise, if the discourse relation type is Concession, the former event is given the opposite of the latter's score. They are used as reference scores during training.",
+      "score": 0.032266458495966696,
+      "dense_score": 0.6329638957977295,
+      "bm25_score": 5.110077491197735,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0012",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Proposed Method ::: Discourse Relation-Based Event Pairs ::: CO (Concession Pairs)",
+      "paragraph_ids": [
+        "1909.00694:s8:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s8:p0": "The seed lexicon matches neither the former nor the latter event, and their discourse relation type is Concession. We assume the two events have the reversed polarities."
+      },
+      "page_number": null,
+      "token_count": 32,
+      "text": "The seed lexicon matches neither the former nor the latter event, and their discourse relation type is Concession. We assume the two events have the reversed polarities.",
+      "score": 0.03200204813108039,
+      "dense_score": 0.5788295269012451,
+      "bm25_score": 5.440055194906013,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0002",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1909.00694:s1:p1",
+        "1909.00694:s1:p2"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s1:p1": "Learning affective events is challenging because, as the examples above suggest, the polarity of an event is not necessarily predictable from its constituent words. Combined with the unbounded combinatorial nature of language, the non-compositionality of affective polarity entails the need for large amounts of world knowledge, which can hardly be learned from small annotated data.",
+        "1909.00694:s1:p2": "In this paper, we propose a simple and effective method for learning affective events that only requires a very small seed lexicon and a large raw corpus. As illustrated in Figure FIGREF1, our key idea is that we can exploit discourse relations BIBREF4 to efficiently propagate polarity from seed predicates that directly report one's emotions (e.g., “to be glad” is positive). Suppose that events $x_1$ are $x_2$ are in the discourse relation of Cause (i.e., $x_1$ causes $x_2$). If the seed lexicon suggests $x_2$ is positive, $x_1$ is also likely to be positive because it triggers the positive emotion. The fact that $x_2$ is known to be negative indicates the negative polarity of $x_1$. Similarly, if $x_1$ and $x_2$ are in the discourse relation of Concession (i.e., $x_2$ in spite of $x_1$), the reverse of $x_2$'s polarity can be propagated to $x_1$. Even if $x_2$'s polarity is not known in advance, we can exploit the tendency of $x_1$ and $x_2$ to be of the same polarity (for Cause) or of the reverse polarity (for Concession) although the heuristic is not exempt from counterexamples. We transform this idea into objective functions and train neural network models that predict the polarity of a given event."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "need for large amounts of world knowledge, which can hardly be learned from small annotated data.\n\nIn this paper, we propose a simple and effective method for learning affective events that only requires a very small seed lexicon and a large raw corpus. As illustrated in Figure FIGREF1, our key idea is that we can exploit discourse relations BIBREF4 to efficiently propagate polarity from seed predicates that directly report one's emotions (e.g., “to be glad” is positive). Suppose that events $x_1$ are $x_2$ are in the discourse relation of Cause (i.e., $x_1$ causes $x_2$). If the seed lexicon suggests $x_2$ is positive, $x_1$ is also likely to be positive because it triggers the positive emotion. The fact that $x_2$ is known to be negative indicates the negative polarity of $x_1$. Similarly, if $x_1$ and $x_2$ are",
+      "score": 0.031009615384615385,
+      "dense_score": 0.4233967065811157,
+      "bm25_score": 5.072293116484036,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00694:c0005",
+      "paper_id": "1909.00694",
+      "paper_title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+      "section": "Related Work",
+      "paragraph_ids": [
+        "1909.00694:s2:p0",
+        "1909.00694:s2:p1"
+      ],
+      "paragraph_texts": {
+        "1909.00694:s2:p0": "Learning affective events is closely related to sentiment analysis. Whereas sentiment analysis usually focuses on the polarity of what are described (e.g., movies), we work on how people are typically affected by events. In sentiment analysis, much attention has been paid to compositionality. Word-level polarity BIBREF5, BIBREF6, BIBREF7 and the roles of negation and intensification BIBREF8, BIBREF6, BIBREF9 are among the most important topics. In contrast, we are more interested in recognizing the sentiment polarity of an event that pertains to commonsense knowledge (e.g., getting money and catching cold).",
+        "1909.00694:s2:p1": "Label propagation from seed instances is a common approach to inducing sentiment polarities. While BIBREF5 and BIBREF10 worked on word- and phrase-level polarities, BIBREF0 dealt with event-level polarities. BIBREF5 and BIBREF10 linked instances using co-occurrence information and/or phrase-level coordinations (e.g., “$A$ and $B$” and “$A$ but $B$”). We shift our scope to event pairs that are more complex than phrase pairs, and consequently exploit discourse connectives as event-level counterparts of phrase-level conjunctions."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Learning affective events is closely related to sentiment analysis. Whereas sentiment analysis usually focuses on the polarity of what are described (e.g., movies), we work on how people are typically affected by events. In sentiment analysis, much attention has been paid to compositionality. Word-level polarity BIBREF5, BIBREF6, BIBREF7 and the roles of negation and intensification BIBREF8, BIBREF6, BIBREF9 are among the most important topics. In contrast, we are more interested in recognizing the sentiment polarity of an event that pertains to commonsense knowledge (e.g., getting money and catching cold).\n\nLabel propagation from seed instances is a common approach to inducing sentiment polarities. While BIBREF5 and BIBREF10 worked on word- and phrase-level polarities, BIBREF0 dealt with event-level polarities. BIBREF5 and BIBREF10 linked instances using co-occurrence information and/or phrase-level coordinations (e.g",
+      "score": 0.030303030303030304,
+      "dense_score": 0.40668240189552307,
+      "bm25_score": 4.8728420117133915,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 0,
+  "stop": "budget exhausted",
+  "plan": {
+    "task": "qa",
+    "question": "What is the seed lexicon?",
+    "jobs": [
+      {
+        "paper_id": "1909.00694",
+        "dimension": "question",
+        "query": "What is the seed lexicon?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What is the seed lexicon?",
+      "output": {
+        "task": "qa",
+        "question": "What is the seed lexicon?",
+        "jobs": [
+          {
+            "paper_id": "1909.00694",
+            "dimension": "question",
+            "query": "What is the seed lexicon?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "What is the seed lexicon?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1909.00694",
+        "section": null
+      },
+      "output": [
+        "1909.00694:c0011",
+        "1909.00694:c0010",
+        "1909.00694:c0012",
+        "1909.00694:c0002",
+        "1909.00694:c0005"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.00694",
+        "dimension": "question",
+        "query": "What is the seed lexicon?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1909.00694:c0011",
+          "1909.00694:c0010",
+          "1909.00694:c0012",
+          "1909.00694:c0002",
+          "1909.00694:c0005"
+        ],
+        "reason": "question: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": []
+      },
+      "output": {
+        "raw_answer": "",
+        "fallback": false,
+        "citation_mode": "Abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": false,
+        "cited_ids": [],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1909.00694",
+      "dimension": "question",
+      "found": false
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 0.017,
+  "verification_enabled": true,
+  "trace_id": "16a4a6ef4c47",
+  "timestamp_utc": "2026-12-20T16:18:27.533271+00:00"
+}

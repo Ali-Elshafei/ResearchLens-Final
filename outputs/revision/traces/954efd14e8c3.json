@@ -1,0 +1,283 @@
+{
+  "answer": "Word segmentation results show that this Bayesian approach clearly outperforms a Segmental-DTW baseline on the same corpus. [E1]",
+  "answer_body": "Word segmentation results show that this Bayesian approach clearly outperforms a Segmental-DTW baseline on the same corpus.",
+  "answer_type": "Extractive answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "1802.06053:c0000",
+      "paper_id": "1802.06053",
+      "paper_title": "Bayesian Models for Unit Discovery on a Very Low Resource Language",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1802.06053:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1802.06053:s0:p0": "Developing speech technologies for low-resource languages has become a very active research field over the last decade. Among others, Bayesian models have shown some promising results on artificial examples but still lack of in situ experiments. Our work applies state-of-the-art Bayesian models to unsupervised Acoustic Unit Discovery (AUD) in a real low-resource language scenario. We also show that Bayesian models can naturally integrate information from other resourceful languages by means of informative prior leading to more consistent discovered units. Finally, discovered acoustic units are used, either as the 1-best sequence or as a lattice, to perform word segmentation. Word segmentation results show that this Bayesian approach clearly outperforms a Segmental-DTW baseline on the same corpus."
+      },
+      "page_number": null,
+      "token_count": 158,
+      "text": "Word segmentation results show that this Bayesian approach clearly outperforms a Segmental-DTW baseline on the same corpus.",
+      "score": 0.02684684684684685,
+      "dense_score": 0.1220092922449112,
+      "bm25_score": 1.2577721407632143,
+      "method": "hybrid",
+      "quotes": [
+        "Word segmentation results show that this Bayesian approach clearly outperforms a Segmental-DTW baseline on the same corpus."
+      ]
+    }
+  },
+  "raw_answer": "Insufficient evidence",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Extractive answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "context": [
+    {
+      "chunk_id": "1802.06053:c0011",
+      "paper_id": "1802.06053",
+      "paper_title": "Bayesian Models for Unit Discovery on a Very Low Resource Language",
+      "section": "Acoustic unit discovery (AUD) evaluation",
+      "paragraph_ids": [
+        "1802.06053:s5:p0"
+      ],
+      "paragraph_texts": {
+        "1802.06053:s5:p0": "To evaluate our work we measured how the discovered units compared to the forced aligned phones in term of segmentation and information. The accuracy of the segmentation was measured in term of Precision, Recall and F-score. If a unit boundary occurs at the same time (+/- 10ms) of an actual phone boundary it is considered as a true positive, otherwise it is considered to be a false positive. If no match is found with a true phone boundary, this is considered to be a false negative. The consistency of the units was evaluated in term of normalized mutual information (NMI - see BIBREF1 , BIBREF3 , BIBREF5 for details) which measures the statistical dependency between the units and the forced aligned phones. A NMI of 0 % means that the units are completely independent of the phones whereas a NMI of 100 % indicates that the actual phones could be retrieved without error given the sequence of discovered units."
+      },
+      "page_number": null,
+      "token_count": 189,
+      "text": "To evaluate our work we measured how the discovered units compared to the forced aligned phones in term of segmentation and information. The accuracy of the segmentation was measured in term of Precision, Recall and F-score. If a unit boundary occurs at the same time (+/- 10ms) of an actual phone boundary it is considered as a true positive, otherwise it is considered to be a false positive. If no match is found with a true phone boundary, this is considered to be a false negative. The consistency of the units was evaluated in term of normalized mutual information (NMI - see BIBREF1 , BIBREF3 , BIBREF5 for details) which measures the statistical dependency between the units and the forced aligned phones. A NMI of 0 % means that the units are completely independent of the phones whereas a NMI of 100 % indicates that the actual phones could be retrieved without error given the sequence of discovered units.",
+      "score": 0.0315136476426799,
+      "dense_score": 0.20995280146598816,
+      "bm25_score": 3.4014088717853825,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1802.06053:c0013",
+      "paper_id": "1802.06053",
+      "paper_title": "Bayesian Models for Unit Discovery on a Very Low Resource Language",
+      "section": "Extension to word discovery",
+      "paragraph_ids": [
+        "1802.06053:s6:p0"
+      ],
+      "paragraph_texts": {
+        "1802.06053:s6:p0": "In order to provide an extrinsic metric to evaluate the quality of the acoustic units discovered by our different methods, we performed an unsupervised word segmentation task on the acoustic units sequences, and evaluated the accuracy of the discovered word boundaries. We also wanted to experiment using lattices as an input for the word segmentation task, instead of using single sequences of units, so as to better mitigate the uncertainty of the AUD task and provide a companion metric that would be more robust to noise. A model capable of performing word segmentation both on lattices and text sequences was introduced by BIBREF6 . Building on the work of BIBREF17 , BIBREF18 they combine a nested hierarchical Pitman-Yor language model with a Weighted Finite State Transducer approach. Both for lattices and acoustic units sequences, we use the implementation of the authors with a bigram language model and a unigram character model. Word discovery is evaluated using the Boundary metric from the Zero Resource Challenge 2017 BIBREF20 and BIBREF21 . This metric measures the quality of a word segmentation and the discovered boundaries with respect to a gold corpus (Precision, Recall and F-score are computed)."
+      },
+      "page_number": null,
+      "token_count": 70,
+      "text": "with a bigram language model and a unigram character model. Word discovery is evaluated using the Boundary metric from the Zero Resource Challenge 2017 BIBREF20 and BIBREF21 . This metric measures the quality of a word segmentation and the discovered boundaries with respect to a gold corpus (Precision, Recall and F-score are computed).",
+      "score": 0.031054405392392875,
+      "dense_score": 0.21803215146064758,
+      "bm25_score": 1.5862306552241194,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1802.06053:c0015",
+      "paper_id": "1802.06053",
+      "paper_title": "Bayesian Models for Unit Discovery on a Very Low Resource Language",
+      "section": "Results and Discussion",
+      "paragraph_ids": [
+        "1802.06053:s7:p0",
+        "1802.06053:s7:p1"
+      ],
+      "paragraph_texts": {
+        "1802.06053:s7:p0": "First, we evaluated the standard HMM model with an uninformative prior (this will be our baseline) for the two different input features: MFCC (and derivatives) and MBN. Results are shown in Table TABREF20 . Surprisingly, the MBN features perform relatively poorly compared to the standard MFCC. These results are contradictory to those reported in BIBREF3 . Two factors may explain this discrepancy: the Mboshi5k data being different from the training data of the MBN neural network, the neural network may not generalize well. Another possibility may be that the initialization scheme of the model is not suitable for this type of features. Indeed, Variational Bayesian Inference algorithm converges only to a local optimum of the objective function and is therefore dependent of the initialization. We believe the second explanation is the more likely since, as we shall see shortly, the best results in term of word segmentation and NMI are eventually obtained with the MBN features when the inference is done with the informative prior. Next, we compared the HMM and the SVAE models when trained with an uninformative prior (lines with \"Inf. Prior\" set to \"no\" in Table TABREF23 ). The SVAE significantly improves the NMI and the precision showing that it extracts more consistent units than the HMM model. However, it also degrades the segmentation in terms of recall. We further investigated this behavior by looking at the duration of the units found by both models compared to the true phones (Table TABREF22 ). We observe that the SVAE model favors longer units than the HMM model hence leading to fewer boundaries and consequently smaller recall.",
+        "1802.06053:s7:p1": "We then evaluated the effect of the informative prior on the acoustic unit discovery (Table TABREF23 ). On all 4 combinations (2 features sets INLINEFORM0 2 models) we observe an improvement in terms of precision and NMI but a degradation of the recall. This result is encouraging since the informative prior was trained on English data (TIMIT) which is very different from Mboshi. Indeed, this suggests that even speech from an unrelated language can be of some help in the design of an ASR for a very low resource language. Finally, similarly to the SVAE/HMM case described above, we found that the degradation of the recall is due to longer units discovered for models with an informative prior (numbers omitted due to lack of space)."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "we shall see shortly, the best results in term of word segmentation and NMI are eventually obtained with the MBN features when the inference is done with the informative prior. Next, we compared the HMM and the SVAE models when trained with an uninformative prior (lines with \"Inf. Prior\" set to \"no\" in Table TABREF23 ). The SVAE significantly improves the NMI and the precision showing that it extracts more consistent units than the HMM model. However, it also degrades the segmentation in terms of recall. We further investigated this behavior by looking at the duration of the units found by both models compared to the true phones (Table TABREF22 ). We observe that the SVAE model favors longer units than the HMM model hence leading to fewer boundaries and consequently smaller recall.\n\nWe then evaluated the effect of the informative prior on the acoustic unit discovery (Table TABREF23 ). On all 4 combinations (2 features sets INLINEFORM0 2 models) we observe an improvement in terms of precision and NMI but a degradation of the",
+      "score": 0.03036576949620428,
+      "dense_score": 0.21684369444847107,
+      "bm25_score": 1.546503268308952,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1802.06053:c0001",
+      "paper_id": "1802.06053",
+      "paper_title": "Bayesian Models for Unit Discovery on a Very Low Resource Language",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1802.06053:s1:p0"
+      ],
+      "paragraph_texts": {
+        "1802.06053:s1:p0": "Out of nearly 7000 languages spoken worldwide, current speech (ASR, TTS, voice search, etc.) technologies barely address 200 of them. Broadening ASR technologies to ideally all possible languages is a challenge with very high stakes in many areas and is at the heart of several fundamental research problems ranging from psycholinguistic (how humans learn to recognize speech) to pure machine learning (how to extract knowledge from unlabeled data). The present work focuses on the narrow but important problem of unsupervised Acoustic Unit Discovery (AUD). It takes place as the continuation of an ongoing effort to develop a Bayesian model suitable for this task, which stems from the seminal work of BIBREF0 later refined and made scalable in BIBREF1 . This model, while rather crude, has shown that it can provide a clustering accurate enough to be used in topic identification of spoken document in unknown languages BIBREF2 . It was also shown that this model can be further improved by incorporating a Bayesian \"phonotactic\" language model learned jointly with the acoustic units BIBREF3 . Finally, following the work in BIBREF4 it has been combined successfully with variational auto-encoders leading to a model combining the potential of both deep neural networks and Bayesian models BIBREF5 . The contribution of this work is threefold:"
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Out of nearly 7000 languages spoken worldwide, current speech (ASR, TTS, voice search, etc.) technologies barely address 200 of them. Broadening ASR technologies to ideally all possible languages is a challenge with very high stakes in many areas and is at the heart of several fundamental research problems ranging from psycholinguistic (how humans learn to recognize speech) to pure machine learning (how to extract knowledge from unlabeled data). The present work focuses on the narrow but important problem of unsupervised Acoustic Unit Discovery (AUD). It takes place as the continuation of an ongoing effort to develop a Bayesian model suitable for this task, which stems from the seminal work of BIBREF0 later refined and made scalable in BIBREF1 . This model, while rather crude, has shown that it can provide a clustering accurate enough to be used in topic identification of spoken document in unknown languages BIBREF2 . It was also shown that this model can be further improved by incorporating a Bayesian \"phonotactic\" language model learned",
+      "score": 0.029551337359792925,
+      "dense_score": 0.11078144609928131,
+      "bm25_score": 3.7204336939657203,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1802.06053:c0000",
+      "paper_id": "1802.06053",
+      "paper_title": "Bayesian Models for Unit Discovery on a Very Low Resource Language",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1802.06053:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1802.06053:s0:p0": "Developing speech technologies for low-resource languages has become a very active research field over the last decade. Among others, Bayesian models have shown some promising results on artificial examples but still lack of in situ experiments. Our work applies state-of-the-art Bayesian models to unsupervised Acoustic Unit Discovery (AUD) in a real low-resource language scenario. We also show that Bayesian models can naturally integrate information from other resourceful languages by means of informative prior leading to more consistent discovered units. Finally, discovered acoustic units are used, either as the 1-best sequence or as a lattice, to perform word segmentation. Word segmentation results show that this Bayesian approach clearly outperforms a Segmental-DTW baseline on the same corpus."
+      },
+      "page_number": null,
+      "token_count": 158,
+      "text": "Developing speech technologies for low-resource languages has become a very active research field over the last decade. Among others, Bayesian models have shown some promising results on artificial examples but still lack of in situ experiments. Our work applies state-of-the-art Bayesian models to unsupervised Acoustic Unit Discovery (AUD) in a real low-resource language scenario. We also show that Bayesian models can naturally integrate information from other resourceful languages by means of informative prior leading to more consistent discovered units. Finally, discovered acoustic units are used, either as the 1-best sequence or as a lattice, to perform word segmentation. Word segmentation results show that this Bayesian approach clearly outperforms a Segmental-DTW baseline on the same corpus.",
+      "score": 0.02684684684684685,
+      "dense_score": 0.1220092922449112,
+      "bm25_score": 1.2577721407632143,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "How long are the datasets?",
+    "jobs": [
+      {
+        "paper_id": "1802.06053",
+        "dimension": "dataset",
+        "query": "How long are the datasets?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "How long are the datasets?",
+      "output": {
+        "task": "qa",
+        "question": "How long are the datasets?",
+        "jobs": [
+          {
+            "paper_id": "1802.06053",
+            "dimension": "dataset",
+            "query": "How long are the datasets?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "How long are the datasets?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1802.06053",
+        "section": null
+      },
+      "output": [
+        "1802.06053:c0011",
+        "1802.06053:c0013",
+        "1802.06053:c0015",
+        "1802.06053:c0001",
+        "1802.06053:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1802.06053",
+        "dimension": "dataset",
+        "query": "How long are the datasets?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1802.06053:c0011",
+          "1802.06053:c0013",
+          "1802.06053:c0015",
+          "1802.06053:c0001"
+        ],
+        "reason": "dataset: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "Word segmentation results show that this Bayesian approach clearly outperforms a Segmental-DTW baseline on the same corpus."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1802.06053:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "Insufficient evidence",
+        "fallback": true,
+        "citation_mode": "Extractive answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1802.06053",
+      "dimension": "dataset",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 1.189,
+  "verification_enabled": true,
+  "trace_id": "954efd14e8c3",
+  "timestamp_utc": "2026-12-20T15:53:04.208679+00:00"
+}

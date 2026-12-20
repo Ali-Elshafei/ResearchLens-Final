@@ -1,0 +1,19 @@
+{
+  "exact_match": 0.04,
+  "precision": 0.11754216099289504,
+  "recall": 0.15497525877204535,
+  "f1": 0.11108538658568445,
+  "fallback": 0.48,
+  "abstained": 0.24,
+  "types": {
+    "Extractive answer": 26,
+    "Generated answer": 12,
+    "Abstention": 12
+  },
+  "substantive_em": 0,
+  "generation_errors": 0,
+  "factual_outputs": 38,
+  "cited_outputs": 38,
+  "valid_id_outputs": 38,
+  "n_questions": 50
+}

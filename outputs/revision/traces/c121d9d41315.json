@@ -1,0 +1,504 @@
+{
+  "answer": "We demonstrate the effectiveness of our approach through experiments on the multi-hop question answering dataset, HotPotQA. [E1]\n\nEvidence not found for: 2004.02143 / language.",
+  "answer_body": "We demonstrate the effectiveness of our approach through experiments on the multi-hop question answering dataset, HotPotQA.",
+  "answer_type": "Extractive answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "2004.02143:c0000",
+      "paper_id": "2004.02143",
+      "paper_title": "Reinforced Multi-task Approach for Multi-hop Question Generation",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "2004.02143:s0:p0"
+      ],
+      "paragraph_texts": {
+        "2004.02143:s0:p0": "Question generation (QG) attempts to solve the inverse of question answering (QA) problem by generating a natural language question given a document and an answer. While sequence to sequence neural models surpass rule-based systems for QG, they are limited in their capacity to focus on more than one supporting fact. For QG, we often require multiple supporting facts to generate high-quality questions. Inspired by recent works on multi-hop reasoning in QA, we take up Multi-hop question generation, which aims at generating relevant questions based on supporting facts in the context. We employ multitask learning with the auxiliary task of answer-aware supporting fact prediction to guide the question generator. In addition, we also proposed a question-aware reward function in a Reinforcement Learning (RL) framework to maximize the utilization of the supporting facts. We demonstrate the effectiveness of our approach through experiments on the multi-hop question answering dataset, HotPotQA. Empirical evaluation shows our model to outperform the single-hop neural question generation models on both automatic evaluation metrics such as BLEU, METEOR, and ROUGE, and human evaluation metrics for quality and coverage of the generated questions."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We demonstrate the effectiveness of our approach through experiments on the multi-hop question answering dataset, HotPotQA.",
+      "score": 0.025873015873015874,
+      "dense_score": 0.1529923975467682,
+      "bm25_score": 5.355898788254118,
+      "method": "hybrid",
+      "quotes": [
+        "We demonstrate the effectiveness of our approach through experiments on the multi-hop question answering dataset, HotPotQA."
+      ]
+    }
+  },
+  "raw_answer": "",
+  "generation_error": null,
+  "generation_attempted": false,
+  "abstained": false,
+  "citation_mode": "Extractive answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "2004.02143:c0002",
+      "paper_id": "2004.02143",
+      "paper_title": "Reinforced Multi-task Approach for Multi-hop Question Generation",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "2004.02143:s1:p0",
+        "2004.02143:s1:p1"
+      ],
+      "paragraph_texts": {
+        "2004.02143:s1:p0": "In natural language processing (NLP), question generation is considered to be an important yet challenging problem. Given a passage and answer as inputs to the model, the task is to generate a semantically coherent question for the given answer.",
+        "2004.02143:s1:p1": "In the past, question generation has been tackled using rule-based approaches such as question templates BIBREF0 or utilizing named entity information and predictive argument structures of sentences BIBREF1. Recently, neural-based approaches have accomplished impressive results BIBREF2, BIBREF3, BIBREF4 for the task of question generation. The availability of large-scale machine reading comprehension datasets such as SQuAD BIBREF5, NewsQA BIBREF6, MSMARCO BIBREF7 etc. have facilitated research in question answering task. SQuAD BIBREF5 dataset itself has been the de facto choice for most of the previous works in question generation. However, 90% of the questions in SQuAD can be answered from a single sentence BIBREF8, hence former QG systems trained on SQuAD are not capable of distilling and utilizing information from multiple sentences. Recently released multi-hop datasets such as QAngaroo BIBREF9, ComplexWebQuestions BIBREF10 and HotPotQA BIBREF11 are more suitable for building QG systems that required to gather and utilize information across multiple documents as opposed to a single paragraph or sentence."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "In natural language processing (NLP), question generation is considered to be an important yet challenging problem. Given a passage and answer as inputs to the model, the task is to generate a semantically coherent question for the given answer.\n\nIn the past, question generation has been tackled using rule-based approaches such as question templates BIBREF0 or utilizing named entity information and predictive argument structures of sentences BIBREF1. Recently, neural-based approaches have accomplished impressive results BIBREF2, BIBREF3, BIBREF4 for the task of question generation. The availability of large-scale machine reading comprehension datasets such as SQuAD BIBREF5, NewsQA BIBREF6, MSMARCO BIBREF7 etc. have facilitated research in question answering task. SQuAD BIBREF5 dataset itself has been the de facto choice for most of the previous works in question generation. However, 90% of the questions in SQuAD can be answered from a single sentence BIBREF8, hence former QG systems trained on SQuAD are not capable of di",
+      "score": 0.03177805800756621,
+      "dense_score": 0.3009704351425171,
+      "bm25_score": 6.43493652791893,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.02143:c0024",
+      "paper_id": "2004.02143",
+      "paper_title": "Reinforced Multi-task Approach for Multi-hop Question Generation",
+      "section": "Proposed Approach ::: Multi-Hop Question Generation Model ::: MultiHop-Enhanced QG ::: MultiHop-Enhanced Reward (MER):",
+      "paragraph_ids": [
+        "2004.02143:s11:p0",
+        "2004.02143:s11:p1"
+      ],
+      "paragraph_texts": {
+        "2004.02143:s11:p0": "Our reward function is a neural network, we call it Question-Aware Supporting Fact Prediction network. We train our neural network based reward function for the supporting fact prediction task on HotPotQA dataset. This network takes as inputs the list of documents $L$ and the generated question $\\hat{Q}$, and predicts the supporting fact probability for each candidate sentence. This model subsumes the latest technical advances of question answering, including character-level models, self-attention BIBREF26, and bi-attention BIBREF18. The network architecture of the supporting facts prediction model is similar to BIBREF11, as shown in Figure FIGREF2 (right). For each candidate sentence in the document list, we concatenate the output of the self-attention layer at the first and last positions, and use a binary linear classifier to predict the probability that the current sentence is a supporting fact. This network is pre-trained on HotPotQA dataset using binary cross-entropy loss.",
+        "2004.02143:s11:p1": "For each generated question, we compute the F1 score (as a reward) between the ground truth supporting facts and the predicted supporting facts. This reward is supposed to be carefully used because the QG model can cheat by greedily copying words from the supporting facts to the generated question. In this case, even though high MER is achieved, the model loses the question generation ability. To handle this situation, we regularize this reward function with additional Rouge-L reward, which avoids the process of greedily copying words from the supporting facts by ensuring the content matching between the ground truth and generated question. We also experiment with BLEU as an additional reward, but Rouge-L as a reward has shown to outperform the BLEU reward function."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Our reward function is a neural network, we call it Question-Aware Supporting Fact Prediction network. We train our neural network based reward function for the supporting fact prediction task on HotPotQA dataset. This network takes as inputs the list of documents $L$ and the generated question $\\hat{Q}$, and predicts the supporting fact probability for each candidate sentence. This model subsumes the latest technical advances of question answering, including character-level models, self-attention BIBREF26, and bi-attention BIBREF18. The network architecture of the supporting facts prediction model is similar to BIBREF11, as shown in Figure FIGREF2 (right). For each candidate sentence in the document list, we concatenate the output of the self-attention layer at the first and last positions, and use a binary linear classifier to predict the probability that the current sentence is a supporting fact. This network is pre-trained on HotPotQA dataset using binary cross-entropy loss.\n\nFor each generated question, we compute the F1 score (as",
+      "score": 0.030303030303030304,
+      "dense_score": 0.27354371547698975,
+      "bm25_score": 4.647712385799078,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.02143:c0032",
+      "paper_id": "2004.02143",
+      "paper_title": "Reinforced Multi-task Approach for Multi-hop Question Generation",
+      "section": "Experimental Setup ::: Dataset:",
+      "paragraph_ids": [
+        "2004.02143:s14:p0",
+        "2004.02143:s14:p1",
+        "2004.02143:s14:p2"
+      ],
+      "paragraph_texts": {
+        "2004.02143:s14:p0": "We use the HotPotQA BIBREF11 dataset to evaluate our methods. This dataset consists of over 113k Wikipedia-based question-answer pairs, with each question requiring multi-step reasoning across multiple supporting documents to infer the answer. While there exists other multi-hop datasets BIBREF9, BIBREF10, only HotPotQA dataset provides the sentence-level ground-truth labels to locate the supporting facts in the list of documents. We combine the training set ($90,564$) and development set ($7,405$) and randomly split the resulting data, with 80% for training, 10% for development, 10% for testing.",
+        "2004.02143:s14:p1": "We conduct experiments to evaluate the performance of our proposed and other QG methods using the evaluation metrics: BLEU-1, BLEU-2, BLEU-3, BLEU-4 BIBREF39, ROUGE-L BIBREF40 and METEOR BIBREF41.",
+        "2004.02143:s14:p2": "Metric for MultiHoping in QG: To assess the multi-hop capability of the question generation model, we introduce additional metric SF coverage, which measures in terms of F1 score. This metric is similar to MultiHop-Enhanced Reward, where we use the question-aware supporting facts predictions network that takes the generated question and document list as input and predict the supporting facts. F1 score measures the average overlap between the predicted and ground-truth supporting facts as computed in BIBREF11."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We use the HotPotQA BIBREF11 dataset to evaluate our methods. This dataset consists of over 113k Wikipedia-based question-answer pairs, with each question requiring multi-step reasoning across multiple supporting documents to infer the answer. While there exists other multi-hop datasets BIBREF9, BIBREF10, only HotPotQA dataset provides the sentence-level ground-truth labels to locate the supporting facts in the list of documents. We combine the training set ($90,564$) and development set ($7,405$) and randomly split the resulting data, with 80% for training, 10% for development, 10% for testing.\n\nWe conduct experiments to evaluate the performance of our proposed and other QG methods using the evaluation metrics: BLEU-1, BLEU-2, BLEU-3, BLEU-4 BIBREF39, ROUGE-L BIBREF40 and METEOR BIBREF41.\n\nMetric for MultiHoping in QG: To assess the multi-",
+      "score": 0.02964254577157803,
+      "dense_score": 0.31220659613609314,
+      "bm25_score": 3.8194655705868907,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.02143:c0011",
+      "paper_id": "2004.02143",
+      "paper_title": "Reinforced Multi-task Approach for Multi-hop Question Generation",
+      "section": "Proposed Approach ::: Problem Statement:",
+      "paragraph_ids": [
+        "2004.02143:s3:p0"
+      ],
+      "paragraph_texts": {
+        "2004.02143:s3:p0": "In multi-hop question generation, we consider a document list $L$ with $n_L$ documents, and an $m$-word answer $A$. Let the total number of words in all the documents $D_i \\in L$ combined be $N$. Let a document list $L$ contains a total of $K$ candidate sentences $CS=\\lbrace S_1, S_2, \\ldots , S_K\\rbrace $ and a set of supporting facts $SF$ such that $SF \\in CS$. The answer $A=\\lbrace w_{D_k^{a_1}} , w_{D_k^{a_2}}, \\ldots , w_{D_k^{a_m}} \\rbrace $ is an $m$-length text span in one of the documents $D_k \\in L$. Our task is to generate an $n_Q$-word question sequence $\\hat{Q}= \\lbrace y_1, y_2, \\ldots , y_{n_Q} \\rbrace $ whose answer is based on the supporting facts $SF$ in document list $L$. Our proposed model for multi-hop question generation is depicted in Figure FIGREF2."
+      },
+      "page_number": null,
+      "token_count": 102,
+      "text": "-length text span in one of the documents $D_k \\in L$. Our task is to generate an $n_Q$-word question sequence $\\hat{Q}= \\lbrace y_1, y_2, \\ldots , y_{n_Q} \\rbrace $ whose answer is based on the supporting facts $SF$ in document list $L$. Our proposed model for multi-hop question generation is depicted in Figure FIGREF2.",
+      "score": 0.029418126757516764,
+      "dense_score": 0.2665669918060303,
+      "bm25_score": 3.9718302062852175,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.02143:c0000",
+      "paper_id": "2004.02143",
+      "paper_title": "Reinforced Multi-task Approach for Multi-hop Question Generation",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "2004.02143:s0:p0"
+      ],
+      "paragraph_texts": {
+        "2004.02143:s0:p0": "Question generation (QG) attempts to solve the inverse of question answering (QA) problem by generating a natural language question given a document and an answer. While sequence to sequence neural models surpass rule-based systems for QG, they are limited in their capacity to focus on more than one supporting fact. For QG, we often require multiple supporting facts to generate high-quality questions. Inspired by recent works on multi-hop reasoning in QA, we take up Multi-hop question generation, which aims at generating relevant questions based on supporting facts in the context. We employ multitask learning with the auxiliary task of answer-aware supporting fact prediction to guide the question generator. In addition, we also proposed a question-aware reward function in a Reinforcement Learning (RL) framework to maximize the utilization of the supporting facts. We demonstrate the effectiveness of our approach through experiments on the multi-hop question answering dataset, HotPotQA. Empirical evaluation shows our model to outperform the single-hop neural question generation models on both automatic evaluation metrics such as BLEU, METEOR, and ROUGE, and human evaluation metrics for quality and coverage of the generated questions."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Question generation (QG) attempts to solve the inverse of question answering (QA) problem by generating a natural language question given a document and an answer. While sequence to sequence neural models surpass rule-based systems for QG, they are limited in their capacity to focus on more than one supporting fact. For QG, we often require multiple supporting facts to generate high-quality questions. Inspired by recent works on multi-hop reasoning in QA, we take up Multi-hop question generation, which aims at generating relevant questions based on supporting facts in the context. We employ multitask learning with the auxiliary task of answer-aware supporting fact prediction to guide the question generator. In addition, we also proposed a question-aware reward function in a Reinforcement Learning (RL) framework to maximize the utilization of the supporting facts. We demonstrate the effectiveness of our approach through experiments on the multi-hop question answering dataset, HotPotQA. Empirical evaluation shows our model to outperform the single-hop neural question generation models on both automatic evaluation metrics such as BLEU",
+      "score": 0.025873015873015874,
+      "dense_score": 0.1529923975467682,
+      "bm25_score": 5.355898788254118,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.02143:c0030",
+      "paper_id": "2004.02143",
+      "paper_title": "Reinforced Multi-task Approach for Multi-hop Question Generation",
+      "section": "Experimental Setup",
+      "paragraph_ids": [
+        "2004.02143:s13:p2"
+      ],
+      "paragraph_texts": {
+        "2004.02143:s13:p2": "where $\\gamma _1$, $\\gamma _2$, and $\\gamma _3$ correspond to the weights of $\\mathcal {L}_{rl}$, $\\mathcal {L}_{ml}$, and $\\mathcal {L}_{sp}$, respectively. In our experiments, we use the same vocabulary for both the encoder and decoder. Our vocabulary consists of the top 50,000 frequent words from the training data. We use the development dataset for hyper-parameter tuning. Pre-trained GloVe embeddings BIBREF34 of dimension 300 are used in the document encoding step. The hidden dimension of all the LSTM cells is set to 512. Answer tagging features and supporting facts position features are embedded to 3-dimensional vectors. The dropout BIBREF35 probability $p$ is set to $0.3$. The beam size is set to 4 for beam search. We initialize the model parameters randomly using a Gaussian distribution with Xavier scheme BIBREF36. We first pre-train the network by minimizing only the maximum likelihood (ML) loss. Next, we initialize our model with the pre-trained ML weights and train the network with the mixed-objective learning function. The following values of hyperparameters are found to be optimal: (i) $\\gamma _1=0.99$, $\\gamma _2=0.01$, $\\gamma _3=0.1$, (ii) $d_1=300$, $d_2=d_3=3$, (iii) $\\alpha =0.9, \\beta = 10$, $h=5000$. Adam BIBREF37 optimizer is used to train the model with (i) $ \\beta _{1} = 0.9 $, (ii) $ \\beta _{2} = 0.999 $, and (iii) $ \\epsilon =10^{-8} $. For MTL-QG training, the initial learning rate is set to $0.01$. For our proposed model training the learning rate is set to $0.00001$. We also apply gradient clipping BIBREF38 with range $ [-5, 5] $."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "top 50,000 frequent words from the training data. We use the development dataset for hyper-parameter tuning. Pre-trained GloVe embeddings BIBREF34 of dimension 300 are used in the document encoding step. The hidden dimension of all the LSTM cells is set to 512. Answer tagging features and supporting facts position features are embedded to 3-dimensional vectors. The dropout BIBREF35 probability $p$ is set to $0.3$. The beam size is set to 4 for beam search. We initialize the model parameters randomly using a Gaussian distribution with Xavier scheme BIBREF36. We first pre-train the network by minimizing only the maximum likelihood (ML) loss. Next, we initialize our model with the pre-trained ML weights and train the network with the mixed-objective learning function. The following values of hyperparameters are found to be optimal: (i) $\\gamma _1=0.99$, $\\gamma _2=0.01$, $\\gamma _3",
+      "score": 0.028991596638655463,
+      "dense_score": 0.25116246938705444,
+      "bm25_score": 4.015297925120847,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.02143:c0035",
+      "paper_id": "2004.02143",
+      "paper_title": "Reinforced Multi-task Approach for Multi-hop Question Generation",
+      "section": "Results and Analysis",
+      "paragraph_ids": [
+        "2004.02143:s15:p2",
+        "2004.02143:s15:p3",
+        "2004.02143:s15:p4"
+      ],
+      "paragraph_texts": {
+        "2004.02143:s15:p2": "(2) MTL-QG: This variant is similar to the SharedEncoder-QG, here we introduce another Bi-LSTM layer which takes the question, answer and supporting fact embedding as shown in Eq. DISPLAY_FORM11.",
+        "2004.02143:s15:p3": "The automatic evaluation scores of our proposed method, baselines, and state-of-the-art single-hop question generation model on the HotPotQA test set are shown in Table TABREF26. The performance improvements with our proposed model over the baselines and state-of-the-arts are statistically significant as $(p <0.005)$. For the question-aware supporting fact prediction model (c.f. SECREF21), we obtain the F1 and EM scores of $84.49$ and $44.20$, respectively, on the HotPotQA development dataset. We can not directly compare the result ($21.17$ BLEU-4) on the HotPotQA dataset reported in BIBREF44 as their dataset split is different and they only use the ground-truth supporting facts to generate the questions.",
+        "2004.02143:s15:p4": "We also measure the multi-hopping in terms of SF coverage and reported the results in Table TABREF26 and Table TABREF27. We achieve skyline performance of $80.41$ F1 value on the ground-truth questions of the test dataset of HotPotQA."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "bedding as shown in Eq. DISPLAY_FORM11.\n\nThe automatic evaluation scores of our proposed method, baselines, and state-of-the-art single-hop question generation model on the HotPotQA test set are shown in Table TABREF26. The performance improvements with our proposed model over the baselines and state-of-the-arts are statistically significant as $(p <0.005)$. For the question-aware supporting fact prediction model (c.f. SECREF21), we obtain the F1 and EM scores of $84.49$ and $44.20$, respectively, on the HotPotQA development dataset. We can not directly compare the result ($21.17$ BLEU-4) on the HotPotQA dataset reported in BIBREF44 as their dataset split is different and they only use the ground-truth supporting facts to generate the questions.\n\nWe also measure the multi-hopping in terms of SF coverage and reported the results in Table TABREF26 and Table TAB",
+      "score": 0.028958333333333336,
+      "dense_score": 0.23919031023979187,
+      "bm25_score": 4.851471148528917,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.02143:c0020",
+      "paper_id": "2004.02143",
+      "paper_title": "Reinforced Multi-task Approach for Multi-hop Question Generation",
+      "section": "Proposed Approach ::: Multi-Hop Question Generation Model ::: Multi-task Learning",
+      "paragraph_ids": [
+        "2004.02143:s8:p0",
+        "2004.02143:s8:p1"
+      ],
+      "paragraph_texts": {
+        "2004.02143:s8:p0": "We introduce the task of answer-aware supporting facts prediction to condition the QG model's encoder with the supporting facts information. Multi-task learning facilitates the QG model to automatically select the supporting facts conditioned on the given answer. This is achieved by using a multi-task learning framework where the answer-aware supporting facts prediction network and Multi-hop QG share a common document encoder (Section SECREF8). The network takes the encoded representation of each candidate sentence $S_i \\in CS$ as input and sentence-wise predictions for the supporting facts. More specifically, we concatenate the first and last hidden state representation of each candidate sentence from the encoder outputs and pass it through a fully-connected layer that outputs a Sigmoid probability for the sentence to be a supporting fact. The architecture of this network is illustrated in Figure FIGREF2 (left). This network is then trained with a binary cross entropy loss and the ground-truth supporting facts labels:",
+        "2004.02143:s8:p1": "where $N$ is the number of document list, $S$ the number of candidate sentences in a particular training example, $\\delta _i^j$ and $p_i^{j}$ represent the ground truth supporting facts label and the output Sigmoid probability, respectively."
+      },
+      "page_number": null,
+      "token_count": 86,
+      "text": "F2 (left). This network is then trained with a binary cross entropy loss and the ground-truth supporting facts labels:\n\nwhere $N$ is the number of document list, $S$ the number of candidate sentences in a particular training example, $\\delta _i^j$ and $p_i^{j}$ represent the ground truth supporting facts label and the output Sigmoid probability, respectively.",
+      "score": 0.028588564574170333,
+      "dense_score": 0.3833724558353424,
+      "bm25_score": 3.5683399745698567,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.02143:c0004",
+      "paper_id": "2004.02143",
+      "paper_title": "Reinforced Multi-task Approach for Multi-hop Question Generation",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "2004.02143:s1:p2",
+        "2004.02143:s1:p3"
+      ],
+      "paragraph_texts": {
+        "2004.02143:s1:p2": "In multi-hop question answering, one has to reason over multiple relevant sentences from different paragraphs to answer a given question. We refer to these relevant sentences as supporting facts in the context. Hence, we frame Multi-hop question generation as the task of generating the question conditioned on the information gathered from reasoning over all the supporting facts across multiple paragraphs/documents. Since this task requires assembling and summarizing information from multiple relevant documents in contrast to a single sentence/paragraph, therefore, it is more challenging than the existing single-hop QG task. Further, the presence of irrelevant information makes it difficult to capture the supporting facts required for question generation. The explicit information about the supporting facts in the document is not often readily available, which makes the task more complex. In this work, we provide an alternative to get the supporting facts information from the document with the help of multi-task learning. Table TABREF1 gives sample examples from SQuAD and HotPotQA dataset. It is cleared from the example that the single-hop question is formed by focusing on a single sentence/document and answer, while in multi-hop question, multiple supporting facts from different documents and answer are accumulated to form the question.",
+        "2004.02143:s1:p3": "Multi-hop QG has real-world applications in several domains, such as education, chatbots, etc. The questions generated from the multi-hop approach will inspire critical thinking in students by encouraging them to reason over the relationship between multiple sentences to answer correctly. Specifically, solving these questions requires higher-order cognitive-skills (e.g., applying, analyzing). Therefore, forming challenging questions is crucial for evaluating a student’s knowledge and stimulating self-learning. Similarly, in goal-oriented chatbots, multi-hop QG is an important skill for chatbots, e.g., in initiating conversations, asking and providing detailed information to the user by considering multiple sources of information. In contrast, in a single-hop QG, only single source of information is considered while generation."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "paragraphs/documents. Since this task requires assembling and summarizing information from multiple relevant documents in contrast to a single sentence/paragraph, therefore, it is more challenging than the existing single-hop QG task. Further, the presence of irrelevant information makes it difficult to capture the supporting facts required for question generation. The explicit information about the supporting facts in the document is not often readily available, which makes the task more complex. In this work, we provide an alternative to get the supporting facts information from the document with the help of multi-task learning. Table TABREF1 gives sample examples from SQuAD and HotPotQA dataset. It is cleared from the example that the single-hop question is formed by focusing on a single sentence/document and answer, while in multi-hop question, multiple supporting facts from different documents and answer are accumulated to form the question.\n\nMulti-hop QG has real-world applications in several domains, such as education, chatbots, etc. The questions generated from the multi-hop approach will inspire critical thinking in students by encouraging them",
+      "score": 0.027884615384615386,
+      "dense_score": 0.22251872718334198,
+      "bm25_score": 4.651609969174659,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.02143:c0036",
+      "paper_id": "2004.02143",
+      "paper_title": "Reinforced Multi-task Approach for Multi-hop Question Generation",
+      "section": "Results and Analysis",
+      "paragraph_ids": [
+        "2004.02143:s15:p3",
+        "2004.02143:s15:p4"
+      ],
+      "paragraph_texts": {
+        "2004.02143:s15:p3": "The automatic evaluation scores of our proposed method, baselines, and state-of-the-art single-hop question generation model on the HotPotQA test set are shown in Table TABREF26. The performance improvements with our proposed model over the baselines and state-of-the-arts are statistically significant as $(p <0.005)$. For the question-aware supporting fact prediction model (c.f. SECREF21), we obtain the F1 and EM scores of $84.49$ and $44.20$, respectively, on the HotPotQA development dataset. We can not directly compare the result ($21.17$ BLEU-4) on the HotPotQA dataset reported in BIBREF44 as their dataset split is different and they only use the ground-truth supporting facts to generate the questions.",
+        "2004.02143:s15:p4": "We also measure the multi-hopping in terms of SF coverage and reported the results in Table TABREF26 and Table TABREF27. We achieve skyline performance of $80.41$ F1 value on the ground-truth questions of the test dataset of HotPotQA."
+      },
+      "page_number": null,
+      "token_count": 72,
+      "text": "and they only use the ground-truth supporting facts to generate the questions.\n\nWe also measure the multi-hopping in terms of SF coverage and reported the results in Table TABREF26 and Table TABREF27. We achieve skyline performance of $80.41$ F1 value on the ground-truth questions of the test dataset of HotPotQA.",
+      "score": 0.02758751902587519,
+      "dense_score": 0.2406141459941864,
+      "bm25_score": 3.860725433351959,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 3,
+  "spans": 1,
+  "stop": "budget exhausted",
+  "plan": {
+    "task": "qa",
+    "question": "What language is in the dataset?",
+    "jobs": [
+      {
+        "paper_id": "2004.02143",
+        "dimension": "dataset",
+        "query": "What language is in the dataset?",
+        "section": null
+      },
+      {
+        "paper_id": "2004.02143",
+        "dimension": "language",
+        "query": "What language is in the dataset?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What language is in the dataset?",
+      "output": {
+        "task": "qa",
+        "question": "What language is in the dataset?",
+        "jobs": [
+          {
+            "paper_id": "2004.02143",
+            "dimension": "dataset",
+            "query": "What language is in the dataset?",
+            "section": null
+          },
+          {
+            "paper_id": "2004.02143",
+            "dimension": "language",
+            "query": "What language is in the dataset?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "What language is in the dataset?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "2004.02143",
+        "section": null
+      },
+      "output": [
+        "2004.02143:c0002",
+        "2004.02143:c0024",
+        "2004.02143:c0032",
+        "2004.02143:c0011",
+        "2004.02143:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2004.02143",
+        "dimension": "dataset",
+        "query": "What language is in the dataset?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "2004.02143:c0011"
+        ],
+        "reason": "dataset: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "We demonstrate the effectiveness of our approach through experiments on the multi-hop question answering dataset, HotPotQA."
+        ]
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "What language is in the dataset?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "2004.02143",
+        "section": null
+      },
+      "output": [
+        "2004.02143:c0002",
+        "2004.02143:c0024",
+        "2004.02143:c0032",
+        "2004.02143:c0011",
+        "2004.02143:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2004.02143",
+        "dimension": "language",
+        "query": "What language is in the dataset?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "2004.02143:c0002",
+          "2004.02143:c0024",
+          "2004.02143:c0032",
+          "2004.02143:c0011",
+          "2004.02143:c0000"
+        ],
+        "reason": "language: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "retry",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "What language is in the dataset?",
+        "method": "hybrid",
+        "top_k": 10,
+        "paper_id": "2004.02143",
+        "section": null
+      },
+      "output": [
+        "2004.02143:c0002",
+        "2004.02143:c0024",
+        "2004.02143:c0032",
+        "2004.02143:c0011",
+        "2004.02143:c0030",
+        "2004.02143:c0035",
+        "2004.02143:c0020",
+        "2004.02143:c0004",
+        "2004.02143:c0036",
+        "2004.02143:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2004.02143",
+        "dimension": "language",
+        "query": "What language is in the dataset?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "2004.02143:c0002",
+          "2004.02143:c0024",
+          "2004.02143:c0032",
+          "2004.02143:c0011",
+          "2004.02143:c0030",
+          "2004.02143:c0035",
+          "2004.02143:c0020",
+          "2004.02143:c0004",
+          "2004.02143:c0036",
+          "2004.02143:c0000"
+        ],
+        "reason": "language: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "2004.02143:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "",
+        "fallback": false,
+        "citation_mode": "Extractive answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "2004.02143",
+      "dimension": "dataset",
+      "found": true
+    },
+    {
+      "paper_id": "2004.02143",
+      "dimension": "language",
+      "found": false
+    }
+  ],
+  "retry_count": 1,
+  "elapsed_seconds": 0.053,
+  "verification_enabled": true,
+  "trace_id": "c121d9d41315",
+  "timestamp_utc": "2026-12-20T15:53:26.297707+00:00"
+}

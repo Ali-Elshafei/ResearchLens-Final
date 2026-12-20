@@ -1,0 +1,288 @@
+{
+  "answer": "Catalan and Chinese [E1]",
+  "answer_body": "Catalan and Chinese",
+  "answer_type": "Generated answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "1805.11598:c0015",
+      "paper_id": "1805.11598",
+      "paper_title": "Polyglot Semantic Role Labeling",
+      "section": "Experiments",
+      "paragraph_ids": [
+        "1805.11598:s8:p1"
+      ],
+      "paragraph_texts": {
+        "1805.11598:s8:p0": "We present our results in Table TABREF11 . We observe that simple polyglot training improves over monolingual training, with the exception of Czech, where we observe no change in performance. The languages with the fewest training examples (German, Japanese, Catalan) show the most improvement, while large-dataset languages such as Czech or Chinese see little or no improvement (Figure FIGREF10 ).",
+        "1805.11598:s8:p1": "The language ID model performs inconsistently; it is better than the simple polyglot model in some cases, including Czech, but not in all. The language-specific LSTMs model performs best on a few languages, such as Catalan and Chinese, but worst on others. While these results may reflect differences between languages in the optimal amount of crosslingual sharing, we focus on the simple polyglot results in our analysis, which sufficiently demonstrate that polyglot training can improve performance over monolingual training.",
+        "1805.11598:s8:p2": "We also report performance of state-of-the-art systems in each of these languages, all of which make explicit use of syntactic features, marcheggiani2017lstm excepted. While this results in better performance on many languages, our model has the advantage of not relying on a syntactic parser, and is hence more applicable to languages with lower resources. However, the results suggest that syntactic information is critical for strong performance on German, which has the fewest predicates and thus the least semantic annotation for a semantics-only model to learn from. Nevertheless, our baseline is on par with the best published scores for Chinese, and it shows strong performance on most languages."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "The language-specific LSTMs model performs best on a few languages, such as Catalan and Chinese, but worst on others.",
+      "score": 0.030017921146953404,
+      "dense_score": 0.46204233169555664,
+      "bm25_score": 1.108955078127834,
+      "method": "hybrid",
+      "quotes": [
+        "The language-specific LSTMs model performs best on a few languages, such as Catalan and Chinese, but worst on others."
+      ]
+    }
+  },
+  "raw_answer": "Catalan and Chinese [E1]",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Generated answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "1805.11598:c0013",
+      "paper_id": "1805.11598",
+      "paper_title": "Polyglot Semantic Role Labeling",
+      "section": "Language Identification",
+      "paragraph_ids": [
+        "1805.11598:s6:p0"
+      ],
+      "paragraph_texts": {
+        "1805.11598:s6:p0": "In the second variant, we concatenate a language ID vector to each multilingual word embedding and predicate indicator feature in the input representation. This vector is randomly initialized and updated in training. These additional parameters provide a small degree of language-specificity in the model, while still sharing most parameters."
+      },
+      "page_number": null,
+      "token_count": 65,
+      "text": "In the second variant, we concatenate a language ID vector to each multilingual word embedding and predicate indicator feature in the input representation. This vector is randomly initialized and updated in training. These additional parameters provide a small degree of language-specificity in the model, while still sharing most parameters.",
+      "score": 0.032266458495966696,
+      "dense_score": 0.5050431489944458,
+      "bm25_score": 1.538762512900744,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1805.11598:c0023",
+      "paper_id": "1805.11598",
+      "paper_title": "Polyglot Semantic Role Labeling",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1805.11598:caption2"
+      ],
+      "paragraph_texts": {
+        "1805.11598:caption2": "Figure 2: Improvement in absolute F1 with polyglot training with addition of English. Languages are sorted in order of increasing number of predicates in the training set."
+      },
+      "page_number": null,
+      "token_count": 34,
+      "text": "Figure 2: Improvement in absolute F1 with polyglot training with addition of English. Languages are sorted in order of increasing number of predicates in the training set.",
+      "score": 0.03125,
+      "dense_score": 0.4386606812477112,
+      "bm25_score": 1.4045160928425298,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1805.11598:c0015",
+      "paper_id": "1805.11598",
+      "paper_title": "Polyglot Semantic Role Labeling",
+      "section": "Experiments",
+      "paragraph_ids": [
+        "1805.11598:s8:p0",
+        "1805.11598:s8:p1",
+        "1805.11598:s8:p2"
+      ],
+      "paragraph_texts": {
+        "1805.11598:s8:p0": "We present our results in Table TABREF11 . We observe that simple polyglot training improves over monolingual training, with the exception of Czech, where we observe no change in performance. The languages with the fewest training examples (German, Japanese, Catalan) show the most improvement, while large-dataset languages such as Czech or Chinese see little or no improvement (Figure FIGREF10 ).",
+        "1805.11598:s8:p1": "The language ID model performs inconsistently; it is better than the simple polyglot model in some cases, including Czech, but not in all. The language-specific LSTMs model performs best on a few languages, such as Catalan and Chinese, but worst on others. While these results may reflect differences between languages in the optimal amount of crosslingual sharing, we focus on the simple polyglot results in our analysis, which sufficiently demonstrate that polyglot training can improve performance over monolingual training.",
+        "1805.11598:s8:p2": "We also report performance of state-of-the-art systems in each of these languages, all of which make explicit use of syntactic features, marcheggiani2017lstm excepted. While this results in better performance on many languages, our model has the advantage of not relying on a syntactic parser, and is hence more applicable to languages with lower resources. However, the results suggest that syntactic information is critical for strong performance on German, which has the fewest predicates and thus the least semantic annotation for a semantics-only model to learn from. Nevertheless, our baseline is on par with the best published scores for Chinese, and it shows strong performance on most languages."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We present our results in Table TABREF11 . We observe that simple polyglot training improves over monolingual training, with the exception of Czech, where we observe no change in performance. The languages with the fewest training examples (German, Japanese, Catalan) show the most improvement, while large-dataset languages such as Czech or Chinese see little or no improvement (Figure FIGREF10 ).\n\nThe language ID model performs inconsistently; it is better than the simple polyglot model in some cases, including Czech, but not in all. The language-specific LSTMs model performs best on a few languages, such as Catalan and Chinese, but worst on others. While these results may reflect differences between languages in the optimal amount of crosslingual sharing, we focus on the simple polyglot results in our analysis, which sufficiently demonstrate that polyglot training can improve performance over monolingual training.\n\nWe also report performance of state-of-the-art systems in each of these languages, all of which make explicit use of syntactic features, marche",
+      "score": 0.030017921146953404,
+      "dense_score": 0.46204233169555664,
+      "bm25_score": 1.108955078127834,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1805.11598:c0019",
+      "paper_id": "1805.11598",
+      "paper_title": "Polyglot Semantic Role Labeling",
+      "section": "Conclusion",
+      "paragraph_ids": [
+        "1805.11598:s10:p0"
+      ],
+      "paragraph_texts": {
+        "1805.11598:s10:p0": "In this work, we have explored a straightforward method for polyglot training in SRL: use multilingual word vectors and combine training data across languages. This allows sharing without crosslingual alignments, shared annotation, or parallel data. We demonstrate that a polyglot model can outperform a monolingual one for semantic analysis, particularly for languages with less data."
+      },
+      "page_number": null,
+      "token_count": 79,
+      "text": "In this work, we have explored a straightforward method for polyglot training in SRL: use multilingual word vectors and combine training data across languages. This allows sharing without crosslingual alignments, shared annotation, or parallel data. We demonstrate that a polyglot model can outperform a monolingual one for semantic analysis, particularly for languages with less data.",
+      "score": 0.029906956136464335,
+      "dense_score": 0.3582721948623657,
+      "bm25_score": 4.8961623111176,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1805.11598:c0000",
+      "paper_id": "1805.11598",
+      "paper_title": "Polyglot Semantic Role Labeling",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1805.11598:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1805.11598:s0:p0": "Previous approaches to multilingual semantic dependency parsing treat languages independently, without exploiting the similarities between semantic structures across languages. We experiment with a new approach where we combine resources from a pair of languages in the CoNLL 2009 shared task to build a polyglot semantic role labeler. Notwithstanding the absence of parallel data, and the dissimilarity in annotations between languages, our approach results in an improvement in SRL performance on multiple languages over a monolingual baseline. Analysis of the polyglot model shows it to be advantageous in lower-resource settings."
+      },
+      "page_number": null,
+      "token_count": 118,
+      "text": "Previous approaches to multilingual semantic dependency parsing treat languages independently, without exploiting the similarities between semantic structures across languages. We experiment with a new approach where we combine resources from a pair of languages in the CoNLL 2009 shared task to build a polyglot semantic role labeler. Notwithstanding the absence of parallel data, and the dissimilarity in annotations between languages, our approach results in an improvement in SRL performance on multiple languages over a monolingual baseline. Analysis of the polyglot model shows it to be advantageous in lower-resource settings.",
+      "score": 0.027479766610201392,
+      "dense_score": 0.33619171380996704,
+      "bm25_score": 1.1450166634579504,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "what languages are explored in this paper?",
+    "jobs": [
+      {
+        "paper_id": "1805.11598",
+        "dimension": "language",
+        "query": "what languages are explored in this paper?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "what languages are explored in this paper?",
+      "output": {
+        "task": "qa",
+        "question": "what languages are explored in this paper?",
+        "jobs": [
+          {
+            "paper_id": "1805.11598",
+            "dimension": "language",
+            "query": "what languages are explored in this paper?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "what languages are explored in this paper?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1805.11598",
+        "section": null
+      },
+      "output": [
+        "1805.11598:c0013",
+        "1805.11598:c0023",
+        "1805.11598:c0015",
+        "1805.11598:c0019",
+        "1805.11598:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1805.11598",
+        "dimension": "language",
+        "query": "what languages are explored in this paper?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1805.11598:c0023",
+          "1805.11598:c0019",
+          "1805.11598:c0000"
+        ],
+        "reason": "language: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "The language-specific LSTMs model performs best on a few languages, such as Catalan and Chinese, but worst on others."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1805.11598:c0015"
+        ]
+      },
+      "output": {
+        "raw_answer": "Catalan and Chinese [E1]",
+        "fallback": false,
+        "citation_mode": "Generated answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1805.11598",
+      "dimension": "language",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 2.278,
+  "verification_enabled": true,
+  "trace_id": "18ff79cf619e",
+  "timestamp_utc": "2026-12-20T15:52:45.980979+00:00"
+}

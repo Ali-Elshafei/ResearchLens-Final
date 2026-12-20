@@ -1,0 +1,288 @@
+{
+  "answer": "We evaluate our approach on the SParC dataset and demonstrate the benefit of editing compared with the state-of-the-art baselines which generate SQL from scratch. [E1]",
+  "answer_body": "We evaluate our approach on the SParC dataset and demonstrate the benefit of editing compared with the state-of-the-art baselines which generate SQL from scratch.",
+  "answer_type": "Extractive answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "1909.00786:c0000",
+      "paper_id": "1909.00786",
+      "paper_title": "Editing-Based SQL Query Generation for Cross-Domain Context-Dependent Questions",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1909.00786:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00786:s0:p0": "We focus on the cross-domain context-dependent text-to-SQL generation task. Based on the observation that adjacent natural language questions are often linguistically dependent and their corresponding SQL queries tend to overlap, we utilize the interaction history by editing the previous predicted query to improve the generation quality. Our editing mechanism views SQL as sequences and reuses generation results at the token level in a simple manner. It is flexible to change individual tokens and robust to error propagation. Furthermore, to deal with complex table structures in different domains, we employ an utterance-table encoder and a table-aware decoder to incorporate the context of the user utterance and the table schema. We evaluate our approach on the SParC dataset and demonstrate the benefit of editing compared with the state-of-the-art baselines which generate SQL from scratch. Our code is available at this https URL."
+      },
+      "page_number": null,
+      "token_count": 182,
+      "text": "We evaluate our approach on the SParC dataset and demonstrate the benefit of editing compared with the state-of-the-art baselines which generate SQL from scratch.",
+      "score": 0.03252247488101534,
+      "dense_score": 0.5483266711235046,
+      "bm25_score": 15.84370819391793,
+      "method": "hybrid",
+      "quotes": [
+        "We evaluate our approach on the SParC dataset and demonstrate the benefit of editing compared with the state-of-the-art baselines which generate SQL from scratch."
+      ]
+    }
+  },
+  "raw_answer": "The benefit in experiments of this editing approach is comparable to generating entire SQL from scratch.",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Extractive answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "context": [
+    {
+      "chunk_id": "1909.00786:c0000",
+      "paper_id": "1909.00786",
+      "paper_title": "Editing-Based SQL Query Generation for Cross-Domain Context-Dependent Questions",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1909.00786:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00786:s0:p0": "We focus on the cross-domain context-dependent text-to-SQL generation task. Based on the observation that adjacent natural language questions are often linguistically dependent and their corresponding SQL queries tend to overlap, we utilize the interaction history by editing the previous predicted query to improve the generation quality. Our editing mechanism views SQL as sequences and reuses generation results at the token level in a simple manner. It is flexible to change individual tokens and robust to error propagation. Furthermore, to deal with complex table structures in different domains, we employ an utterance-table encoder and a table-aware decoder to incorporate the context of the user utterance and the table schema. We evaluate our approach on the SParC dataset and demonstrate the benefit of editing compared with the state-of-the-art baselines which generate SQL from scratch. Our code is available at this https URL."
+      },
+      "page_number": null,
+      "token_count": 182,
+      "text": "We focus on the cross-domain context-dependent text-to-SQL generation task. Based on the observation that adjacent natural language questions are often linguistically dependent and their corresponding SQL queries tend to overlap, we utilize the interaction history by editing the previous predicted query to improve the generation quality. Our editing mechanism views SQL as sequences and reuses generation results at the token level in a simple manner. It is flexible to change individual tokens and robust to error propagation. Furthermore, to deal with complex table structures in different domains, we employ an utterance-table encoder and a table-aware decoder to incorporate the context of the user utterance and the table schema. We evaluate our approach on the SParC dataset and demonstrate the benefit of editing compared with the state-of-the-art baselines which generate SQL from scratch. Our code is available at this https URL.",
+      "score": 0.03252247488101534,
+      "dense_score": 0.5483266711235046,
+      "bm25_score": 15.84370819391793,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00786:c0035",
+      "paper_id": "1909.00786",
+      "paper_title": "Editing-Based SQL Query Generation for Cross-Domain Context-Dependent Questions",
+      "section": "Conclusions",
+      "paragraph_ids": [
+        "1909.00786:s16:p0"
+      ],
+      "paragraph_texts": {
+        "1909.00786:s16:p0": "In this paper, we propose an editing-based encoder-decoder model to address the problem of context-dependent cross-domain text-to-SQL generation. While being simple, empirical results demonstrate the benefits of our editing mechanism. The approach is more robust to error propagation than copying segments, and its performance increases when the basic text-to-SQL generation quality (without editing) is better."
+      },
+      "page_number": null,
+      "token_count": 82,
+      "text": "In this paper, we propose an editing-based encoder-decoder model to address the problem of context-dependent cross-domain text-to-SQL generation. While being simple, empirical results demonstrate the benefits of our editing mechanism. The approach is more robust to error propagation than copying segments, and its performance increases when the basic text-to-SQL generation quality (without editing) is better.",
+      "score": 0.032018442622950824,
+      "dense_score": 0.5505879521369934,
+      "bm25_score": 8.378238436429504,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00786:c0022",
+      "paper_id": "1909.00786",
+      "paper_title": "Editing-Based SQL Query Generation for Cross-Domain Context-Dependent Questions",
+      "section": "Related Work",
+      "paragraph_ids": [
+        "1909.00786:s9:p2",
+        "1909.00786:s9:p3",
+        "1909.00786:s9:p4"
+      ],
+      "paragraph_texts": {
+        "1909.00786:s9:p2": "Relatively less effort has been devoted to context-dependent semantic parsing on datasets including ATIS BIBREF1, BIBREF31, SpaceBook BIBREF32, SCONE BIBREF33, BIBREF34, BIBREF35, BIBREF36, BIBREF37, SequentialQA BIBREF38, SParC BIBREF0 and CoSQL BIBREF39. On ATIS, miller1996fully maps utterances to semantic frames which are then mapped to SQL queries; zettlemoyer2009learning starts with context-independent Combinatory Categorial Grammar (CCG) parsing and then resolves references to generate lambda-calculus logical forms for sequences of sentences. The most relevant to our work is suhr2018learning, who generate ATIS SQL queries from interactions by incorporating history with an interaction-level encoder and copying segments of previously generated queries. Furthermore, SCONE contains three domains using stack- or list-like elements and most queries include a single binary predicate. SequentialQA is created by decomposing some complicated questions in WikiTableQuestions BIBREF40. Since both SCONE and SequentialQA are annotated with only denotations but not query labels, they don't include many questions with rich semantic and contextual types. For example, SequentialQA BIBREF38 requires that the answer to follow-up questions must be a subset of previous answers, and most of the questions can be answered by simple SQL queries with SELECT and WHERE clauses.",
+        "1909.00786:s9:p3": "Concurrent with our work, yu2019cosql introduced CoSQL, a large-scale cross-domain conversational text-to-SQL corpus collected under the Wizard-of-Oz setting. Each dialogue in CoSQL simulates a DB querying scenario with a crowd worker as a user and a college computer science student who is familiar with SQL as an expert. Question-SQL pairs in CoSQL reflect greater diversity in user backgrounds compared to other corpora and involve frequent changes in user intent between pairs or ambiguous questions that require user clarification. These features pose new challenges for text-to-SQL systems.",
+        "1909.00786:s9:p4": "Our work is also related to recently proposed approaches to code generation by editing BIBREF41, BIBREF42, BIBREF43. While they follow the framework of generating code by editing the relevant examples retrieved from training data, we focus on a context-dependent setting where we generate queries from the previous query predicted by the system itself."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "semantic and contextual types. For example, SequentialQA BIBREF38 requires that the answer to follow-up questions must be a subset of previous answers, and most of the questions can be answered by simple SQL queries with SELECT and WHERE clauses.\n\nConcurrent with our work, yu2019cosql introduced CoSQL, a large-scale cross-domain conversational text-to-SQL corpus collected under the Wizard-of-Oz setting. Each dialogue in CoSQL simulates a DB querying scenario with a crowd worker as a user and a college computer science student who is familiar with SQL as an expert. Question-SQL pairs in CoSQL reflect greater diversity in user backgrounds compared to other corpora and involve frequent changes in user intent between pairs or ambiguous questions that require user clarification. These features pose new challenges for text-to-SQL systems.\n\nOur work is also related to recently proposed approaches to code generation by editing BIBREF41, BIBREF42, BIBREF43. While they follow the framework of generating code by editing",
+      "score": 0.030834914611005692,
+      "dense_score": 0.5023376941680908,
+      "bm25_score": 8.834382519041036,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00786:c0033",
+      "paper_id": "1909.00786",
+      "paper_title": "Editing-Based SQL Query Generation for Cross-Domain Context-Dependent Questions",
+      "section": "Experimental Results ::: Effect of Query Editing",
+      "paragraph_ids": [
+        "1909.00786:s15:p0",
+        "1909.00786:s15:p1",
+        "1909.00786:s15:p2"
+      ],
+      "paragraph_texts": {
+        "1909.00786:s15:p0": "We further investigate the effect of our query editing mechanism. To this end, we apply editing from both the gold query and the predicted query on our model with or without the utterance-table BERT embedding. We also perform an ablation study to validate the contribution of query attention and sequence editing separately.",
+        "1909.00786:s15:p1": "As shown in Table , editing the gold query consistently improves both question match and interaction match accuracy. This shows the editing approach is indeed helpful to improve the generation quality when the previous query is the oracle.",
+        "1909.00786:s15:p2": "Using the predicted query is a more realistic setting, and in this case, the model is affected by error propagation due to the incorrect queries produced by itself. For the model without the utterance-table BERT embedding, using the predicted query only gives around 1.5% improvement. As shown in Figure FIGREF33, this is because the editing mechanism is more helpful for turn 4 which is a small fraction of all question examples. For the model with the utterance-table BERT embedding, the query generation accuracy at each turn is significantly improved, thus reducing the error propagation effect. In this case, the editing approach delivers consistent improvements of 7% increase on question matching accuracy and 11% increase on interaction matching accuracy. Figure FIGREF33 also shows that query editing with BERT benefits all turns."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We further investigate the effect of our query editing mechanism. To this end, we apply editing from both the gold query and the predicted query on our model with or without the utterance-table BERT embedding. We also perform an ablation study to validate the contribution of query attention and sequence editing separately.\n\nAs shown in Table , editing the gold query consistently improves both question match and interaction match accuracy. This shows the editing approach is indeed helpful to improve the generation quality when the previous query is the oracle.\n\nUsing the predicted query is a more realistic setting, and in this case, the model is affected by error propagation due to the incorrect queries produced by itself. For the model without the utterance-table BERT embedding, using the predicted query only gives around 1.5% improvement. As shown in Figure FIGREF33, this is because the editing mechanism is more helpful for turn 4 which is a small fraction of all question examples. For the model with the utterance-table BERT embedding, the query generation accuracy at each turn is significantly improved, thus reducing",
+      "score": 0.030309988518943745,
+      "dense_score": 0.5181812047958374,
+      "bm25_score": 8.213614296287208,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1909.00786:c0003",
+      "paper_id": "1909.00786",
+      "paper_title": "Editing-Based SQL Query Generation for Cross-Domain Context-Dependent Questions",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1909.00786:s1:p2",
+        "1909.00786:s1:p3"
+      ],
+      "paragraph_texts": {
+        "1909.00786:s1:p2": "To exploit the correlation between sequentially generated queries and generalize the system to different domains, in this paper, we study an editing-based approach for cross-domain context-dependent text-to-SQL generation task. We propose query generation by editing the query in the previous turn. To this end, we first encode the previous query as a sequence of tokens, and the decoder computes a switch to change it at the token level. This sequence editing mechanism models token-level changes and is thus robust to error propagation. Furthermore, to capture the user utterance and the complex database schemas in different domains, we use an utterance-table encoder based on BERT to jointly encode the user utterance and column headers with co-attention, and adopt a table-aware decoder to perform SQL generation with attentions over both the user utterance and column headers.",
+        "1909.00786:s1:p3": "We evaluate our model on SParC BIBREF0, a new large-scale dataset for cross-domain semantic parsing in context consisting of coherent question sequences annotated with SQL queries over 200 databases in 138 domains. Experiment results show that by generating from the previous query, our model delivers an improvement of 7% question match accuracy and 11% interaction match accuracy over the previous state-of-the-art. Further analysis shows that our editing approach is more robust to error propagation than copying segments, and the improvement becomes more significant if the basic text-to-SQL generation accuracy (without editing) improves."
+      },
+      "page_number": null,
+      "token_count": 203,
+      "text": "error propagation. Furthermore, to capture the user utterance and the complex database schemas in different domains, we use an utterance-table encoder based on BERT to jointly encode the user utterance and column headers with co-attention, and adopt a table-aware decoder to perform SQL generation with attentions over both the user utterance and column headers.\n\nWe evaluate our model on SParC BIBREF0, a new large-scale dataset for cross-domain semantic parsing in context consisting of coherent question sequences annotated with SQL queries over 200 databases in 138 domains. Experiment results show that by generating from the previous query, our model delivers an improvement of 7% question match accuracy and 11% interaction match accuracy over the previous state-of-the-art. Further analysis shows that our editing approach is more robust to error propagation than copying segments, and the improvement becomes more significant if the basic text-to-SQL generation accuracy (without editing) improves.",
+      "score": 0.029957522915269395,
+      "dense_score": 0.4753543734550476,
+      "bm25_score": 8.647470331183278,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "How big is benefit in experiments of this editing approach compared to generating entire SQL from scratch?",
+    "jobs": [
+      {
+        "paper_id": "1909.00786",
+        "dimension": "methodology",
+        "query": "How big is benefit in experiments of this editing approach compared to generating entire SQL from scratch?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "How big is benefit in experiments of this editing approach compared to generating entire SQL from scratch?",
+      "output": {
+        "task": "qa",
+        "question": "How big is benefit in experiments of this editing approach compared to generating entire SQL from scratch?",
+        "jobs": [
+          {
+            "paper_id": "1909.00786",
+            "dimension": "methodology",
+            "query": "How big is benefit in experiments of this editing approach compared to generating entire SQL from scratch?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "How big is benefit in experiments of this editing approach compared to generating entire SQL from scratch?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1909.00786",
+        "section": null
+      },
+      "output": [
+        "1909.00786:c0000",
+        "1909.00786:c0035",
+        "1909.00786:c0022",
+        "1909.00786:c0033",
+        "1909.00786:c0003"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1909.00786",
+        "dimension": "methodology",
+        "query": "How big is benefit in experiments of this editing approach compared to generating entire SQL from scratch?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1909.00786:c0022"
+        ],
+        "reason": "methodology: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "We evaluate our approach on the SParC dataset and demonstrate the benefit of editing compared with the state-of-the-art baselines which generate SQL from scratch."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1909.00786:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "The benefit in experiments of this editing approach is comparable to generating entire SQL from scratch.",
+        "fallback": true,
+        "citation_mode": "Extractive answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1909.00786",
+      "dimension": "methodology",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 2.788,
+  "verification_enabled": true,
+  "trace_id": "872a510da210",
+  "timestamp_utc": "2026-12-20T15:53:16.733350+00:00"
+}

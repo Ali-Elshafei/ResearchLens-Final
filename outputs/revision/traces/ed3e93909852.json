@@ -1,0 +1,423 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "answer_body": "unanswerable",
+  "answer_type": "Abstention",
+  "sources": {},
+  "raw_answer": "",
+  "generation_error": null,
+  "generation_attempted": false,
+  "abstained": true,
+  "citation_mode": "Abstention",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "1908.02284:c0012",
+      "paper_id": "1908.02284",
+      "paper_title": "Two-stage Training for Chinese Dialect Recognition",
+      "section": "Data description",
+      "paragraph_ids": [
+        "1908.02284:s7:p0",
+        "1908.02284:s7:p1"
+      ],
+      "paragraph_texts": {
+        "1908.02284:s7:p0": "We use a database covering 10 most widespread Chinese dialects, the dialects are Ningxia, Hefei, Sichuan, Shanxi, Changsha, Hebei, Nanchang, Shanghai, Kekka and Fujian. Each dialect has 6-hour audio data. For the training set, there will be 6000 audio files in each dialect with variable length (Figure FIGREF16 ), we can see that most files are longer than 3 seconds. The test set has 500 audio files in each dialect and the set is divided into two categories according to the duration of the audio file ( INLINEFORM0 3s for the first task and INLINEFORM1 3s for the second task).",
+        "1908.02284:s7:p1": "The phonetic sequence annotation of the corresponding text to each speech is also provided in the training set. There are 27 initials and 39 finals with 148 tones in the whole database."
+      },
+      "page_number": null,
+      "token_count": 173,
+      "text": "We use a database covering 10 most widespread Chinese dialects, the dialects are Ningxia, Hefei, Sichuan, Shanxi, Changsha, Hebei, Nanchang, Shanghai, Kekka and Fujian. Each dialect has 6-hour audio data. For the training set, there will be 6000 audio files in each dialect with variable length (Figure FIGREF16 ), we can see that most files are longer than 3 seconds. The test set has 500 audio files in each dialect and the set is divided into two categories according to the duration of the audio file ( INLINEFORM0 3s for the first task and INLINEFORM1 3s for the second task).\n\nThe phonetic sequence annotation of the corresponding text to each speech is also provided in the training set. There are 27 initials and 39 finals with 148 tones in the whole database.",
+      "score": 0.032018442622950824,
+      "dense_score": 0.17008857429027557,
+      "bm25_score": 1.9012332950665516,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.02284:c0007",
+      "paper_id": "1908.02284",
+      "paper_title": "Two-stage Training for Chinese Dialect Recognition",
+      "section": "Network structure",
+      "paragraph_ids": [
+        "1908.02284:s3:p1",
+        "1908.02284:s3:p2"
+      ],
+      "paragraph_texts": {
+        "1908.02284:s3:p1": "Compared with other DNN based systems, we design the CNN part based on ResNet-18 BIBREF25 structure, named ResNet14, as the main part, which decreases the parameters a lot. The first conv layer is with kernel size INLINEFORM0 and stride size INLINEFORM1 , followed by a maxpool layer with stride size INLINEFORM2 for downsampling. Then the residual blocks extract high-dim features from the input sequences and keep the low-rank information. There are 6 res-blocks in all for decreasing parameters, the kernel size of each block is INLINEFORM3 and the features are downsampled while adding channels.",
+        "1908.02284:s3:p2": "We use 2-layer bidirectional long-short term memory (BLSTM) BIBREF26 as the RNN part following ResNet14. BLSTM extends original LSTM by introducing a backward direction layer so it considers the future context. The output of the network will be linked to different loss functions and different labels in different stages."
+      },
+      "page_number": null,
+      "token_count": 106,
+      "text": "There are 6 res-blocks in all for decreasing parameters, the kernel size of each block is INLINEFORM3 and the features are downsampled while adding channels.\n\nWe use 2-layer bidirectional long-short term memory (BLSTM) BIBREF26 as the RNN part following ResNet14. BLSTM extends original LSTM by introducing a backward direction layer so it considers the future context. The output of the network will be linked to different loss functions and different labels in different stages.",
+      "score": 0.029957522915269395,
+      "dense_score": 0.1456003487110138,
+      "bm25_score": 1.8553764205967558,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.02284:c0006",
+      "paper_id": "1908.02284",
+      "paper_title": "Two-stage Training for Chinese Dialect Recognition",
+      "section": "Network structure",
+      "paragraph_ids": [
+        "1908.02284:s3:p0",
+        "1908.02284:s3:p1",
+        "1908.02284:s3:p2"
+      ],
+      "paragraph_texts": {
+        "1908.02284:s3:p0": "The major network structure we use in the two-stage system can be divided to the CNN part and the RNN part, as described in Table TABREF7 . Given the input data of shape INLINEFORM0 , where INLINEFORM1 is the frame length of an utterance, we finally get 512-dimensional frame-level representation and INLINEFORM2 is the number of phonemes or dialect categories.",
+        "1908.02284:s3:p1": "Compared with other DNN based systems, we design the CNN part based on ResNet-18 BIBREF25 structure, named ResNet14, as the main part, which decreases the parameters a lot. The first conv layer is with kernel size INLINEFORM0 and stride size INLINEFORM1 , followed by a maxpool layer with stride size INLINEFORM2 for downsampling. Then the residual blocks extract high-dim features from the input sequences and keep the low-rank information. There are 6 res-blocks in all for decreasing parameters, the kernel size of each block is INLINEFORM3 and the features are downsampled while adding channels.",
+        "1908.02284:s3:p2": "We use 2-layer bidirectional long-short term memory (BLSTM) BIBREF26 as the RNN part following ResNet14. BLSTM extends original LSTM by introducing a backward direction layer so it considers the future context. The output of the network will be linked to different loss functions and different labels in different stages."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "The major network structure we use in the two-stage system can be divided to the CNN part and the RNN part, as described in Table TABREF7 . Given the input data of shape INLINEFORM0 , where INLINEFORM1 is the frame length of an utterance, we finally get 512-dimensional frame-level representation and INLINEFORM2 is the number of phonemes or dialect categories.\n\nCompared with other DNN based systems, we design the CNN part based on ResNet-18 BIBREF25 structure, named ResNet14, as the main part, which decreases the parameters a lot. The first conv layer is with kernel size INLINEFORM0 and stride size INLINEFORM1 , followed by a maxpool layer with stride size INLINEFORM2 for downsampling. Then the residual blocks extract high-dim features from the input sequences and keep the low-rank information. There are 6 res-blocks in all for decreasing parameters, the kernel size of each block is INLINEFORM3 and the features are downsampled while adding channels.\n\nWe use 2-layer bidire",
+      "score": 0.029083245521601686,
+      "dense_score": 0.12445446848869324,
+      "bm25_score": 1.7828531619803207,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.02284:c0017",
+      "paper_id": "1908.02284",
+      "paper_title": "Two-stage Training for Chinese Dialect Recognition",
+      "section": "Comparison of different RNN structures",
+      "paragraph_ids": [
+        "1908.02284:s10:p1",
+        "1908.02284:s10:p2",
+        "1908.02284:s10:p3"
+      ],
+      "paragraph_texts": {
+        "1908.02284:s10:p1": "We evaluate the three-stage system with the same experiments, and the results (Table TABREF23 ) demonstrate that the three-stage system can achieve high accuracy in long duration task by larger BLSTM layers and the BGRU structure outperforms BLSTM on the whole. But adding the third RNN layer also does not work in these experiments.",
+        "1908.02284:s10:p2": "As Table TABREF24 shows, training networks in the first stage (with CTC loss) needs more time for convergence than training networks in the second or third stage (with cross-entropy loss). We can observe that the two-stage system spends less time while having a slightly higher accuracy compared to the three-stage system.",
+        "1908.02284:s10:p3": "These two multi-stage systems both much outperform the baseline system. They learn acoustic and language knowledge successively, indicating that language and phoneme are features of different levels, so we have to train step by step to avoid the networks “forget\" some knowledge. Through the process, we can find the rules of multi-task and multi-stage training, if the labels are in different levels then multi-stage training should be used such as the situation in our paper, otherwise multi-task training should be used for parallel learning a wide range of knowledge."
+      },
+      "page_number": null,
+      "token_count": 202,
+      "text": "BLSTM on the whole. But adding the third RNN layer also does not work in these experiments.\n\nAs Table TABREF24 shows, training networks in the first stage (with CTC loss) needs more time for convergence than training networks in the second or third stage (with cross-entropy loss). We can observe that the two-stage system spends less time while having a slightly higher accuracy compared to the three-stage system.\n\nThese two multi-stage systems both much outperform the baseline system. They learn acoustic and language knowledge successively, indicating that language and phoneme are features of different levels, so we have to train step by step to avoid the networks “forget\" some knowledge. Through the process, we can find the rules of multi-task and multi-stage training, if the labels are in different levels then multi-stage training should be used such as the situation in our paper, otherwise multi-task training should be used for parallel learning a wide range of knowledge.",
+      "score": 0.028814262023217248,
+      "dense_score": 0.13840976357460022,
+      "bm25_score": 1.7252005828507835,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.02284:c0020",
+      "paper_id": "1908.02284",
+      "paper_title": "Two-stage Training for Chinese Dialect Recognition",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "1908.02284:caption1"
+      ],
+      "paragraph_texts": {
+        "1908.02284:caption1": "Table 1: Our ResNet14 structure, which has only 5.36 million parameters compared to the standard ResNet-18 (11.26 million)"
+      },
+      "page_number": null,
+      "token_count": 31,
+      "text": "Table 1: Our ResNet14 structure, which has only 5.36 million parameters compared to the standard ResNet-18 (11.26 million)",
+      "score": 0.0287391216352965,
+      "dense_score": 0.19293935596942902,
+      "bm25_score": 0.9279575890983309,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.02284:c0004",
+      "paper_id": "1908.02284",
+      "paper_title": "Two-stage Training for Chinese Dialect Recognition",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1908.02284:s1:p3",
+        "1908.02284:s1:p4"
+      ],
+      "paragraph_texts": {
+        "1908.02284:s1:p3": "Inspired by all this, we assume that the high-dim features extracted from the network will contain information of pronunciation and language category, so we combine the ASR method with our LID task and here are our main contributions:",
+        "1908.02284:s1:p4": "The remainder of the paper is organized as follows. Section 2 introduces some related works about ASR and section 3 introduces the ResNet14 structure and gives processing of the two multi-stage systems. We present details of the database and initialization methods of the network in Section 4. The results of experiments and analysis are shown in Section 5. Lastly we give the conclusion and some future work in Section 6."
+      },
+      "page_number": null,
+      "token_count": 94,
+      "text": "R method with our LID task and here are our main contributions:\n\nThe remainder of the paper is organized as follows. Section 2 introduces some related works about ASR and section 3 introduces the ResNet14 structure and gives processing of the two multi-stage systems. We present details of the database and initialization methods of the network in Section 4. The results of experiments and analysis are shown in Section 5. Lastly we give the conclusion and some future work in Section 6.",
+      "score": 0.02832415420928403,
+      "dense_score": 0.04711613059043884,
+      "bm25_score": 1.880043159823896,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.02284:c0014",
+      "paper_id": "1908.02284",
+      "paper_title": "Two-stage Training for Chinese Dialect Recognition",
+      "section": "Comparison of different stage systems",
+      "paragraph_ids": [
+        "1908.02284:s9:p0",
+        "1908.02284:s9:p1"
+      ],
+      "paragraph_texts": {
+        "1908.02284:s9:p0": "First of all, we compare the two-stage system and the three-stage system trained with phonetic sequence annotation and dialect category label with the baseline trained only with dialect category label. The two multi-stage system have the same ResNet14 architecture and use 2-layer BLSTM as the RNN part with 256 nodes. From the results in the Table TABREF20 , we can see that the relative accuracy (ACC) of the two multi-stage systems increases by 10% on every task relative to the baseline and the two-stage system performs best. We also observe that both two multi-stage systems perform excellently in long duration ( INLINEFORM0 3s) task and the two-stage system illustrates its advantageous and robustness in short duration ( INLINEFORM1 3s) task.",
+        "1908.02284:s9:p1": "By analyzing the confusing matrices (Figure FIGREF19 ) of predicted results, we can find that the accuracy is high in several dialects' recognition, such as Shanghai (98.8%) and Hefei (99.8%), but the systems have some trouble while recognizing Minnan and Kekka, Hebei and Shanxi. The results accord with regional distribution of the dialects. For example, Minnan and Kekka are both in Fujian Province and have lots of cognate words, so it is hard to recognize them in reality."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "First of all, we compare the two-stage system and the three-stage system trained with phonetic sequence annotation and dialect category label with the baseline trained only with dialect category label. The two multi-stage system have the same ResNet14 architecture and use 2-layer BLSTM as the RNN part with 256 nodes. From the results in the Table TABREF20 , we can see that the relative accuracy (ACC) of the two multi-stage systems increases by 10% on every task relative to the baseline and the two-stage system performs best. We also observe that both two multi-stage systems perform excellently in long duration ( INLINEFORM0 3s) task and the two-stage system illustrates its advantageous and robustness in short duration ( INLINEFORM1 3s) task.\n\nBy analyzing the confusing matrices (Figure FIGREF19 ) of predicted results, we can find that the accuracy is high in several dialects' recognition, such as Shanghai (98.8%) and Hefei (99.8%), but the systems have some",
+      "score": 0.02817460317460317,
+      "dense_score": 0.14743852615356445,
+      "bm25_score": 1.301121072283294,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.02284:c0002",
+      "paper_id": "1908.02284",
+      "paper_title": "Two-stage Training for Chinese Dialect Recognition",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1908.02284:s1:p1",
+        "1908.02284:s1:p2"
+      ],
+      "paragraph_texts": {
+        "1908.02284:s1:p1": "Recently, the use of deep neural network (DNN) has been explored in LID tasks. The DNN is trained to discriminate individual physical states of a tied-state triphone and then extract the bottleneck features to a back-end system for classification BIBREF0 , BIBREF1 , BIBREF2 , BIBREF3 . End-to-end frameworks based on DNN later are trained for LID BIBREF4 . Other network architectures are successfully applied to LID task, example for convolutional neural network (CNN) BIBREF5 , BIBREF6 , time delay neural network (TDNN) BIBREF7 , RNN BIBREF8 , BIBREF9 , BIBREF10 , and BIBREF11 has a CNN followed by an RNN structure, which is similar to ours. They predict the final category of an utterance directly by the last fully connected layer, or derive the results by averaging the the frame-level posteriors. These frameworks just trained end-to-end to recognize languages, but they do not consider the phonetic information concretely.",
+        "1908.02284:s1:p2": "On the other hand, in many utterance analyzing tasks such as acoustic speech recognition (ASR), speaker verification (SV) and our LID, only a simple task or a specific aim is focused on. However, an utterance always has multi-dimensional information such as content, emotion, speaker and language and there are some certain correlations between them. Although the LID task is text-independent, which means the content of each utterance is totally different, different languages may have its own pronunciations or tones. Thus acoustic and language are two components in the LID task, BIBREF12 , BIBREF13 , BIBREF14 , BIBREF15 use the bottleneck features from an ASR system and feed to another neural network for recognition. Nevertheless, these ASR DNNs constituted by fully connected layers adds significant computational complexity and also require labels of physical states of a tied-state triphone."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "F4 . Other network architectures are successfully applied to LID task, example for convolutional neural network (CNN) BIBREF5 , BIBREF6 , time delay neural network (TDNN) BIBREF7 , RNN BIBREF8 , BIBREF9 , BIBREF10 , and BIBREF11 has a CNN followed by an RNN structure, which is similar to ours. They predict the final category of an utterance directly by the last fully connected layer, or derive the results by averaging the the frame-level posteriors. These frameworks just trained end-to-end to recognize languages, but they do not consider the phonetic information concretely.\n\nOn the other hand, in many utterance analyzing tasks such as acoustic speech recognition (ASR), speaker verification (SV) and our LID, only a simple task or a specific aim is focused on. However, an utterance always has multi-dimensional information such as content, emotion, speaker and language and there are some certain correlations between them. Although the LID task is",
+      "score": 0.027692895339954164,
+      "dense_score": 0.08765219151973724,
+      "bm25_score": 1.6684205820010585,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.02284:c0003",
+      "paper_id": "1908.02284",
+      "paper_title": "Two-stage Training for Chinese Dialect Recognition",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1908.02284:s1:p2",
+        "1908.02284:s1:p3",
+        "1908.02284:s1:p4"
+      ],
+      "paragraph_texts": {
+        "1908.02284:s1:p2": "On the other hand, in many utterance analyzing tasks such as acoustic speech recognition (ASR), speaker verification (SV) and our LID, only a simple task or a specific aim is focused on. However, an utterance always has multi-dimensional information such as content, emotion, speaker and language and there are some certain correlations between them. Although the LID task is text-independent, which means the content of each utterance is totally different, different languages may have its own pronunciations or tones. Thus acoustic and language are two components in the LID task, BIBREF12 , BIBREF13 , BIBREF14 , BIBREF15 use the bottleneck features from an ASR system and feed to another neural network for recognition. Nevertheless, these ASR DNNs constituted by fully connected layers adds significant computational complexity and also require labels of physical states of a tied-state triphone.",
+        "1908.02284:s1:p3": "Inspired by all this, we assume that the high-dim features extracted from the network will contain information of pronunciation and language category, so we combine the ASR method with our LID task and here are our main contributions:",
+        "1908.02284:s1:p4": "The remainder of the paper is organized as follows. Section 2 introduces some related works about ASR and section 3 introduces the ResNet14 structure and gives processing of the two multi-stage systems. We present details of the database and initialization methods of the network in Section 4. The results of experiments and analysis are shown in Section 5. Lastly we give the conclusion and some future work in Section 6."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "aim is focused on. However, an utterance always has multi-dimensional information such as content, emotion, speaker and language and there are some certain correlations between them. Although the LID task is text-independent, which means the content of each utterance is totally different, different languages may have its own pronunciations or tones. Thus acoustic and language are two components in the LID task, BIBREF12 , BIBREF13 , BIBREF14 , BIBREF15 use the bottleneck features from an ASR system and feed to another neural network for recognition. Nevertheless, these ASR DNNs constituted by fully connected layers adds significant computational complexity and also require labels of physical states of a tied-state triphone.\n\nInspired by all this, we assume that the high-dim features extracted from the network will contain information of pronunciation and language category, so we combine the ASR method with our LID task and here are our main contributions:\n\nThe remainder of the paper is organized as follows. Section 2 introduces some related works about ASR and section 3 introduces the ResNet14",
+      "score": 0.027651515151515153,
+      "dense_score": 0.061314135789871216,
+      "bm25_score": 1.7661085979390552,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1908.02284:c0013",
+      "paper_id": "1908.02284",
+      "paper_title": "Two-stage Training for Chinese Dialect Recognition",
+      "section": "Experimental setup",
+      "paragraph_ids": [
+        "1908.02284:s8:p0",
+        "1908.02284:s8:p1"
+      ],
+      "paragraph_texts": {
+        "1908.02284:s8:p0": "We convert the raw audio to 40-dimensional log Mel-filterbank coefficients with a frame-length of 25 ms, mean-normalized over the whole utterance. Then we stack all the log-mel filterbank features and feed it into the neural network, which is implemented in PyTorch. No voice activity detection (VAD) or other data augmentation approaches are applied. During the training process, we use Adam as the optimization method and set different learning rates and weight decay in different stages. We do not set dropout while training AM but set the dropout value=0.5 while training the LID network (the last stage).",
+        "1908.02284:s8:p1": "The baseline we use for comparison is a one-stage RNN system, the RNN structure is the same as the last stage containing 2-layer BLSTM and directly trained to recognize dialect category. In the process of evaluation, we compute the accuracy of the two sub-tasks and the whole test set to evaluate the performance of each system."
+      },
+      "page_number": null,
+      "token_count": 204,
+      "text": "We convert the raw audio to 40-dimensional log Mel-filterbank coefficients with a frame-length of 25 ms, mean-normalized over the whole utterance. Then we stack all the log-mel filterbank features and feed it into the neural network, which is implemented in PyTorch. No voice activity detection (VAD) or other data augmentation approaches are applied. During the training process, we use Adam as the optimization method and set different learning rates and weight decay in different stages. We do not set dropout while training AM but set the dropout value=0.5 while training the LID network (the last stage).\n\nThe baseline we use for comparison is a one-stage RNN system, the RNN structure is the same as the last stage containing 2-layer BLSTM and directly trained to recognize dialect category. In the process of evaluation, we compute the accuracy of the two sub-tasks and the whole test set to evaluate the performance of each system.",
+      "score": 0.027650648360030512,
+      "dense_score": 0.09378368407487869,
+      "bm25_score": 1.63576082508165,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 2,
+  "spans": 0,
+  "stop": "budget exhausted",
+  "plan": {
+    "task": "qa",
+    "question": "what are the baselines?",
+    "jobs": [
+      {
+        "paper_id": "1908.02284",
+        "dimension": "question",
+        "query": "what are the baselines?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "what are the baselines?",
+      "output": {
+        "task": "qa",
+        "question": "what are the baselines?",
+        "jobs": [
+          {
+            "paper_id": "1908.02284",
+            "dimension": "question",
+            "query": "what are the baselines?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "what are the baselines?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1908.02284",
+        "section": null
+      },
+      "output": [
+        "1908.02284:c0012",
+        "1908.02284:c0007",
+        "1908.02284:c0006",
+        "1908.02284:c0017",
+        "1908.02284:c0020"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.02284",
+        "dimension": "question",
+        "query": "what are the baselines?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1908.02284:c0012",
+          "1908.02284:c0007",
+          "1908.02284:c0006",
+          "1908.02284:c0017",
+          "1908.02284:c0020"
+        ],
+        "reason": "question: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "retry",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "Define what are the baselines?",
+        "method": "hybrid",
+        "top_k": 10,
+        "paper_id": "1908.02284",
+        "section": null
+      },
+      "output": [
+        "1908.02284:c0012",
+        "1908.02284:c0007",
+        "1908.02284:c0006",
+        "1908.02284:c0017",
+        "1908.02284:c0020",
+        "1908.02284:c0004",
+        "1908.02284:c0014",
+        "1908.02284:c0002",
+        "1908.02284:c0003",
+        "1908.02284:c0013"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1908.02284",
+        "dimension": "question",
+        "query": "what are the baselines?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1908.02284:c0012",
+          "1908.02284:c0007",
+          "1908.02284:c0006",
+          "1908.02284:c0017",
+          "1908.02284:c0020",
+          "1908.02284:c0004",
+          "1908.02284:c0014",
+          "1908.02284:c0002",
+          "1908.02284:c0003",
+          "1908.02284:c0013"
+        ],
+        "reason": "question: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": []
+      },
+      "output": {
+        "raw_answer": "",
+        "fallback": false,
+        "citation_mode": "Abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": false,
+        "cited_ids": [],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1908.02284",
+      "dimension": "question",
+      "found": false
+    }
+  ],
+  "retry_count": 1,
+  "elapsed_seconds": 0.029,
+  "verification_enabled": true,
+  "trace_id": "ed3e93909852",
+  "timestamp_utc": "2026-12-20T15:53:01.775847+00:00"
+}

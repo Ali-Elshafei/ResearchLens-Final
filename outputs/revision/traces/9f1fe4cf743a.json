@@ -1,0 +1,288 @@
+{
+  "answer": "datasets [E1]",
+  "answer_body": "datasets",
+  "answer_type": "Generated answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "1910.10762:c0000",
+      "paper_id": "1910.10762",
+      "paper_title": "Analyzing ASR pretraining for low-resource speech-to-text translation",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1910.10762:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1910.10762:s0:p0": "Previous work has shown that for low-resource source languages, automatic speech-to-text translation (AST) can be improved by pretraining an end-to-end model on automatic speech recognition (ASR) data from a high-resource language. However, it is not clear what factors --e.g., language relatedness or size of the pretraining data-- yield the biggest improvements, or whether pretraining can be effectively combined with other methods such as data augmentation. Here, we experiment with pretraining on datasets of varying sizes, including languages related and unrelated to the AST source language. We find that the best predictor of final AST performance is the word error rate of the pretrained ASR model, and that differences in ASR/AST performance correlate with how phonetic information is encoded in the later RNN layers of our model. We also show that pretraining and data augmentation yield complementary benefits for AST."
+      },
+      "page_number": null,
+      "token_count": 207,
+      "text": "Here, we experiment with pretraining on datasets of varying sizes, including languages related and unrelated to the AST source language.",
+      "score": 0.027757078986587184,
+      "dense_score": 0.11918564885854721,
+      "bm25_score": 5.311821693595634,
+      "method": "hybrid",
+      "quotes": [
+        "Here, we experiment with pretraining on datasets of varying sizes, including languages related and unrelated to the AST source language."
+      ]
+    }
+  },
+  "raw_answer": "datasets [E1]",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Generated answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "1910.10762:c0021",
+      "paper_id": "1910.10762",
+      "paper_title": "Analyzing ASR pretraining for low-resource speech-to-text translation",
+      "section": "Results and Discussion ::: Multilingual pretraining",
+      "paragraph_ids": [
+        "1910.10762:s9:p1"
+      ],
+      "paragraph_texts": {
+        "1910.10762:s9:p1": "Following up on this work, we tried pretraining using 124 hours of multilingual data (all GlobalPhone languages except Chinese), roughly the amount of data in our large Chinese models. We combined all the data together and trained an ASR model using a common target BPE with 6k merge operations, then transferred only the encoder to the AST model. However, we did not see a benefit to the multilingual training (Table TABREF7, final row); in fact the resulting AST model was slightly worse than the zh-ai-large model (BLEU of 13.3 vs 14.6). Other configurations of multilingual training might still outperform their monolingual counterparts, but we leave this investigation as future work."
+      },
+      "page_number": null,
+      "token_count": 139,
+      "text": "Phone languages except Chinese), roughly the amount of data in our large Chinese models. We combined all the data together and trained an ASR model using a common target BPE with 6k merge operations, then transferred only the encoder to the AST model. However, we did not see a benefit to the multilingual training (Table TABREF7, final row); in fact the resulting AST model was slightly worse than the zh-ai-large model (BLEU of 13.3 vs 14.6). Other configurations of multilingual training might still outperform their monolingual counterparts, but we leave this investigation as future work.",
+      "score": 0.030330882352941176,
+      "dense_score": 0.19018855690956116,
+      "bm25_score": 2.403678835703928,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1910.10762:c0025",
+      "paper_id": "1910.10762",
+      "paper_title": "Analyzing ASR pretraining for low-resource speech-to-text translation",
+      "section": "Analyzing the models' representations",
+      "paragraph_ids": [
+        "1910.10762:s11:p1",
+        "1910.10762:s11:p2",
+        "1910.10762:s11:p3"
+      ],
+      "paragraph_texts": {
+        "1910.10762:s11:p1": "Using a linear classifier allows us to make more precise claims: if the classifier performs better using the representation from a particular layer, we can say that layer represents the phonetic information in a more linearly separable way. Using a nonlinear classifier raises questions about how to choose the complexity of the classifier itself, and therefore makes any results difficult to interpret.",
+        "1910.10762:s11:p2": "We hypothesized that pretraining allows the models to abstract away from nonlinguistic acoustic differences, and to better represent phonetic information: crucially, both in the trained language and in other languages. To test this hypothesis, we used two phone-labelled datasets distinct from all our ASR and AST datasets: the English TIMIT corpus (a language different to all of our trained models, with hand-labeled phones) and the Spanish GlobalPhone corpus (the same language as our AST source language, with phonetic forced-alignments produced using Kaldi). We randomly sampled utterances from these and passed them through the trained encoders, giving us a total of about 600k encoded frames. We used 400k of these to train logistic regression models to predict the phone labels, and tested on the remaining 200k frames.",
+        "1910.10762:s11:p3": "Separate logistic regression models were trained on the representations from each layer of the encoder. Since convolutional layers have a stride of 2, the number of frames decreases at each convolutional layer. To label the frames after a convolutional layer we eliminated every other label (and corresponding frame) from the original label sequence. For example, given label sequence S$_{\\text{1}}$ = aaaaaaann at input layer, we get sequence S$_{\\text{2}}$ = aaaan at the first convolutional layer and sequence S$_{\\text{3}}$ = aan at the second convolutional layer and at the following recurrent layers."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "the complexity of the classifier itself, and therefore makes any results difficult to interpret.\n\nWe hypothesized that pretraining allows the models to abstract away from nonlinguistic acoustic differences, and to better represent phonetic information: crucially, both in the trained language and in other languages. To test this hypothesis, we used two phone-labelled datasets distinct from all our ASR and AST datasets: the English TIMIT corpus (a language different to all of our trained models, with hand-labeled phones) and the Spanish GlobalPhone corpus (the same language as our AST source language, with phonetic forced-alignments produced using Kaldi). We randomly sampled utterances from these and passed them through the trained encoders, giving us a total of about 600k encoded frames. We used 400k of these to train logistic regression models to predict the phone labels, and tested on the remaining 200k frames.\n\nSeparate logistic regression models were trained on the representations from each layer of the encoder. Since convolutional",
+      "score": 0.029827662395050816,
+      "dense_score": 0.1768123209476471,
+      "bm25_score": 3.5316682881976265,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1910.10762:c0013",
+      "paper_id": "1910.10762",
+      "paper_title": "Analyzing ASR pretraining for low-resource speech-to-text translation",
+      "section": "Experimental Setup ::: Preprocessing",
+      "paragraph_ids": [
+        "1910.10762:s5:p0",
+        "1910.10762:s5:p1"
+      ],
+      "paragraph_texts": {
+        "1910.10762:s5:p0": "We compute 13-dim MFCCs and cepstral mean and variance normalization along speakers using Kaldi BIBREF12 on our ASR and AST audio. To shorten the training time, we trimmed utterances from the AST data to 16 seconds (or 12 seconds for the 160h augmented dataset).",
+        "1910.10762:s5:p1": "To account for unseen words in the test data, we model the ASR and AST text outputs via sub-word units using byte-pair encoding (BPE) BIBREF18. We do this separately for each dataset as BPE works best as a language-specific tool (i.e. it depends on the frequency of different subword units, which varies with the language). We use 1k merge operations in all cases except Hanzi, where there are around 3000 symbols initially (vs around 60 in the other datasets). For Hanzi we ran experiments with both 1k and 15k merge operations. For Chinese Romanized transcriptions we removed tone diacritics."
+      },
+      "page_number": null,
+      "token_count": 210,
+      "text": "We compute 13-dim MFCCs and cepstral mean and variance normalization along speakers using Kaldi BIBREF12 on our ASR and AST audio. To shorten the training time, we trimmed utterances from the AST data to 16 seconds (or 12 seconds for the 160h augmented dataset).\n\nTo account for unseen words in the test data, we model the ASR and AST text outputs via sub-word units using byte-pair encoding (BPE) BIBREF18. We do this separately for each dataset as BPE works best as a language-specific tool (i.e. it depends on the frequency of different subword units, which varies with the language). We use 1k merge operations in all cases except Hanzi, where there are around 3000 symbols initially (vs around 60 in the other datasets). For Hanzi we ran experiments with both 1k and 15k merge operations. For Chinese Romanized transcriptions we removed tone diacritics.",
+      "score": 0.02976190476190476,
+      "dense_score": 0.24274080991744995,
+      "bm25_score": 0.9351280969922926,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1910.10762:c0018",
+      "paper_id": "1910.10762",
+      "paper_title": "Analyzing ASR pretraining for low-resource speech-to-text translation",
+      "section": "Results and Discussion ::: Pretraining the AST task on ASR models",
+      "paragraph_ids": [
+        "1910.10762:s8:p0",
+        "1910.10762:s8:p1"
+      ],
+      "paragraph_texts": {
+        "1910.10762:s8:p0": "AST results for our pre-trained models are given in Table TABREF7. Pretraining improves AST performance in every case, with improvements ranging from 0.2 (pt-gp) to 4.3 (zh-ai-large). These results make it clear that language relatedness does not play a strong role in predicting AST improvements, since on the similar-sized GlobalPhone datasets, the two languages most related to Spanish (French and Portuguese) yield the highest and lowest improvements, respectively. Moreover, pretraining on the large Chinese dataset yields a bigger improvement than either of these—4.3 BLEU points. This is nearly as much as the 6 point improvement reported by BIBREF4 when pretraining on 100 hours of English data, which is especially surprising given not only that Chinese is very different from Spanish, but also that the Spanish data contains some English words.",
+        "1910.10762:s8:p1": "This finding seems to suggest that data size is more important than language relatedness for predicting the effects of pretraining. However, there are big differences even amongst the languages with similar amounts of pretraining data. Analyzing our results further, we found a striking correlation between the WER of the initial ASR model and the BLEU score of the AST system pretrained using that model, as shown in Figure FIGREF11. Therefore, although pretraining data size clearly influences AST performance, this appears to be mainly due to its effect on WER of the ASR model. We therefore hypothesize that WER is a better direct predictor of AST performance than either data size or language relatedness."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "AST results for our pre-trained models are given in Table TABREF7. Pretraining improves AST performance in every case, with improvements ranging from 0.2 (pt-gp) to 4.3 (zh-ai-large). These results make it clear that language relatedness does not play a strong role in predicting AST improvements, since on the similar-sized GlobalPhone datasets, the two languages most related to Spanish (French and Portuguese) yield the highest and lowest improvements, respectively. Moreover, pretraining on the large Chinese dataset yields a bigger improvement than either of these—4.3 BLEU points. This is nearly as much as the 6 point improvement reported by BIBREF4 when pretraining on 100 hours of English data, which is especially surprising given not only that Chinese is very different from Spanish, but also that the Spanish data contains some English words.\n\nThis finding seems to suggest that data size is more important than language relatedness for predicting the effects of pretraining. However, there are big differences even",
+      "score": 0.028484848484848488,
+      "dense_score": 0.20148572325706482,
+      "bm25_score": 0.8901500884886073,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1910.10762:c0000",
+      "paper_id": "1910.10762",
+      "paper_title": "Analyzing ASR pretraining for low-resource speech-to-text translation",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1910.10762:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1910.10762:s0:p0": "Previous work has shown that for low-resource source languages, automatic speech-to-text translation (AST) can be improved by pretraining an end-to-end model on automatic speech recognition (ASR) data from a high-resource language. However, it is not clear what factors --e.g., language relatedness or size of the pretraining data-- yield the biggest improvements, or whether pretraining can be effectively combined with other methods such as data augmentation. Here, we experiment with pretraining on datasets of varying sizes, including languages related and unrelated to the AST source language. We find that the best predictor of final AST performance is the word error rate of the pretrained ASR model, and that differences in ASR/AST performance correlate with how phonetic information is encoded in the later RNN layers of our model. We also show that pretraining and data augmentation yield complementary benefits for AST."
+      },
+      "page_number": null,
+      "token_count": 207,
+      "text": "Previous work has shown that for low-resource source languages, automatic speech-to-text translation (AST) can be improved by pretraining an end-to-end model on automatic speech recognition (ASR) data from a high-resource language. However, it is not clear what factors --e.g., language relatedness or size of the pretraining data-- yield the biggest improvements, or whether pretraining can be effectively combined with other methods such as data augmentation. Here, we experiment with pretraining on datasets of varying sizes, including languages related and unrelated to the AST source language. We find that the best predictor of final AST performance is the word error rate of the pretrained ASR model, and that differences in ASR/AST performance correlate with how phonetic information is encoded in the later RNN layers of our model. We also show that pretraining and data augmentation yield complementary benefits for AST.",
+      "score": 0.027757078986587184,
+      "dense_score": 0.11918564885854721,
+      "bm25_score": 5.311821693595634,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "What sizes were their datasets?",
+    "jobs": [
+      {
+        "paper_id": "1910.10762",
+        "dimension": "dataset",
+        "query": "What sizes were their datasets?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What sizes were their datasets?",
+      "output": {
+        "task": "qa",
+        "question": "What sizes were their datasets?",
+        "jobs": [
+          {
+            "paper_id": "1910.10762",
+            "dimension": "dataset",
+            "query": "What sizes were their datasets?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "What sizes were their datasets?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1910.10762",
+        "section": null
+      },
+      "output": [
+        "1910.10762:c0021",
+        "1910.10762:c0025",
+        "1910.10762:c0013",
+        "1910.10762:c0018",
+        "1910.10762:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1910.10762",
+        "dimension": "dataset",
+        "query": "What sizes were their datasets?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1910.10762:c0021"
+        ],
+        "reason": "dataset: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "Here, we experiment with pretraining on datasets of varying sizes, including languages related and unrelated to the AST source language."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1910.10762:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "datasets [E1]",
+        "fallback": false,
+        "citation_mode": "Generated answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1910.10762",
+      "dimension": "dataset",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 1.656,
+  "verification_enabled": true,
+  "trace_id": "9f1fe4cf743a",
+  "timestamp_utc": "2026-12-20T15:50:54.042157+00:00"
+}

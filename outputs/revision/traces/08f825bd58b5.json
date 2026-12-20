@@ -1,0 +1,212 @@
+{
+  "answer": "Each window retains its source location. [E1]\n\nResearchLens splits text into windows of 220 wordpieces. [E1]",
+  "answer_body": "Each window retains its source location.\nResearchLens splits text into windows of 220 wordpieces.",
+  "answer_type": "Extractive summary",
+  "sources": {
+    "E1": {
+      "chunk_id": "upload-4bb7b332397b2eda:c0000",
+      "paper_id": "upload-4bb7b332397b2eda",
+      "paper_title": "Uploaded paper",
+      "section": "Page 1",
+      "paragraph_ids": [
+        "upload-4bb7b332397b2eda:s0:p2",
+        "upload-4bb7b332397b2eda:s0:p4"
+      ],
+      "paragraph_texts": {
+        "upload-4bb7b332397b2eda:s0:p0": "RESEARCHLENS / TECHNICAL NOTE 01",
+        "upload-4bb7b332397b2eda:s0:p1": "Finding evidence",
+        "upload-4bb7b332397b2eda:s0:p2": "ResearchLens splits text into windows of 220 wordpieces.",
+        "upload-4bb7b332397b2eda:s0:p3": "Adjacent windows overlap by 40 wordpieces to retain context",
+        "upload-4bb7b332397b2eda:s0:p4": "at the boundary. Each window retains its source location."
+      },
+      "page_number": 1,
+      "token_count": 44,
+      "text": "Each window retains its source location.\nResearchLens splits text into windows of 220 wordpieces.",
+      "score": 0.01639344262295082,
+      "dense_score": 0.22741346061229706,
+      "bm25_score": 0.0,
+      "method": "hybrid",
+      "quotes": [
+        "Each window retains its source location.",
+        "ResearchLens splits text into windows of 220 wordpieces."
+      ]
+    }
+  },
+  "raw_answer": "",
+  "generation_error": null,
+  "generation_attempted": false,
+  "abstained": false,
+  "citation_mode": "Extractive summary",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "upload-4bb7b332397b2eda:c0000",
+      "paper_id": "upload-4bb7b332397b2eda",
+      "paper_title": "Uploaded paper",
+      "section": "Page 1",
+      "paragraph_ids": [
+        "upload-4bb7b332397b2eda:s0:p0",
+        "upload-4bb7b332397b2eda:s0:p1",
+        "upload-4bb7b332397b2eda:s0:p2",
+        "upload-4bb7b332397b2eda:s0:p3",
+        "upload-4bb7b332397b2eda:s0:p4"
+      ],
+      "paragraph_texts": {
+        "upload-4bb7b332397b2eda:s0:p0": "RESEARCHLENS / TECHNICAL NOTE 01",
+        "upload-4bb7b332397b2eda:s0:p1": "Finding evidence",
+        "upload-4bb7b332397b2eda:s0:p2": "ResearchLens splits text into windows of 220 wordpieces.",
+        "upload-4bb7b332397b2eda:s0:p3": "Adjacent windows overlap by 40 wordpieces to retain context",
+        "upload-4bb7b332397b2eda:s0:p4": "at the boundary. Each window retains its source location."
+      },
+      "page_number": 1,
+      "token_count": 44,
+      "text": "RESEARCHLENS / TECHNICAL NOTE 01\n\nFinding evidence\n\nResearchLens splits text into windows of 220 wordpieces.\n\nAdjacent windows overlap by 40 wordpieces to retain context\n\nat the boundary. Each window retains its source location.",
+      "score": 0.01639344262295082,
+      "dense_score": 0.22741346061229706,
+      "bm25_score": 0.0,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 2,
+  "stop": "complete",
+  "plan": {
+    "task": "summary",
+    "question": "Summarize Page 1",
+    "jobs": [
+      {
+        "paper_id": "upload-4bb7b332397b2eda",
+        "dimension": "summary",
+        "query": "Summarize Page 1",
+        "section": "Page 1"
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Summarize Page 1",
+      "output": {
+        "task": "summary",
+        "question": "Summarize Page 1",
+        "jobs": [
+          {
+            "paper_id": "upload-4bb7b332397b2eda",
+            "dimension": "summary",
+            "query": "Summarize Page 1",
+            "section": "Page 1"
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "Summarize Page 1",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "upload-4bb7b332397b2eda",
+        "section": "Page 1"
+      },
+      "output": [
+        "upload-4bb7b332397b2eda:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "upload-4bb7b332397b2eda",
+        "dimension": "summary",
+        "query": "Summarize Page 1",
+        "section": "Page 1"
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "summary: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "Each window retains its source location.",
+          "ResearchLens splits text into windows of 220 wordpieces."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "upload-4bb7b332397b2eda:c0000",
+          "upload-4bb7b332397b2eda:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "",
+        "fallback": false,
+        "citation_mode": "Extractive summary"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "upload-4bb7b332397b2eda",
+      "dimension": "summary",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 0.016,
+  "verification_enabled": true,
+  "trace_id": "08f825bd58b5",
+  "timestamp_utc": "2026-12-20T16:18:43.517514+00:00"
+}

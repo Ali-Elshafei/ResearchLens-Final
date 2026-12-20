@@ -1,0 +1,38 @@
+{
+  "passed": 7,
+  "checks": [
+    "Desktop renders research workspace, paper selection and question form without exceptions.",
+    "How-it-works tab is accessible.",
+    "Measured-results tab is accessible.",
+    "Section-summary mode exposes the real section selector.",
+    "A second real paper can be selected and comparison mode is available.",
+    "Real PDF upload is accepted without application exception.",
+    "Mobile viewport retains the main workspace heading."
+  ],
+  "browser": "Installed Edge, headless Playwright",
+  "mobile_geometry": {
+    "viewport": 390,
+    "body": 390,
+    "hero": {
+      "x": 16,
+      "y": 32,
+      "width": 358,
+      "height": 233.25,
+      "top": 32,
+      "right": 374,
+      "bottom": 265.25,
+      "left": 16
+    },
+    "paragraph": {
+      "x": 36,
+      "y": 150.46875,
+      "width": 318,
+      "height": 76.78125,
+      "top": 150.46875,
+      "right": 354,
+      "bottom": 227.25,
+      "left": 36
+    }
+  },
+  "scope": "Rendering, navigation and PDF ingestion; real NLP/generation are covered separately by integration tests."
+}

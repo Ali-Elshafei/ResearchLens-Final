@@ -1,0 +1,218 @@
+[
+  {
+    "case": "language_and_method",
+    "paper": "1909.00694",
+    "field": "methodology",
+    "quote": "In this paper, we propose to propagate affective polarity using discourse relations.",
+    "verdict": "direct",
+    "reason": "Discourse propagation"
+  },
+  {
+    "case": "language_and_method",
+    "paper": "1909.00694",
+    "field": "reported_results",
+    "quote": "Not found in the selected text.",
+    "verdict": "gap",
+    "reason": "No number found"
+  },
+  {
+    "case": "language_and_method",
+    "paper": "1909.00694",
+    "field": "language",
+    "quote": "Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data.",
+    "verdict": "direct",
+    "reason": "Japanese experiments"
+  },
+  {
+    "case": "language_and_method",
+    "paper": "2003.07723",
+    "field": "methodology",
+    "quote": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+    "verdict": "direct",
+    "reason": "BERT classification"
+  },
+  {
+    "case": "language_and_method",
+    "paper": "2003.07723",
+    "field": "reported_results",
+    "quote": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+    "verdict": "direct",
+    "reason": "Qualified German F1"
+  },
+  {
+    "case": "language_and_method",
+    "paper": "2003.07723",
+    "field": "language",
+    "quote": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+    "verdict": "partial",
+    "reason": "German supported, English omitted"
+  },
+  {
+    "case": "poetry_vs_clinical",
+    "paper": "2003.07723",
+    "field": "dataset",
+    "quote": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+    "verdict": "partial",
+    "reason": "German subset, no corpus identified"
+  },
+  {
+    "case": "poetry_vs_clinical",
+    "paper": "2003.07723",
+    "field": "reported_results",
+    "quote": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+    "verdict": "direct",
+    "reason": "Qualified F1"
+  },
+  {
+    "case": "poetry_vs_clinical",
+    "paper": "2003.07723",
+    "field": "application_domain",
+    "quote": "Our annotation with experts leads to an acceptable agreement of kappa=.70, resulting in a consistent dataset for future large scale analysis.",
+    "verdict": "wrong field",
+    "reason": "Agreement is not the domain"
+  },
+  {
+    "case": "poetry_vs_clinical",
+    "paper": "1908.06606",
+    "field": "dataset",
+    "quote": "Traditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation.",
+    "verdict": "wrong field",
+    "reason": "Lack of data does not name a dataset"
+  },
+  {
+    "case": "poetry_vs_clinical",
+    "paper": "1908.06606",
+    "field": "reported_results",
+    "quote": "Not found in the selected text.",
+    "verdict": "gap",
+    "reason": "No number found"
+  },
+  {
+    "case": "poetry_vs_clinical",
+    "paper": "1908.06606",
+    "field": "application_domain",
+    "quote": "Clinical text structuring is a critical and fundamental task for clinical research.",
+    "verdict": "direct",
+    "reason": "Clinical text structuring"
+  },
+  {
+    "case": "three_paper_scope",
+    "paper": "1909.00694",
+    "field": "methodology",
+    "quote": "In this paper, we propose to propagate affective polarity using discourse relations.",
+    "verdict": "direct",
+    "reason": "Discourse propagation"
+  },
+  {
+    "case": "three_paper_scope",
+    "paper": "1909.00694",
+    "field": "dataset",
+    "quote": "Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data.",
+    "verdict": "partial",
+    "reason": "Japanese data, corpus unspecified"
+  },
+  {
+    "case": "three_paper_scope",
+    "paper": "1909.00694",
+    "field": "model",
+    "quote": "As for ${\\rm Encoder}$, we compared two types of neural networks: BiGRU and BERT.",
+    "verdict": "direct",
+    "reason": "Both encoders named"
+  },
+  {
+    "case": "three_paper_scope",
+    "paper": "1909.00694",
+    "field": "metrics",
+    "quote": "Not found in the selected text.",
+    "verdict": "gap",
+    "reason": "No metric found"
+  },
+  {
+    "case": "three_paper_scope",
+    "paper": "1909.00694",
+    "field": "reported_results",
+    "quote": "Not found in the selected text.",
+    "verdict": "gap",
+    "reason": "No score found"
+  },
+  {
+    "case": "three_paper_scope",
+    "paper": "2003.07723",
+    "field": "methodology",
+    "quote": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+    "verdict": "direct",
+    "reason": "BERT classification"
+  },
+  {
+    "case": "three_paper_scope",
+    "paper": "2003.07723",
+    "field": "dataset",
+    "quote": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+    "verdict": "partial",
+    "reason": "Subset only"
+  },
+  {
+    "case": "three_paper_scope",
+    "paper": "2003.07723",
+    "field": "model",
+    "quote": "We train BERT for 10 epochs (with a batch size of 8), optimize with entropy loss, and report F1-micro on the test set.",
+    "verdict": "direct",
+    "reason": "BERT training"
+  },
+  {
+    "case": "three_paper_scope",
+    "paper": "2003.07723",
+    "field": "metrics",
+    "quote": "Precision is mostly higher than recall.",
+    "verdict": "direct",
+    "reason": "Two metrics named"
+  },
+  {
+    "case": "three_paper_scope",
+    "paper": "2003.07723",
+    "field": "reported_results",
+    "quote": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+    "verdict": "direct",
+    "reason": "Qualified F1"
+  },
+  {
+    "case": "three_paper_scope",
+    "paper": "1908.06606",
+    "field": "methodology",
+    "quote": "In this paper, we present a question answering based clinical text structuring (QA-CTS) task to unify different specific tasks and make dataset shareable.",
+    "verdict": "direct",
+    "reason": "QA-CTS framing"
+  },
+  {
+    "case": "three_paper_scope",
+    "paper": "1908.06606",
+    "field": "dataset",
+    "quote": "Traditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation.",
+    "verdict": "wrong field",
+    "reason": "Generic problem only"
+  },
+  {
+    "case": "three_paper_scope",
+    "paper": "1908.06606",
+    "field": "model",
+    "quote": "The main motivation of introducing pre-trained language model is to solve the shortage of labeled data and polysemy problem.",
+    "verdict": "partial",
+    "reason": "Model family, no specific model"
+  },
+  {
+    "case": "three_paper_scope",
+    "paper": "1908.06606",
+    "field": "metrics",
+    "quote": "Not found in the selected text.",
+    "verdict": "gap",
+    "reason": "No metric found"
+  },
+  {
+    "case": "three_paper_scope",
+    "paper": "1908.06606",
+    "field": "reported_results",
+    "quote": "Not found in the selected text.",
+    "verdict": "gap",
+    "reason": "No score found"
+  }
+]

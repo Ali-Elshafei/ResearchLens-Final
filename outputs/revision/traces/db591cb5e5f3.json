@@ -1,0 +1,284 @@
+{
+  "answer": "RNN models [E1]",
+  "answer_body": "RNN models",
+  "answer_type": "Generated answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "1705.01306:c0000",
+      "paper_id": "1705.01306",
+      "paper_title": "Amobee at SemEval-2017 Task 4: Deep Learning System for Sentiment Detection on Twitter",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1705.01306:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1705.01306:s0:p0": "This paper describes the Amobee sentiment analysis system, adapted to compete in SemEval 2017 task 4. The system consists of two parts: a supervised training of RNN models based on a Twitter sentiment treebank, and the use of feedforward NN, Naive Bayes and logistic regression classifiers to produce predictions for the different sub-tasks. The algorithm reached the 3rd place on the 5-label classification task (sub-task C)."
+      },
+      "page_number": null,
+      "token_count": 93,
+      "text": "The system consists of two parts: a supervised training of RNN models based on a Twitter sentiment treebank, and the use of feedforward NN, Naive Bayes and logistic regression classifiers to produce predictions for the different sub-tasks.",
+      "score": 0.0315136476426799,
+      "dense_score": 0.5873684883117676,
+      "bm25_score": 4.211055566439702,
+      "method": "hybrid",
+      "quotes": [
+        "The system consists of two parts: a supervised training of RNN models based on a Twitter sentiment treebank, and the use of feedforward NN, Naive Bayes and logistic regression classifiers to produce predictions for the different sub-tasks."
+      ]
+    }
+  },
+  "raw_answer": "RNN models [E1]",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Generated answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "1705.01306:c0004",
+      "paper_id": "1705.01306",
+      "paper_title": "Amobee at SemEval-2017 Task 4: Deep Learning System for Sentiment Detection on Twitter",
+      "section": "Data",
+      "paragraph_ids": [
+        "1705.01306:s3:p0"
+      ],
+      "paragraph_texts": {
+        "1705.01306:s3:p0": "Our training data for this part was created by taking a random sample from Twitter and having it manually annotated on a 5-label basis to produce fully sentiment-labeled parse-trees, much like the Stanford sentiment treebank. The sample contains twenty thousand tweets with sentiment distribution as following:"
+      },
+      "page_number": null,
+      "token_count": 61,
+      "text": "Our training data for this part was created by taking a random sample from Twitter and having it manually annotated on a 5-label basis to produce fully sentiment-labeled parse-trees, much like the Stanford sentiment treebank. The sample contains twenty thousand tweets with sentiment distribution as following:",
+      "score": 0.03278688524590164,
+      "dense_score": 0.7072881460189819,
+      "bm25_score": 4.679901381515667,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1705.01306:c0017",
+      "paper_id": "1705.01306",
+      "paper_title": "Amobee at SemEval-2017 Task 4: Deep Learning System for Sentiment Detection on Twitter",
+      "section": "Review and Conclusions",
+      "paragraph_ids": [
+        "1705.01306:s14:p0",
+        "1705.01306:s14:p1"
+      ],
+      "paragraph_texts": {
+        "1705.01306:s14:p0": "In this paper we described our system of sentiment analysis adapted to participate in SemEval task 4. The highest ranking we reached was third place on the 5-label classification task. Compared with classification with 2 and 3 labels, in which we scored lower, and the fact we used similar workflow for tasks A, B, C, we speculate that the relative success is due to our sentiment treebank ranking on a 5-label basis. This can also explain the relatively superior results in quantification of 5 categories as opposed to quantification of 2 categories.",
+        "1705.01306:s14:p1": "Overall, we have had some unique advantages and disadvantages in this competition. On the one hand, we enjoyed an additional twenty thousand tweets, where every node of the parse tree was labeled for its sentiment, and also had the manpower to manually prune our dictionaries, as well as the opportunity to get feedback from our clients. On the other hand, we did not use any user information and/or metadata from Twitter, nor did we use the SemEval data for training the RNTN models. In addition, we did not ensemble our models with any commercially or freely available pre-trained sentiment analysis packages."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "In this paper we described our system of sentiment analysis adapted to participate in SemEval task 4. The highest ranking we reached was third place on the 5-label classification task. Compared with classification with 2 and 3 labels, in which we scored lower, and the fact we used similar workflow for tasks A, B, C, we speculate that the relative success is due to our sentiment treebank ranking on a 5-label basis. This can also explain the relatively superior results in quantification of 5 categories as opposed to quantification of 2 categories.\n\nOverall, we have had some unique advantages and disadvantages in this competition. On the one hand, we enjoyed an additional twenty thousand tweets, where every node of the parse tree was labeled for its sentiment, and also had the manpower to manually prune our dictionaries, as well as the opportunity to get feedback from our clients. On the other hand, we did not use any user information and/or metadata from Twitter, nor did we use the SemEval data for training the RNTN models.",
+      "score": 0.031754032258064516,
+      "dense_score": 0.6496723890304565,
+      "bm25_score": 3.959836023559449,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1705.01306:c0000",
+      "paper_id": "1705.01306",
+      "paper_title": "Amobee at SemEval-2017 Task 4: Deep Learning System for Sentiment Detection on Twitter",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1705.01306:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1705.01306:s0:p0": "This paper describes the Amobee sentiment analysis system, adapted to compete in SemEval 2017 task 4. The system consists of two parts: a supervised training of RNN models based on a Twitter sentiment treebank, and the use of feedforward NN, Naive Bayes and logistic regression classifiers to produce predictions for the different sub-tasks. The algorithm reached the 3rd place on the 5-label classification task (sub-task C)."
+      },
+      "page_number": null,
+      "token_count": 93,
+      "text": "This paper describes the Amobee sentiment analysis system, adapted to compete in SemEval 2017 task 4. The system consists of two parts: a supervised training of RNN models based on a Twitter sentiment treebank, and the use of feedforward NN, Naive Bayes and logistic regression classifiers to produce predictions for the different sub-tasks. The algorithm reached the 3rd place on the 5-label classification task (sub-task C).",
+      "score": 0.0315136476426799,
+      "dense_score": 0.5873684883117676,
+      "bm25_score": 4.211055566439702,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1705.01306:c0001",
+      "paper_id": "1705.01306",
+      "paper_title": "Amobee at SemEval-2017 Task 4: Deep Learning System for Sentiment Detection on Twitter",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "1705.01306:s1:p0",
+        "1705.01306:s1:p1"
+      ],
+      "paragraph_texts": {
+        "1705.01306:s1:p0": "Sentiment detection is the process of determining whether a text has a positive or negative attitude toward a given entity (topic) or in general. Detecting sentiment on Twitter—a social network where users interact via short 140-character messages, exchanging information and opinions—is becoming ubiquitous. Sentiment in Twitter messages (tweets) can capture the popularity level of political figures, ideas, brands, products and people. Tweets and other social media texts are challenging to analyze as they are inherently different; use of slang, mis-spelling, sarcasm, emojis and co-mentioning of other messages pose unique difficulties. Combined with the vast amount of Twitter data (mostly public), these make sentiment detection on Twitter a focal point for data science research.",
+        "1705.01306:s1:p1": "SemEval is a yearly event in which teams compete in natural language processing tasks. Task 4 is concerned with sentiment analysis in Twitter; it contains five sub-tasks which include classification of tweets according to 2, 3 or 5 labels and quantification of sentiment distribution regarding topics mentioned in tweets; for a complete description of task 4 see BIBREF0 ."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Sentiment detection is the process of determining whether a text has a positive or negative attitude toward a given entity (topic) or in general. Detecting sentiment on Twitter—a social network where users interact via short 140-character messages, exchanging information and opinions—is becoming ubiquitous. Sentiment in Twitter messages (tweets) can capture the popularity level of political figures, ideas, brands, products and people. Tweets and other social media texts are challenging to analyze as they are inherently different; use of slang, mis-spelling, sarcasm, emojis and co-mentioning of other messages pose unique difficulties. Combined with the vast amount of Twitter data (mostly public), these make sentiment detection on Twitter a focal point for data science research.\n\nSemEval is a yearly event in which teams compete in natural language processing tasks. Task 4 is concerned with sentiment analysis in Twitter; it contains five sub-tasks which include classification of tweets according to 2, 3 or 5 labels and quantification of sentiment distribution regarding topics mentioned in tweets; for a complete description of task 4 see",
+      "score": 0.031024531024531024,
+      "dense_score": 0.5829107165336609,
+      "bm25_score": 4.023384220495957,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1705.01306:c0022",
+      "paper_id": "1705.01306",
+      "paper_title": "Amobee at SemEval-2017 Task 4: Deep Learning System for Sentiment Detection on Twitter",
+      "section": "Future Work",
+      "paragraph_ids": [
+        "1705.01306:s15:p5",
+        "1705.01306:s15:p6"
+      ],
+      "paragraph_texts": {
+        "1705.01306:s15:p5": "where INLINEFORM0 are the INLINEFORM1 dimensional word embedding, 6-bit encoding of the syntactic category and an indication bit of the entity-of-interest for the INLINEFORM2 th phrase, respectively, INLINEFORM3 encodes the inputs of a left descendant INLINEFORM4 and a right descendant INLINEFORM5 in a parse tree and INLINEFORM6 . Define INLINEFORM7 , then INLINEFORM8 is a tensor defining bilinear forms, INLINEFORM9 with INLINEFORM10 are indication functions for having the entity-of-interest on the left and/or right child and INLINEFORM11 are matrices to be learnt.",
+        "1705.01306:s15:p6": "The algorithm processes each tweet according to its parse tree, starting at the leaves and going up combining words into expressions; this is different than other LSTM algorithms since the parsing data is used explicitly. As an example, figure FIGREF36 presents the simple sentence “Amobee is awesome” with its parsing tree. The leaves are given by INLINEFORM0 -dimensional word vectors together with their POS tagging, syntactic categories (if defined for the leaf) and an entity indicator bit. The computation takes place in the inner nodes; “is” and “awesome” are combined in a node marked by “VP” which is the phrase category. In terms of our terminology, “is” and “awesome” are the INLINEFORM1 nodes, respectively for “VP” node calculation. We define INLINEFORM2 as the cell's state for the left child, in this case the “is” node. Left and right are concatenated as input INLINEFORM3 and the metadata INLINEFORM4 is from the right child while INLINEFORM5 is the metadata from the left child. The second calculation takes place at the root “S”; the input INLINEFORM6 is now a concatenation of “Amobee” word vector, the input INLINEFORM7 holds the INLINEFORM8 output of the previous step in node “VP”; the cell state INLINEFORM9 comes from the “Amobee” node."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "7 , then INLINEFORM8 is a tensor defining bilinear forms, INLINEFORM9 with INLINEFORM10 are indication functions for having the entity-of-interest on the left and/or right child and INLINEFORM11 are matrices to be learnt.\n\nThe algorithm processes each tweet according to its parse tree, starting at the leaves and going up combining words into expressions; this is different than other LSTM algorithms since the parsing data is used explicitly. As an example, figure FIGREF36 presents the simple sentence “Amobee is awesome” with its parsing tree. The leaves are given by INLINEFORM0 -dimensional word vectors together with their POS tagging, syntactic categories (if defined for the leaf) and an entity indicator bit. The computation takes place in the inner nodes; “is” and “awesome” are combined in a node marked by “VP” which is the phrase category. In terms of our terminology, “is” and “awesome” are the INLINEFORM1 nodes, respectively for “VP” node calculation. We define",
+      "score": 0.030158730158730156,
+      "dense_score": 0.5975773334503174,
+      "bm25_score": 1.8466494490448773,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "Which Twitter sentiment treebank is used?",
+    "jobs": [
+      {
+        "paper_id": "1705.01306",
+        "dimension": "question",
+        "query": "Which Twitter sentiment treebank is used?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "Which Twitter sentiment treebank is used?",
+      "output": {
+        "task": "qa",
+        "question": "Which Twitter sentiment treebank is used?",
+        "jobs": [
+          {
+            "paper_id": "1705.01306",
+            "dimension": "question",
+            "query": "Which Twitter sentiment treebank is used?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "Which Twitter sentiment treebank is used?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1705.01306",
+        "section": null
+      },
+      "output": [
+        "1705.01306:c0004",
+        "1705.01306:c0017",
+        "1705.01306:c0000",
+        "1705.01306:c0001",
+        "1705.01306:c0022"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1705.01306",
+        "dimension": "question",
+        "query": "Which Twitter sentiment treebank is used?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [],
+        "reason": "question: ranked source sentence",
+        "threshold": 0.25,
+        "verification": false,
+        "selected": [
+          "The system consists of two parts: a supervised training of RNN models based on a Twitter sentiment treebank, and the use of feedforward NN, Naive Bayes and logistic regression classifiers to produce predictions for the different sub-tasks."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1705.01306:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "RNN models [E1]",
+        "fallback": false,
+        "citation_mode": "Generated answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1705.01306",
+      "dimension": "question",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 1.764,
+  "verification_enabled": false,
+  "trace_id": "db591cb5e5f3",
+  "timestamp_utc": "2026-12-20T15:51:25.465942+00:00"
+}

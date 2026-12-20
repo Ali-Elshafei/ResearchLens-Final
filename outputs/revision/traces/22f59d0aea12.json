@@ -1,0 +1,293 @@
+{
+  "answer": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. [E1]",
+  "answer_body": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+  "answer_type": "Extractive answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "2003.07723:c0001",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "2003.07723:s0:p0"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s0:p0": "Most approaches to emotion analysis regarding social media, literature, news, and other domains focus exclusively on basic emotion categories as defined by Ekman or Plutchik. However, art (such as literature) enables engagement in a broader range of more complex and subtle emotions that have been shown to also include mixed emotional responses. We consider emotions as they are elicited in the reader, rather than what is expressed in the text or intended by the author. Thus, we conceptualize a set of aesthetic emotions that are predictive of aesthetic appreciation in the reader, and allow the annotation of multiple labels per line to capture mixed emotions within context. We evaluate this novel setting in an annotation experiment both with carefully trained experts and via crowdsourcing. Our annotation with experts leads to an acceptable agreement of kappa=.70, resulting in a consistent dataset for future large scale analysis. Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. Data and resources are available at https://github.com/tnhaider/poetry-emotion"
+      },
+      "page_number": null,
+      "token_count": 60,
+      "text": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+      "score": 0.02832415420928403,
+      "dense_score": 0.20699959993362427,
+      "bm25_score": 8.435075405077242,
+      "method": "hybrid",
+      "quotes": [
+        "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset."
+      ]
+    }
+  },
+  "raw_answer": "F1-micro on the German subset [E1]",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Extractive answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "context": [
+    {
+      "chunk_id": "2003.07723:c0051",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Modeling",
+      "paragraph_ids": [
+        "2003.07723:s19:p4"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s19:p4": "The BASE and BASE$_{\\textsc {TUNED}}$ models perform slightly worse than DBMDZ. The effect of tuning of the BASE model is questionable, probably because of the restricted vocabulary (30k). We found that tuning on poetry does not show obvious improvements. Lastly, we find that models that were trained on lines (instead of stanzas) do not achieve the same F1 (~.42 for the German models)."
+      },
+      "page_number": null,
+      "token_count": 44,
+      "text": "found that tuning on poetry does not show obvious improvements. Lastly, we find that models that were trained on lines (instead of stanzas) do not achieve the same F1 (~.42 for the German models).",
+      "score": 0.03252247488101534,
+      "dense_score": 0.35488784313201904,
+      "bm25_score": 8.707157810185194,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0049",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Modeling",
+      "paragraph_ids": [
+        "2003.07723:s19:p1",
+        "2003.07723:s19:p2",
+        "2003.07723:s19:p3"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s19:p1": "We use the code and the pre-trained BERT models of Farm, provided by deepset.ai. We test the multilingual-uncased model (Multiling), the german-base-cased model (Base), the german-dbmdz-uncased model (Dbmdz), and we tune the Base model on 80k stanzas of the German Poetry Corpus DLK BIBREF30 for 2 epochs, both on token (masked words) and sequence (next line) prediction (Base$_{\\textsc {Tuned}}$).",
+        "2003.07723:s19:p2": "We split the randomized German dataset so that each label is at least 10 times in the validation set (63 instances, 113 labels), and at least 10 times in the test set (56 instances, 108 labels) and leave the rest for training (617 instances, 946 labels). We train BERT for 10 epochs (with a batch size of 8), optimize with entropy loss, and report F1-micro on the test set. See Table TABREF36 for the results.",
+        "2003.07723:s19:p3": "We find that the multilingual model cannot handle infrequent categories, i.e., Awe/Sublime, Suspense and Humor. However, increasing the dataset with English data improves the results, suggesting that the classification would largely benefit from more annotated data. The best model overall is DBMDZ (.520), showing a balanced response on both validation and test set. See Table TABREF37 for a breakdown of all emotions as predicted by the this model. Precision is mostly higher than recall. The labels Awe/Sublime, Suspense and Humor are harder to predict than the other labels."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": ", the german-base-cased model (Base), the german-dbmdz-uncased model (Dbmdz), and we tune the Base model on 80k stanzas of the German Poetry Corpus DLK BIBREF30 for 2 epochs, both on token (masked words) and sequence (next line) prediction (Base$_{\\textsc {Tuned}}$).\n\nWe split the randomized German dataset so that each label is at least 10 times in the validation set (63 instances, 113 labels), and at least 10 times in the test set (56 instances, 108 labels) and leave the rest for training (617 instances, 946 labels). We train BERT for 10 epochs (with a batch size of 8), optimize with entropy loss, and report F1-micro on the test set. See Table TABREF36 for the results.\n\nWe find that the multilingual model cannot handle infrequent categories, i.e., Awe/Sublime, Suspense and Humor. However,",
+      "score": 0.030117753623188408,
+      "dense_score": 0.29380711913108826,
+      "bm25_score": 4.701970908987547,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0041",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Crowdsourcing Annotation ::: Results",
+      "paragraph_ids": [
+        "2003.07723:s17:p0",
+        "2003.07723:s17:p1",
+        "2003.07723:s17:p2"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s17:p0": "In the following, we determine the best aggregation strategy regarding the 10 annotators with bootstrap resampling. For instance, one could assign the label of a specific emotion to an instance if just one annotators picks it, or one could assign the label only if all annotators agree on this emotion. To evaluate this, we repeatedly pick two sets of 5 annotators each out of the 10 annotators for each of the 59 stanzas, 1000 times overall (i.e., 1000$\\times $59 times, bootstrap resampling). For each of these repetitions, we compare the agreement of these two groups of 5 annotators. Each group gets assigned with an adjudicated emotion which is accepted if at least one annotator picks it, at least two annotators pick it, etc. up to all five pick it.",
+        "2003.07723:s17:p1": "We show the results in Table TABREF27. The $\\kappa $ scores show the average agreement between the two groups of five annotators, when the adjudicated class is picked based on the particular threshold of annotators with the same label choice. We see that some emotions tend to have higher agreement scores than others, namely Annoyance (.66), Sadness (up to .52), and Awe/Sublime, Beauty/Joy, Humor (all .46). The maximum agreement is reached mostly with a threshold of 2 (4 times) or 3 (3 times).",
+        "2003.07723:s17:p2": "We further show in the same table the average numbers of labels from each strategy. Obviously, a lower threshold leads to higher numbers (corresponding to a disjunction of annotations for each emotion). The drop in label counts is comparably drastic, with on average 18 labels per class. Overall, the best average $\\kappa $ agreement (.32) is less than half of what we saw for the expert annotators (roughly .70). Crowds especially disagree on many more intricate emotion labels (Uneasiness, Vitality, Nostalgia, Suspense)."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "it.\n\nWe show the results in Table TABREF27. The $\\kappa $ scores show the average agreement between the two groups of five annotators, when the adjudicated class is picked based on the particular threshold of annotators with the same label choice. We see that some emotions tend to have higher agreement scores than others, namely Annoyance (.66), Sadness (up to .52), and Awe/Sublime, Beauty/Joy, Humor (all .46). The maximum agreement is reached mostly with a threshold of 2 (4 times) or 3 (3 times).\n\nWe further show in the same table the average numbers of labels from each strategy. Obviously, a lower threshold leads to higher numbers (corresponding to a disjunction of annotations for each emotion). The drop in label counts is comparably drastic, with on average 18 labels per class. Overall, the best average $\\kappa $ agreement (.32) is less than half of what we saw for the expert annotators (roughly .70). Crowds especially",
+      "score": 0.029631255487269532,
+      "dense_score": 0.2571316659450531,
+      "bm25_score": 6.3367423522967785,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0048",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Modeling",
+      "paragraph_ids": [
+        "2003.07723:s19:p0",
+        "2003.07723:s19:p1"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s19:p0": "To estimate the difficulty of automatic classification of our data set, we perform multi-label document classification (of stanzas) with BERT BIBREF41. For this experiment we aggregate all labels for a stanza and sort them by frequency, both for the gold standard and the raw expert annotations. As can be seen in Figure FIGREF23, a stanza bears a minimum of one and a maximum of four emotions. Unfortunately, the label Nostalgia is only available 16 times in the German data (the gold standard) as a second label (as discussed in Section SECREF19). None of our models was able to learn this label for German. Therefore we omit it, leaving us with eight proper labels.",
+        "2003.07723:s19:p1": "We use the code and the pre-trained BERT models of Farm, provided by deepset.ai. We test the multilingual-uncased model (Multiling), the german-base-cased model (Base), the german-dbmdz-uncased model (Dbmdz), and we tune the Base model on 80k stanzas of the German Poetry Corpus DLK BIBREF30 for 2 epochs, both on token (masked words) and sequence (next line) prediction (Base$_{\\textsc {Tuned}}$)."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "To estimate the difficulty of automatic classification of our data set, we perform multi-label document classification (of stanzas) with BERT BIBREF41. For this experiment we aggregate all labels for a stanza and sort them by frequency, both for the gold standard and the raw expert annotations. As can be seen in Figure FIGREF23, a stanza bears a minimum of one and a maximum of four emotions. Unfortunately, the label Nostalgia is only available 16 times in the German data (the gold standard) as a second label (as discussed in Section SECREF19). None of our models was able to learn this label for German. Therefore we omit it, leaving us with eight proper labels.\n\nWe use the code and the pre-trained BERT models of Farm, provided by deepset.ai. We test the multilingual-uncased model (Multiling), the german-base-cased model (Base), the german-dbmdz-uncased model (Dbmdz), and we tune the Base model on 80k stanzas",
+      "score": 0.0288981288981289,
+      "dense_score": 0.29325437545776367,
+      "bm25_score": 4.021512613062461,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.07723:c0001",
+      "paper_id": "2003.07723",
+      "paper_title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "2003.07723:s0:p0"
+      ],
+      "paragraph_texts": {
+        "2003.07723:s0:p0": "Most approaches to emotion analysis regarding social media, literature, news, and other domains focus exclusively on basic emotion categories as defined by Ekman or Plutchik. However, art (such as literature) enables engagement in a broader range of more complex and subtle emotions that have been shown to also include mixed emotional responses. We consider emotions as they are elicited in the reader, rather than what is expressed in the text or intended by the author. Thus, we conceptualize a set of aesthetic emotions that are predictive of aesthetic appreciation in the reader, and allow the annotation of multiple labels per line to capture mixed emotions within context. We evaluate this novel setting in an annotation experiment both with carefully trained experts and via crowdsourcing. Our annotation with experts leads to an acceptable agreement of kappa=.70, resulting in a consistent dataset for future large scale analysis. Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. Data and resources are available at https://github.com/tnhaider/poetry-emotion"
+      },
+      "page_number": null,
+      "token_count": 60,
+      "text": ". Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. Data and resources are available at https://github.com/tnhaider/poetry-emotion",
+      "score": 0.02832415420928403,
+      "dense_score": 0.20699959993362427,
+      "bm25_score": 8.435075405077242,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "What F1 result is reported on the German subset?",
+    "jobs": [
+      {
+        "paper_id": "2003.07723",
+        "dimension": "reported_results",
+        "query": "What F1 result is reported on the German subset?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What F1 result is reported on the German subset?",
+      "output": {
+        "task": "qa",
+        "question": "What F1 result is reported on the German subset?",
+        "jobs": [
+          {
+            "paper_id": "2003.07723",
+            "dimension": "reported_results",
+            "query": "What F1 result is reported on the German subset?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "What F1 result is reported on the German subset?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "2003.07723",
+        "section": null
+      },
+      "output": [
+        "2003.07723:c0051",
+        "2003.07723:c0049",
+        "2003.07723:c0041",
+        "2003.07723:c0048",
+        "2003.07723:c0001"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2003.07723",
+        "dimension": "reported_results",
+        "query": "What F1 result is reported on the German subset?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "2003.07723:c0051",
+          "2003.07723:c0049",
+          "2003.07723:c0041",
+          "2003.07723:c0048"
+        ],
+        "reason": "reported_results: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "2003.07723:c0001"
+        ]
+      },
+      "output": {
+        "raw_answer": "F1-micro on the German subset [E1]",
+        "fallback": true,
+        "citation_mode": "Extractive answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "2003.07723",
+      "dimension": "reported_results",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 2.706,
+  "verification_enabled": true,
+  "trace_id": "22f59d0aea12",
+  "timestamp_utc": "2026-12-20T16:18:39.097297+00:00"
+}

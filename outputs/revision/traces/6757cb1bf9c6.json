@@ -1,0 +1,303 @@
+{
+  "answer": "Our method has the same computational complexity as the old method and offers an exact count instead of an approximation. [E1]",
+  "answer_body": "Our method has the same computational complexity as the old method and offers an exact count instead of an approximation.",
+  "answer_type": "Extractive answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "1604.05559:c0000",
+      "paper_id": "1604.05559",
+      "paper_title": "Efficient Calculation of Bigram Frequencies in a Corpus of Short Texts",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1604.05559:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1604.05559:s0:p0": "We show that an efficient and popular method for calculating bigram frequencies is unsuitable for bodies of short texts and offer a simple alternative. Our method has the same computational complexity as the old method and offers an exact count instead of an approximation."
+      },
+      "page_number": null,
+      "token_count": 47,
+      "text": "Our method has the same computational complexity as the old method and offers an exact count instead of an approximation.",
+      "score": 0.03278688524590164,
+      "dense_score": 0.26480337977409363,
+      "bm25_score": 9.402648093224071,
+      "method": "hybrid",
+      "quotes": [
+        "Our method has the same computational complexity as the old method and offers an exact count instead of an approximation."
+      ]
+    }
+  },
+  "raw_answer": "exact count",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Extractive answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "context": [
+    {
+      "chunk_id": "1604.05559:c0000",
+      "paper_id": "1604.05559",
+      "paper_title": "Efficient Calculation of Bigram Frequencies in a Corpus of Short Texts",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "1604.05559:s0:p0"
+      ],
+      "paragraph_texts": {
+        "1604.05559:s0:p0": "We show that an efficient and popular method for calculating bigram frequencies is unsuitable for bodies of short texts and offer a simple alternative. Our method has the same computational complexity as the old method and offers an exact count instead of an approximation."
+      },
+      "page_number": null,
+      "token_count": 47,
+      "text": "We show that an efficient and popular method for calculating bigram frequencies is unsuitable for bodies of short texts and offer a simple alternative. Our method has the same computational complexity as the old method and offers an exact count instead of an approximation.",
+      "score": 0.03278688524590164,
+      "dense_score": 0.26480337977409363,
+      "bm25_score": 9.402648093224071,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1604.05559:c0005",
+      "paper_id": "1604.05559",
+      "paper_title": "Efficient Calculation of Bigram Frequencies in a Corpus of Short Texts",
+      "section": "The Popular Approximation",
+      "paragraph_ids": [
+        "1604.05559:s3:p3",
+        "1604.05559:s3:p4"
+      ],
+      "paragraph_texts": {
+        "1604.05559:s3:p3": "An efficient method for computing the contingency matrix for a bigram (word1, word2) is suggested by the approximation. Store $freq(w1, w2)$ for all bigrams $(w1, w2)$ and the frequencies of all words. Then,",
+        "1604.05559:s3:p4": "The statistical importance of miscalculations due to this method diminishes as our text grows larger and larger. Interest is growing in the analysis of small texts, however, and a means of computing bigrams for this type of corpus must be employed. This approximation is implemented in popular NLP libraries and can be seen in many tutorials across the internet. People who use this code, or write their own software, must know when it is appropriate."
+      },
+      "page_number": null,
+      "token_count": 109,
+      "text": "w1, w2)$ and the frequencies of all words. Then,\n\nThe statistical importance of miscalculations due to this method diminishes as our text grows larger and larger. Interest is growing in the analysis of small texts, however, and a means of computing bigrams for this type of corpus must be employed. This approximation is implemented in popular NLP libraries and can be seen in many tutorials across the internet. People who use this code, or write their own software, must know when it is appropriate.",
+      "score": 0.03200204813108039,
+      "dense_score": 0.22740501165390015,
+      "bm25_score": 2.4732744401355378,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1604.05559:c0007",
+      "paper_id": "1604.05559",
+      "paper_title": "Efficient Calculation of Bigram Frequencies in a Corpus of Short Texts",
+      "section": "An Alternative Method",
+      "paragraph_ids": [
+        "1604.05559:s4:p1",
+        "1604.05559:s4:p2",
+        "1604.05559:s4:p3",
+        "1604.05559:s4:p4",
+        "1604.05559:s4:p5",
+        "1604.05559:s4:p6"
+      ],
+      "paragraph_texts": {
+        "1604.05559:s4:p1": "As an example of the contents of the new maps, in “Dogs are better than cats\", too_far_left[`dog'] = [0] for all windows. In “eight mice eat eight cheese sticks” with window 5, too_far_left[`eight'] = [0,3]. For ease of computation the indices stored in too_far_right are transformed before storage using:",
+        "1604.05559:s4:p2": "$$\\widehat{idx} = length - idx - 1 = g(idx)$$ (Eq. 6)",
+        "1604.05559:s4:p3": "where $length$ is the length of the small piece of text being analyzed. Then, too_far_right[`cats'] = [ $g(4)= idx$ ] = [ $0 = \\widehat{idx}$ ].",
+        "1604.05559:s4:p4": "Now, to compute the exact number of occurrences of a bigram we do the computation:",
+        "1604.05559:s4:p5": "$$freq(*, word) = (w-1)*wordfd[word] - \\sum \\limits _{i=1}^{N}(w-tfl[word][i] - 1)$$ (Eq. 7)",
+        "1604.05559:s4:p6": "where $w$ is the window size being searched for bigrams, $wfd$ is a frequency distribution of all words in the corpus, $tfl$ is the map too_far_left and $N$ is the number of occurrences of the $word$ in a position too far left.The computation of $freq(word, *)$ can now be performed in the same way by simply substituting $tfl$ with $tfr$ thanks to transformation $g$ , which reverses the indexing."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "_left[`eight'] = [0,3]. For ease of computation the indices stored in too_far_right are transformed before storage using:\n\n$$\\widehat{idx} = length - idx - 1 = g(idx)$$ (Eq. 6)\n\nwhere $length$ is the length of the small piece of text being analyzed. Then, too_far_right[`cats'] = [ $g(4)= idx$ ] = [ $0 = \\widehat{idx}$ ].\n\nNow, to compute the exact number of occurrences of a bigram we do the computation:\n\n$$freq(*, word) = (w-1)*wordfd[word] - \\sum \\limits _{i=1}^{N}(w-tfl[word][i] - 1)$$ (Eq. 7)\n\nwhere $w$ is the window size being searched for bigrams, $wfd$ is a frequency distribution",
+      "score": 0.0315136476426799,
+      "dense_score": 0.2496386170387268,
+      "bm25_score": 1.8643746384499658,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1604.05559:c0004",
+      "paper_id": "1604.05559",
+      "paper_title": "Efficient Calculation of Bigram Frequencies in a Corpus of Short Texts",
+      "section": "The Popular Approximation",
+      "paragraph_ids": [
+        "1604.05559:s3:p0",
+        "1604.05559:s3:p1",
+        "1604.05559:s3:p2",
+        "1604.05559:s3:p3",
+        "1604.05559:s3:p4"
+      ],
+      "paragraph_texts": {
+        "1604.05559:s3:p0": "Bigram frequencies are often calculated using the approximation",
+        "1604.05559:s3:p1": "$$freq(*, word) = freq(word, *) = freq(word)$$ (Eq. 1)",
+        "1604.05559:s3:p2": "In a much cited paper, Church and Hanks BIBREF0 use ` $=$ ' in place of ` $\\approx $ ' because the approximation is so good. Indeed, this approximation will only cause errors for the very few words which occur near the beginning or the end of the text. Take for example the text appearing above - the bigram (doggies, *) does not occur once, but the approximation says it does.",
+        "1604.05559:s3:p3": "An efficient method for computing the contingency matrix for a bigram (word1, word2) is suggested by the approximation. Store $freq(w1, w2)$ for all bigrams $(w1, w2)$ and the frequencies of all words. Then,",
+        "1604.05559:s3:p4": "The statistical importance of miscalculations due to this method diminishes as our text grows larger and larger. Interest is growing in the analysis of small texts, however, and a means of computing bigrams for this type of corpus must be employed. This approximation is implemented in popular NLP libraries and can be seen in many tutorials across the internet. People who use this code, or write their own software, must know when it is appropriate."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Bigram frequencies are often calculated using the approximation\n\n$$freq(*, word) = freq(word, *) = freq(word)$$ (Eq. 1)\n\nIn a much cited paper, Church and Hanks BIBREF0 use ` $=$ ' in place of ` $\\approx $ ' because the approximation is so good. Indeed, this approximation will only cause errors for the very few words which occur near the beginning or the end of the text. Take for example the text appearing above - the bigram (doggies, *) does not occur once, but the approximation says it does.\n\nAn efficient method for computing the contingency matrix for a bigram (word1, word2) is suggested by the approximation. Store $freq(w1, w2)$ for all bigrams $(w1, w2)$ and the frequencies of all words. Then,\n\nThe statistical importance of miscalculations due to this method diminishes as our text grows larger and larger.",
+      "score": 0.03125763125763126,
+      "dense_score": 0.2066740095615387,
+      "bm25_score": 2.4672767597116843,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1604.05559:c0008",
+      "paper_id": "1604.05559",
+      "paper_title": "Efficient Calculation of Bigram Frequencies in a Corpus of Short Texts",
+      "section": "An Alternative Method",
+      "paragraph_ids": [
+        "1604.05559:s4:p5",
+        "1604.05559:s4:p6"
+      ],
+      "paragraph_texts": {
+        "1604.05559:s4:p5": "$$freq(*, word) = (w-1)*wordfd[word] - \\sum \\limits _{i=1}^{N}(w-tfl[word][i] - 1)$$ (Eq. 7)",
+        "1604.05559:s4:p6": "where $w$ is the window size being searched for bigrams, $wfd$ is a frequency distribution of all words in the corpus, $tfl$ is the map too_far_left and $N$ is the number of occurrences of the $word$ in a position too far left.The computation of $freq(word, *)$ can now be performed in the same way by simply substituting $tfl$ with $tfr$ thanks to transformation $g$ , which reverses the indexing."
+      },
+      "page_number": null,
+      "token_count": 128,
+      "text": "word][i] - 1)$$ (Eq. 7)\n\nwhere $w$ is the window size being searched for bigrams, $wfd$ is a frequency distribution of all words in the corpus, $tfl$ is the map too_far_left and $N$ is the number of occurrences of the $word$ in a position too far left.The computation of $freq(word, *)$ can now be performed in the same way by simply substituting $tfl$ with $tfr$ thanks to transformation $g$ , which reverses the indexing.",
+      "score": 0.030776515151515152,
+      "dense_score": 0.19392547011375427,
+      "bm25_score": 1.9963625013866435,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "What is the computational complexity of old method",
+    "jobs": [
+      {
+        "paper_id": "1604.05559",
+        "dimension": "methodology",
+        "query": "What is the computational complexity of old method",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What is the computational complexity of old method",
+      "output": {
+        "task": "qa",
+        "question": "What is the computational complexity of old method",
+        "jobs": [
+          {
+            "paper_id": "1604.05559",
+            "dimension": "methodology",
+            "query": "What is the computational complexity of old method",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "What is the computational complexity of old method",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1604.05559",
+        "section": null
+      },
+      "output": [
+        "1604.05559:c0000",
+        "1604.05559:c0005",
+        "1604.05559:c0007",
+        "1604.05559:c0004",
+        "1604.05559:c0008"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1604.05559",
+        "dimension": "methodology",
+        "query": "What is the computational complexity of old method",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "1604.05559:c0005",
+          "1604.05559:c0007",
+          "1604.05559:c0004",
+          "1604.05559:c0008"
+        ],
+        "reason": "methodology: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "Our method has the same computational complexity as the old method and offers an exact count instead of an approximation."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "1604.05559:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "exact count",
+        "fallback": true,
+        "citation_mode": "Extractive answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1604.05559",
+      "dimension": "methodology",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 1.291,
+  "verification_enabled": true,
+  "trace_id": "6757cb1bf9c6",
+  "timestamp_utc": "2026-12-20T15:52:56.598503+00:00"
+}

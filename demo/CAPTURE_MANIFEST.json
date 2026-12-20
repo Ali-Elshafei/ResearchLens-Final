@@ -1,0 +1,111 @@
+{
+  "file": "demo\\ResearchLens_Demo.webm",
+  "recording": "Condensed walkthrough of real completed Edge interactions, assembled from captured app screenshots; inference waits omitted; silent captions.",
+  "duration_seconds": 300,
+  "capture_elapsed_seconds": 69.98,
+  "chapters": [
+    {
+      "seconds": 0,
+      "chapter": "ResearchLens | Ziyad Azzaz, Ali Bassem, Abdelrahman Rowehil | Local NLP research assistant",
+      "hold_seconds": 23,
+      "frame": "demo\\stills\\chapter_01.png"
+    },
+    {
+      "seconds": 23,
+      "chapter": "Our pipeline: preprocessing, TF-IDF/BM25, MiniLM/FAISS, rank fusion, local Qwen and bounded tools.",
+      "hold_seconds": 18,
+      "frame": "demo\\stills\\chapter_02.png"
+    },
+    {
+      "seconds": 41,
+      "chapter": "1. Ask a question about a real QASPER paper. The paper text is retrieved locally.",
+      "hold_seconds": 12,
+      "frame": "demo\\stills\\chapter_03.png"
+    },
+    {
+      "seconds": 53,
+      "chapter": "The actual answer is shown with evidence. Invalid model citations trigger exact source excerpts.",
+      "hold_seconds": 20,
+      "frame": "demo\\stills\\chapter_04.png"
+    },
+    {
+      "seconds": 73,
+      "chapter": "2. Inspect the source passage, original section and chunk/paragraph identifiers.",
+      "hold_seconds": 20,
+      "frame": "demo\\stills\\chapter_05.png"
+    },
+    {
+      "seconds": 93,
+      "chapter": "3. Actual agent trace: plan, retrieve, verify, bounded retry, synthesize and validate.",
+      "hold_seconds": 22,
+      "frame": "demo\\stills\\chapter_06.png"
+    },
+    {
+      "seconds": 115,
+      "chapter": "4. Summarize one selected section with the same source-preserving NLP pipeline.",
+      "hold_seconds": 10,
+      "frame": "demo\\stills\\chapter_07.png"
+    },
+    {
+      "seconds": 125,
+      "chapter": "This is an extractive summary of the selected abstract, with its evidence available below.",
+      "hold_seconds": 18,
+      "frame": "demo\\stills\\chapter_08.png"
+    },
+    {
+      "seconds": 143,
+      "chapter": "5. Compare two real papers. The planner retrieves each requested field separately for each paper.",
+      "hold_seconds": 12,
+      "frame": "demo\\stills\\chapter_09.png"
+    },
+    {
+      "seconds": 155,
+      "chapter": "The cited comparison and per-paper evidence are real outputs. Missing evidence is disclosed.",
+      "hold_seconds": 22,
+      "frame": "demo\\stills\\chapter_10.png"
+    },
+    {
+      "seconds": 177,
+      "chapter": "Source excerpts remain inspectable for each comparison dimension. Citation IDs alone do not prove correctness.",
+      "hold_seconds": 18,
+      "frame": "demo\\stills\\chapter_11.png"
+    },
+    {
+      "seconds": 195,
+      "chapter": "6. Upload a real PDF. Extracted sources retain actual PDF page numbers instead of guessed locations.",
+      "hold_seconds": 12,
+      "frame": "demo\\stills\\chapter_12.png"
+    },
+    {
+      "seconds": 207,
+      "chapter": "The uploaded example PDF is processed through the same local pipeline, with page-based sections.",
+      "hold_seconds": 15,
+      "frame": "demo\\stills\\chapter_13.png"
+    },
+    {
+      "seconds": 222,
+      "chapter": "7. An unrelated question exercises the real evidence check and bounded retry. Inspect the observed answer.",
+      "hold_seconds": 18,
+      "frame": "demo\\stills\\chapter_14.png"
+    },
+    {
+      "seconds": 240,
+      "chapter": "8. Measured QASPER test results: baselines, recall, MRR and evidence metrics on a fixed-seed sample.",
+      "hold_seconds": 25,
+      "frame": "demo\\stills\\chapter_15.png"
+    },
+    {
+      "seconds": 265,
+      "chapter": "Answer EM/F1, abstentions and fallback rates are reported honestly. These are project metrics, not leaderboard scores.",
+      "hold_seconds": 20,
+      "frame": "demo\\stills\\chapter_16.png"
+    },
+    {
+      "seconds": 285,
+      "chapter": "Submission includes executed notebook, source code, tests, model/data provenance, evaluation artifacts and viva preparation.",
+      "hold_seconds": 15,
+      "frame": "demo\\stills\\chapter_17.png"
+    }
+  ],
+  "review": "Review the video before university submission; add your own narration if required."
+}

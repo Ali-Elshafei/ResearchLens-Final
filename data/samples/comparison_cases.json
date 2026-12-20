@@ -1,0 +1,130 @@
+[
+  {
+    "id": "language_and_method",
+    "paper_ids": [
+      "1909.00694",
+      "2003.07723"
+    ],
+    "question": "Compare the methodologies and the languages of the data in these papers. Do their results establish a common winner?",
+    "expected_concepts": [
+      [
+        "Japanese"
+      ],
+      [
+        "German"
+      ],
+      [
+        "English"
+      ],
+      [
+        "BERT"
+      ],
+      [
+        "discourse"
+      ]
+    ],
+    "gold_sources": [
+      {
+        "paper_id": "1909.00694",
+        "title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+        "section": "Abstract",
+        "source_text": "Recognizing affective events that trigger positive or negative sentiment has a wide range of natural language processing applications but remains a challenging problem mainly because the polarity of an event is not necessarily predictable from its constituent words. In this paper, we propose to propagate affective polarity using discourse relations. Our method is simple and only requires a very small seed lexicon and a large raw corpus. Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data. It also improves supervised learning results when labeled data are small."
+      },
+      {
+        "paper_id": "2003.07723",
+        "title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+        "section": "Abstract",
+        "source_text": "Most approaches to emotion analysis regarding social media, literature, news, and other domains focus exclusively on basic emotion categories as defined by Ekman or Plutchik. However, art (such as literature) enables engagement in a broader range of more complex and subtle emotions that have been shown to also include mixed emotional responses. We consider emotions as they are elicited in the reader, rather than what is expressed in the text or intended by the author. Thus, we conceptualize a set of aesthetic emotions that are predictive of aesthetic appreciation in the reader, and allow the annotation of multiple labels per line to capture mixed emotions within context. We evaluate this novel setting in an annotation experiment both with carefully trained experts and via crowdsourcing. Our annotation with experts leads to an acceptable agreement of kappa=.70, resulting in a consistent dataset for future large scale analysis. Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. Data and resources are available at https://github.com/tnhaider/poetry-emotion"
+      }
+    ],
+    "review_status": "Source facts checked by implementation assistant; not an independent human study."
+  },
+  {
+    "id": "poetry_vs_clinical",
+    "paper_ids": [
+      "2003.07723",
+      "1908.06606"
+    ],
+    "question": "Compare the application domains and datasets: poetry emotion analysis versus clinical text structuring. Explain why scores across these different tasks should not be directly ranked.",
+    "expected_concepts": [
+      [
+        "poetry",
+        "poetic"
+      ],
+      [
+        "clinical",
+        "pathology"
+      ],
+      [
+        "Chinese"
+      ],
+      [
+        "German"
+      ],
+      [
+        "English"
+      ]
+    ],
+    "gold_sources": [
+      {
+        "paper_id": "2003.07723",
+        "title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+        "section": "Abstract",
+        "source_text": "Most approaches to emotion analysis regarding social media, literature, news, and other domains focus exclusively on basic emotion categories as defined by Ekman or Plutchik. However, art (such as literature) enables engagement in a broader range of more complex and subtle emotions that have been shown to also include mixed emotional responses. We consider emotions as they are elicited in the reader, rather than what is expressed in the text or intended by the author. Thus, we conceptualize a set of aesthetic emotions that are predictive of aesthetic appreciation in the reader, and allow the annotation of multiple labels per line to capture mixed emotions within context. We evaluate this novel setting in an annotation experiment both with carefully trained experts and via crowdsourcing. Our annotation with experts leads to an acceptable agreement of kappa=.70, resulting in a consistent dataset for future large scale analysis. Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. Data and resources are available at https://github.com/tnhaider/poetry-emotion"
+      },
+      {
+        "paper_id": "1908.06606",
+        "title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+        "section": "Abstract",
+        "source_text": "Clinical text structuring is a critical and fundamental task for clinical research. Traditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation. In this paper, we present a question answering based clinical text structuring (QA-CTS) task to unify different specific tasks and make dataset shareable. A novel model that aims to introduce domain-specific features (e.g., clinical named entity information) into pre-trained language model is also proposed for QA-CTS task. Experimental results on Chinese pathology reports collected from Ruijing Hospital demonstrate our presented QA-CTS task is very effective to improve the performance on specific tasks. Our proposed model also competes favorably with strong baseline models in specific tasks."
+      }
+    ],
+    "review_status": "Source facts checked by implementation assistant; not an independent human study."
+  },
+  {
+    "id": "three_paper_scope",
+    "paper_ids": [
+      "1909.00694",
+      "2003.07723",
+      "1908.06606"
+    ],
+    "question": "Compare these three papers by methodology, dataset, model, metrics and reported results. Mark missing information and avoid ranking unlike tasks.",
+    "expected_concepts": [
+      [
+        "Japanese"
+      ],
+      [
+        "poetry",
+        "poetic"
+      ],
+      [
+        "clinical",
+        "pathology"
+      ],
+      [
+        "BERT"
+      ]
+    ],
+    "gold_sources": [
+      {
+        "paper_id": "1909.00694",
+        "title": "Minimally Supervised Learning of Affective Events Using Discourse Relations",
+        "section": "Abstract",
+        "source_text": "Recognizing affective events that trigger positive or negative sentiment has a wide range of natural language processing applications but remains a challenging problem mainly because the polarity of an event is not necessarily predictable from its constituent words. In this paper, we propose to propagate affective polarity using discourse relations. Our method is simple and only requires a very small seed lexicon and a large raw corpus. Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data. It also improves supervised learning results when labeled data are small."
+      },
+      {
+        "paper_id": "2003.07723",
+        "title": "PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+        "section": "Abstract",
+        "source_text": "Most approaches to emotion analysis regarding social media, literature, news, and other domains focus exclusively on basic emotion categories as defined by Ekman or Plutchik. However, art (such as literature) enables engagement in a broader range of more complex and subtle emotions that have been shown to also include mixed emotional responses. We consider emotions as they are elicited in the reader, rather than what is expressed in the text or intended by the author. Thus, we conceptualize a set of aesthetic emotions that are predictive of aesthetic appreciation in the reader, and allow the annotation of multiple labels per line to capture mixed emotions within context. We evaluate this novel setting in an annotation experiment both with carefully trained experts and via crowdsourcing. Our annotation with experts leads to an acceptable agreement of kappa=.70, resulting in a consistent dataset for future large scale analysis. Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. Data and resources are available at https://github.com/tnhaider/poetry-emotion"
+      },
+      {
+        "paper_id": "1908.06606",
+        "title": "Question Answering based Clinical Text Structuring Using Pre-trained Language Model",
+        "section": "Abstract",
+        "source_text": "Clinical text structuring is a critical and fundamental task for clinical research. Traditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation. In this paper, we present a question answering based clinical text structuring (QA-CTS) task to unify different specific tasks and make dataset shareable. A novel model that aims to introduce domain-specific features (e.g., clinical named entity information) into pre-trained language model is also proposed for QA-CTS task. Experimental results on Chinese pathology reports collected from Ruijing Hospital demonstrate our presented QA-CTS task is very effective to improve the performance on specific tasks. Our proposed model also competes favorably with strong baseline models in specific tasks."
+      }
+    ],
+    "review_status": "Source facts checked by implementation assistant; not an independent human study."
+  }
+]

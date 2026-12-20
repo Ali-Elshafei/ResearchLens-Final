@@ -1,0 +1,294 @@
+{
+  "answer": "In this paper, we investigate text similarity metrics to facilitate source domain selection for CDSA. [E1]",
+  "answer_body": "In this paper, we investigate text similarity metrics to facilitate source domain selection for CDSA.",
+  "answer_type": "Extractive answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "2004.04478:c0000",
+      "paper_id": "2004.04478",
+      "paper_title": "Recommendation Chart of Domains for Cross-Domain Sentiment Analysis:Findings of A 20 Domain Study",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "2004.04478:s0:p0"
+      ],
+      "paragraph_texts": {
+        "2004.04478:s0:p0": "Cross-domain sentiment analysis (CDSA) helps to address the problem of data scarcity in scenarios where labelled data for a domain (known as the target domain) is unavailable or insufficient. However, the decision to choose a domain (known as the source domain) to leverage from is, at best, intuitive. In this paper, we investigate text similarity metrics to facilitate source domain selection for CDSA. We report results on 20 domains (all possible pairs) using 11 similarity metrics. Specifically, we compare CDSA performance with these metrics for different domain-pairs to enable the selection of a suitable source domain, given a target domain. These metrics include two novel metrics for evaluating domain adaptability to help source domain selection of labelled data and utilize word and sentence-based embeddings as metrics for unlabelled data. The goal of our experiments is a recommendation chart that gives the K best source domains for CDSA for a given target domain. We show that the best K source domains returned by our similarity metrics have a precision of over 50%, for varying values of K."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "In this paper, we investigate text similarity metrics to facilitate source domain selection for CDSA.",
+      "score": 0.029827662395050816,
+      "dense_score": 0.3643501400947571,
+      "bm25_score": 10.391491907273238,
+      "method": "hybrid",
+      "quotes": [
+        "In this paper, we investigate text similarity metrics to facilitate source domain selection for CDSA."
+      ]
+    }
+  },
+  "raw_answer": "20 domains [E1]",
+  "generation_error": null,
+  "generation_attempted": true,
+  "abstained": false,
+  "citation_mode": "Extractive answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": true,
+  "context": [
+    {
+      "chunk_id": "2004.04478:c0003",
+      "paper_id": "2004.04478",
+      "paper_title": "Recommendation Chart of Domains for Cross-Domain Sentiment Analysis:Findings of A 20 Domain Study",
+      "section": "Introduction",
+      "paragraph_ids": [
+        "2004.04478:s1:p1",
+        "2004.04478:s1:p2",
+        "2004.04478:s1:p3",
+        "2004.04478:s1:p4",
+        "2004.04478:s1:p5"
+      ],
+      "paragraph_texts": {
+        "2004.04478:s1:p1": "However, sufficient datasets may not be available for a domain in which an SA system is to be trained. This has resulted in research in cross-domain sentiment analysis (CDSA). CDSA refers to approaches where the training data is from a different domain (referred to as the `source domain') as compared to that of the test data (referred to as the `target domain'). ben2007analysis show that similarity between the source and target domains can be used as indicators for domain adaptation, in general.",
+        "2004.04478:s1:p2": "In this paper, we validate the idea for CDSA. We use similarity metrics as a basis for source domain selection. We implement an LSTM-based sentiment classifier and evaluate its performance for CDSA for a dataset of reviews from twenty domains. We then compare it with similarity metrics to understand which metrics are useful. The resultant deliverable is a recommendation chart of source domains for cross-domain sentiment analysis.",
+        "2004.04478:s1:p3": "The key contributions of this work are:",
+        "2004.04478:s1:p4": "We compare eleven similarity metrics (four that use labelled data for the target domain, seven that do not use labelled data for the target domain) with the CDSA performance of 20 domains. Out of these eleven metrics, we introduce two new metrics.",
+        "2004.04478:s1:p5": "Based on CDSA results, we create a recommendation chart that prescribes domains that are the best as the source or target domain, for each of the domains."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "to that of the test data (referred to as the `target domain'). ben2007analysis show that similarity between the source and target domains can be used as indicators for domain adaptation, in general.\n\nIn this paper, we validate the idea for CDSA. We use similarity metrics as a basis for source domain selection. We implement an LSTM-based sentiment classifier and evaluate its performance for CDSA for a dataset of reviews from twenty domains. We then compare it with similarity metrics to understand which metrics are useful. The resultant deliverable is a recommendation chart of source domains for cross-domain sentiment analysis.\n\nThe key contributions of this work are:\n\nWe compare eleven similarity metrics (four that use labelled data for the target domain, seven that do not use labelled data for the target domain) with the CDSA performance of 20 domains. Out of these eleven metrics, we introduce two new metrics.\n\nBased on CDSA results, we create a recommendation chart that prescribes domains that are the best as the source or target domain, for each of",
+      "score": 0.031099324975891997,
+      "dense_score": 0.418109655380249,
+      "bm25_score": 10.438114438644474,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.04478:c0013",
+      "paper_id": "2004.04478",
+      "paper_title": "Recommendation Chart of Domains for Cross-Domain Sentiment Analysis:Findings of A 20 Domain Study",
+      "section": "Similarity Metrics ::: Metrics: Labelled Data",
+      "paragraph_ids": [
+        "2004.04478:s5:p0",
+        "2004.04478:s5:p1"
+      ],
+      "paragraph_texts": {
+        "2004.04478:s5:p0": "Training models for prediction of sentiment can cost one both valuable time and resources. The availability of pre-trained models is cost-effective in terms of both time and resources. One can always train new models and test for each source domain since labels are present for the source domain data. However, it is feasible only when trained classification models are available for all source domains. If pre-trained models are unavailable, training for each source domain can be highly intensive both in terms of time and resources. This makes it important to devise easy-to-compute metrics that use labelled data in the source and target domains.",
+        "2004.04478:s5:p1": "When target domain data is labelled, we use the following four metrics for comparing and ranking source domains for a particular target domain:"
+      },
+      "page_number": null,
+      "token_count": 149,
+      "text": "Training models for prediction of sentiment can cost one both valuable time and resources. The availability of pre-trained models is cost-effective in terms of both time and resources. One can always train new models and test for each source domain since labels are present for the source domain data. However, it is feasible only when trained classification models are available for all source domains. If pre-trained models are unavailable, training for each source domain can be highly intensive both in terms of time and resources. This makes it important to devise easy-to-compute metrics that use labelled data in the source and target domains.\n\nWhen target domain data is labelled, we use the following four metrics for comparing and ranking source domains for a particular target domain:",
+      "score": 0.030117753623188408,
+      "dense_score": 0.40180525183677673,
+      "bm25_score": 10.0944498320167,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.04478:c0000",
+      "paper_id": "2004.04478",
+      "paper_title": "Recommendation Chart of Domains for Cross-Domain Sentiment Analysis:Findings of A 20 Domain Study",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "2004.04478:s0:p0"
+      ],
+      "paragraph_texts": {
+        "2004.04478:s0:p0": "Cross-domain sentiment analysis (CDSA) helps to address the problem of data scarcity in scenarios where labelled data for a domain (known as the target domain) is unavailable or insufficient. However, the decision to choose a domain (known as the source domain) to leverage from is, at best, intuitive. In this paper, we investigate text similarity metrics to facilitate source domain selection for CDSA. We report results on 20 domains (all possible pairs) using 11 similarity metrics. Specifically, we compare CDSA performance with these metrics for different domain-pairs to enable the selection of a suitable source domain, given a target domain. These metrics include two novel metrics for evaluating domain adaptability to help source domain selection of labelled data and utilize word and sentence-based embeddings as metrics for unlabelled data. The goal of our experiments is a recommendation chart that gives the K best source domains for CDSA for a given target domain. We show that the best K source domains returned by our similarity metrics have a precision of over 50%, for varying values of K."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Cross-domain sentiment analysis (CDSA) helps to address the problem of data scarcity in scenarios where labelled data for a domain (known as the target domain) is unavailable or insufficient. However, the decision to choose a domain (known as the source domain) to leverage from is, at best, intuitive. In this paper, we investigate text similarity metrics to facilitate source domain selection for CDSA. We report results on 20 domains (all possible pairs) using 11 similarity metrics. Specifically, we compare CDSA performance with these metrics for different domain-pairs to enable the selection of a suitable source domain, given a target domain. These metrics include two novel metrics for evaluating domain adaptability to help source domain selection of labelled data and utilize word and sentence-based embeddings as metrics for unlabelled data. The goal of our experiments is a recommendation chart that gives the K best source domains for CDSA for a given target domain. We show that the best K source domains returned by our similarity metrics have a precision of over 50%, for varying",
+      "score": 0.029827662395050816,
+      "dense_score": 0.3643501400947571,
+      "bm25_score": 10.391491907273238,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.04478:c0033",
+      "paper_id": "2004.04478",
+      "paper_title": "Recommendation Chart of Domains for Cross-Domain Sentiment Analysis:Findings of A 20 Domain Study",
+      "section": "Results",
+      "paragraph_ids": [
+        "2004.04478:s17:p5",
+        "2004.04478:s17:p6",
+        "2004.04478:s17:p7"
+      ],
+      "paragraph_texts": {
+        "2004.04478:s17:p5": "Figure FIGREF36 shows the number of true positives (precision) when K = 5 for each metric over the top 10 domains. The X-axis denotes the domains, whereas the Y-axis in the bar graph indicates the precision achieved by all metrics in each domain. We observe that the highest precision attained is 5, by 4 different metrics. We also observe that all the metrics reach a precision of at least 1. A similar observation is made for the remaining domains as well. Figure FIGREF37 displays the RA values of K = 5 in each metric for the top 10 domains. Here, the highest number of correct source domain rankings attained is 4 by ULM6 (ELMo) for domain D5.",
+        "2004.04478:s17:p6": "Table TABREF33 shows results for different values of K in terms of precision percentage and normalized RA (NRA) over all domains. Normalized RA is RA scaled between 0 to 1. For example, entries 45.00 and 0.200 indicate that there is 45% precision with NRA of 0.200 for the top 3 source domains.",
+        "2004.04478:s17:p7": "These are the values when the metric LM1 (Significant Words Overlap) is used to predict the top 3 source domains for all target domains. Best figures for precision and NRA have been shown in bold for all values of K in both labelled as well as unlabelled data metrics. ULM7 (Universal Sentence Encoder) outperforms all other metrics in terms of both precision and NRA for K = 3, 5, and 7. When K = 10, however, ULM6 (ELMo) outperforms ULM7 marginally at the cost of a 0.02 degradation in terms of NRA. For K = 3 and 5, ULM2 (Doc2Vec) has the least precision percentage and NRA, but UML3 (GloVe) and ULM5 (FastText Sentence) take the lowest pedestal for K = 7 and K = 10 respectively, in terms of precision percentage."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "is made for the remaining domains as well. Figure FIGREF37 displays the RA values of K = 5 in each metric for the top 10 domains. Here, the highest number of correct source domain rankings attained is 4 by ULM6 (ELMo) for domain D5.\n\nTable TABREF33 shows results for different values of K in terms of precision percentage and normalized RA (NRA) over all domains. Normalized RA is RA scaled between 0 to 1. For example, entries 45.00 and 0.200 indicate that there is 45% precision with NRA of 0.200 for the top 3 source domains.\n\nThese are the values when the metric LM1 (Significant Words Overlap) is used to predict the top 3 source domains for all target domains. Best figures for precision and NRA have been shown in bold for all values of K in both labelled as well as unlabelled data metrics. ULM7 (Universal Sentence Encoder) outperforms all other metrics in terms of both precision and NRA for K = 3, 5,",
+      "score": 0.029709507042253523,
+      "dense_score": 0.4930567741394043,
+      "bm25_score": 6.660048004314554,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2004.04478:c0001",
+      "paper_id": "2004.04478",
+      "paper_title": "Recommendation Chart of Domains for Cross-Domain Sentiment Analysis:Findings of A 20 Domain Study",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "2004.04478:s0:p0"
+      ],
+      "paragraph_texts": {
+        "2004.04478:s0:p0": "Cross-domain sentiment analysis (CDSA) helps to address the problem of data scarcity in scenarios where labelled data for a domain (known as the target domain) is unavailable or insufficient. However, the decision to choose a domain (known as the source domain) to leverage from is, at best, intuitive. In this paper, we investigate text similarity metrics to facilitate source domain selection for CDSA. We report results on 20 domains (all possible pairs) using 11 similarity metrics. Specifically, we compare CDSA performance with these metrics for different domain-pairs to enable the selection of a suitable source domain, given a target domain. These metrics include two novel metrics for evaluating domain adaptability to help source domain selection of labelled data and utilize word and sentence-based embeddings as metrics for unlabelled data. The goal of our experiments is a recommendation chart that gives the K best source domains for CDSA for a given target domain. We show that the best K source domains returned by our similarity metrics have a precision of over 50%, for varying values of K."
+      },
+      "page_number": null,
+      "token_count": 44,
+      "text": "that gives the K best source domains for CDSA for a given target domain. We show that the best K source domains returned by our similarity metrics have a precision of over 50%, for varying values of K.",
+      "score": 0.02946236559139785,
+      "dense_score": 0.5024462342262268,
+      "bm25_score": 6.218583308079756,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 1,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "What 20 domains are available for selection of source domain?",
+    "jobs": [
+      {
+        "paper_id": "2004.04478",
+        "dimension": "application_domain",
+        "query": "What 20 domains are available for selection of source domain?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What 20 domains are available for selection of source domain?",
+      "output": {
+        "task": "qa",
+        "question": "What 20 domains are available for selection of source domain?",
+        "jobs": [
+          {
+            "paper_id": "2004.04478",
+            "dimension": "application_domain",
+            "query": "What 20 domains are available for selection of source domain?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "What 20 domains are available for selection of source domain?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "2004.04478",
+        "section": null
+      },
+      "output": [
+        "2004.04478:c0003",
+        "2004.04478:c0013",
+        "2004.04478:c0000",
+        "2004.04478:c0033",
+        "2004.04478:c0001"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2004.04478",
+        "dimension": "application_domain",
+        "query": "What 20 domains are available for selection of source domain?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "2004.04478:c0001"
+        ],
+        "reason": "application_domain: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "In this paper, we investigate text similarity metrics to facilitate source domain selection for CDSA."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "2004.04478:c0000"
+        ]
+      },
+      "output": {
+        "raw_answer": "20 domains [E1]",
+        "fallback": true,
+        "citation_mode": "Extractive answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "2004.04478",
+      "dimension": "application_domain",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 1.643,
+  "verification_enabled": true,
+  "trace_id": "66c790767d1d",
+  "timestamp_utc": "2026-12-20T15:51:05.297667+00:00"
+}

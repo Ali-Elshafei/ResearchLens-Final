@@ -1,0 +1,261 @@
+{
+  "summary": {
+    "n_cases": 3,
+    "mean_concept_coverage": 0.7000000000000001,
+    "generation_max_new_tokens": 100,
+    "retrieval_method": "hybrid",
+    "citation_identifier_valid_rate": 1.0,
+    "mean_paper_source_coverage": 1.0,
+    "limitations": "Developer-curated training-paper cases; keyword coverage and source presence are proxies, not human correctness judgments."
+  },
+  "cases": [
+    {
+      "case_id": "language_and_method",
+      "question": "Compare the methodologies and the languages of the data in these papers. Do their results establish a common winner?",
+      "raw_answer": "[E1] Minimally Supervised Learning of Affective Events Using Discourse Relations: In this paper, we propose to propagate affective polarity using discourse relations.\n[E2] PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry: Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.\n[E",
+      "contrast": "Extractive contrast (methodology): 1909.00694 [E1] In this paper, we propose to propagate affective polarity using discourse relations. versus 2003.07723 [E2] Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+      "comparison_evidence": [
+        {
+          "paper_id": "1909.00694",
+          "dimension": "methodology",
+          "evidence_excerpt": "In this paper, we propose to propagate affective polarity using discourse relations.",
+          "citation": "[E1]",
+          "section": "Abstract"
+        },
+        {
+          "paper_id": "1909.00694",
+          "dimension": "reported_results",
+          "evidence_excerpt": "Not found in the selected text.",
+          "citation": "",
+          "section": null
+        },
+        {
+          "paper_id": "1909.00694",
+          "dimension": "language",
+          "evidence_excerpt": "Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data.",
+          "citation": "[E1]",
+          "section": "Abstract"
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "methodology",
+          "evidence_excerpt": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+          "citation": "[E2]",
+          "section": "Abstract"
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "reported_results",
+          "evidence_excerpt": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+          "citation": "[E3]",
+          "section": "Abstract"
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "language",
+          "evidence_excerpt": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+          "citation": "[E3]",
+          "section": "Abstract"
+        }
+      ],
+      "trace_id": "1f7c78f7dead",
+      "concept_coverage": 0.8,
+      "concept_hits": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "citation_identifier_valid": true,
+      "paper_source_coverage": 1.0,
+      "field_retrieval_coverage": 0.8333333333333334
+    },
+    {
+      "case_id": "poetry_vs_clinical",
+      "question": "Compare the application domains and datasets: poetry emotion analysis versus clinical text structuring. Explain why scores across these different tasks should not be directly ranked.",
+      "raw_answer": "[1] The application domains of poetry emotion analysis and clinical text structuring are different. Poetry emotion analysis is focused on identifying and classifying aesthetic emotions in German and English poetry, while clinical text structuring is a critical and fundamental task in clinical research.\n\n[2] The datasets for these tasks are also different. Poetry emotion analysis uses German and English poetry as datasets, while clinical text structuring uses pre-trained language models as datasets.\n\n[3] The scores across these different tasks should not be directly",
+      "contrast": "Extractive contrast (dataset): 2003.07723 [E1] Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. versus 1908.06606 [E3] Traditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation.",
+      "comparison_evidence": [
+        {
+          "paper_id": "2003.07723",
+          "dimension": "dataset",
+          "evidence_excerpt": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+          "citation": "[E1]",
+          "section": "Abstract"
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "reported_results",
+          "evidence_excerpt": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+          "citation": "[E1]",
+          "section": "Abstract"
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "application_domain",
+          "evidence_excerpt": "Our annotation with experts leads to an acceptable agreement of kappa=.70, resulting in a consistent dataset for future large scale analysis.",
+          "citation": "[E2]",
+          "section": "Abstract"
+        },
+        {
+          "paper_id": "1908.06606",
+          "dimension": "dataset",
+          "evidence_excerpt": "Traditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation.",
+          "citation": "[E3]",
+          "section": "Abstract"
+        },
+        {
+          "paper_id": "1908.06606",
+          "dimension": "reported_results",
+          "evidence_excerpt": "Not found in the selected text.",
+          "citation": "",
+          "section": null
+        },
+        {
+          "paper_id": "1908.06606",
+          "dimension": "application_domain",
+          "evidence_excerpt": "Clinical text structuring is a critical and fundamental task for clinical research.",
+          "citation": "[E3]",
+          "section": "Abstract"
+        }
+      ],
+      "trace_id": "72c9a3377fe4",
+      "concept_coverage": 0.8,
+      "concept_hits": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "citation_identifier_valid": true,
+      "paper_source_coverage": 1.0,
+      "field_retrieval_coverage": 0.8333333333333334
+    },
+    {
+      "case_id": "three_paper_scope",
+      "question": "Compare these three papers by methodology, dataset, model, metrics and reported results. Mark missing information and avoid ranking unlike tasks.",
+      "raw_answer": "[E1] Minimally Supervised Learning of Affective Events Using Discourse Relations: In this paper, we propose to propagate affective polarity using discourse relations.\n[E2] Minimally Supervised Learning of Affective Events Using Discourse Relations: As for ${\\rm Encoder}$, we compared two types of neural networks: BiGRU and BERT.\n[E3] PO-EMO: Conceptualization, Annotation, and Modeling of Aesthetic Emotions in German and English Poetry",
+      "contrast": "Extractive contrast (methodology): 1909.00694 [E1] In this paper, we propose to propagate affective polarity using discourse relations. versus 2003.07723 [E3] Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset. versus 1908.06606 [E7] In this paper, we present a question answering based clinical text structuring (QA-CTS) task to unify different specific tasks and make dataset shareable.",
+      "comparison_evidence": [
+        {
+          "paper_id": "1909.00694",
+          "dimension": "methodology",
+          "evidence_excerpt": "In this paper, we propose to propagate affective polarity using discourse relations.",
+          "citation": "[E1]",
+          "section": "Abstract"
+        },
+        {
+          "paper_id": "1909.00694",
+          "dimension": "dataset",
+          "evidence_excerpt": "Our experiments using Japanese data show that our method learns affective events effectively without manually labeled data.",
+          "citation": "[E1]",
+          "section": "Abstract"
+        },
+        {
+          "paper_id": "1909.00694",
+          "dimension": "model",
+          "evidence_excerpt": "As for ${\\rm Encoder}$, we compared two types of neural networks: BiGRU and BERT.",
+          "citation": "[E2]",
+          "section": "Experiments ::: Model Configurations"
+        },
+        {
+          "paper_id": "1909.00694",
+          "dimension": "metrics",
+          "evidence_excerpt": "Not found in the selected text.",
+          "citation": "",
+          "section": null
+        },
+        {
+          "paper_id": "1909.00694",
+          "dimension": "reported_results",
+          "evidence_excerpt": "Not found in the selected text.",
+          "citation": "",
+          "section": null
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "methodology",
+          "evidence_excerpt": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+          "citation": "[E3]",
+          "section": "Abstract"
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "dataset",
+          "evidence_excerpt": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+          "citation": "[E4]",
+          "section": "Abstract"
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "model",
+          "evidence_excerpt": "We train BERT for 10 epochs (with a batch size of 8), optimize with entropy loss, and report F1-micro on the test set.",
+          "citation": "[E5]",
+          "section": "Modeling"
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "metrics",
+          "evidence_excerpt": "Precision is mostly higher than recall.",
+          "citation": "[E6]",
+          "section": "Modeling"
+        },
+        {
+          "paper_id": "2003.07723",
+          "dimension": "reported_results",
+          "evidence_excerpt": "Finally, we conduct first emotion classification experiments based on BERT, showing that identifying aesthetic emotions is challenging in our data, with up to .52 F1-micro on the German subset.",
+          "citation": "[E4]",
+          "section": "Abstract"
+        },
+        {
+          "paper_id": "1908.06606",
+          "dimension": "methodology",
+          "evidence_excerpt": "In this paper, we present a question answering based clinical text structuring (QA-CTS) task to unify different specific tasks and make dataset shareable.",
+          "citation": "[E7]",
+          "section": "Abstract"
+        },
+        {
+          "paper_id": "1908.06606",
+          "dimension": "dataset",
+          "evidence_excerpt": "Traditional methods such as taskspecific end-to-end models and pipeline models usually suffer from the lack of dataset and error propagation.",
+          "citation": "[E7]",
+          "section": "Abstract"
+        },
+        {
+          "paper_id": "1908.06606",
+          "dimension": "model",
+          "evidence_excerpt": "The main motivation of introducing pre-trained language model is to solve the shortage of labeled data and polysemy problem.",
+          "citation": "[E8]",
+          "section": "Related Work ::: Pre-trained Language Model"
+        },
+        {
+          "paper_id": "1908.06606",
+          "dimension": "metrics",
+          "evidence_excerpt": "Not found in the selected text.",
+          "citation": "",
+          "section": null
+        },
+        {
+          "paper_id": "1908.06606",
+          "dimension": "reported_results",
+          "evidence_excerpt": "Not found in the selected text.",
+          "citation": "",
+          "section": null
+        }
+      ],
+      "trace_id": "eb14e938c2e9",
+      "concept_coverage": 0.5,
+      "concept_hits": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "citation_identifier_valid": true,
+      "paper_source_coverage": 1.0,
+      "field_retrieval_coverage": 0.7333333333333333
+    }
+  ]
+}

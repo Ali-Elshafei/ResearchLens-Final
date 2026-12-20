@@ -1,0 +1,3 @@
+verification,answer_f1,task_success,citation_identifier_valid,cited_source_gold_alignment,evidence_verification_success,completed_multistep,retry_count
+False,0.06866281866281866,0.08333333333333333,1.0,0.08333333333333333,1.0,1.0,0.0
+True,0.030022446689113354,0.0,1.0,0.16666666666666666,1.0,1.0,0.16666666666666666

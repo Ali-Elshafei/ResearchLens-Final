@@ -1,0 +1,62 @@
+{
+  "files": {
+    "README.md": true,
+    "docs/CHANGES.md": true,
+    "docs/PRESENTATION_FILES.md": true,
+    "outputs/revision/development.json": true,
+    "outputs/revision/review.md": true,
+    "requirements.txt": true,
+    "launch.ps1": true,
+    "ResearchLens_Final.ipynb": true,
+    "reports/ResearchLens_Final.html": true,
+    "data/samples/ResearchLens_Example.pdf": true,
+    "outputs/revision/live_ui_check.json": true,
+    "reports/RESULTS.md": true,
+    "outputs/revision/retrieval_summary.csv": true,
+    "outputs/revision/qa_summary.json": true,
+    "outputs/revision/agent_ablation_summary.csv": true,
+    "outputs/revision/comparison_results.json": true,
+    "outputs/revision/experiment_manifest.json": true,
+    "outputs/revision/environment.json": true,
+    "outputs/revision/web_checks.json": true,
+    "models/manifest.json": true,
+    "data/raw/qasper/qasper-test-v0.3.json": true
+  },
+  "notebook": {
+    "exists": true,
+    "code_cells": 12,
+    "executed_cells": 12,
+    "errors": []
+  },
+  "all_model_files_present_and_size_verified": true,
+  "all_model_sha256_verified": true,
+  "notebook_source_snapshot_matches_files": true,
+  "source_files_in_notebook": 21,
+  "experiment_integrity": {
+    "checked": true,
+    "complete": true,
+    "same_order": true,
+    "qa_order": true,
+    "sample_has_unique_ids": true,
+    "disjoint_from_inspected_first_test_sample": true,
+    "qa_count_matches_manifest": true,
+    "qa_ids_belong_to_sample": true,
+    "retrieval_row_count_matches": true,
+    "all_prediction_traces_exist": true
+  },
+  "browser_checks_passed": 7,
+  "tests_summary": ".......................................                                  [100%]\r\n39 passed in 25.13s\r\n",
+  "software_ready": true,
+  "demo_videos": [
+    "demo\\ResearchLens_Demo.webm"
+  ],
+  "demo_decode_verified": true,
+  "demo_duration": "00:05:00.00",
+  "submission_complete": false,
+  "student_actions": [
+    "Review the three supplied names and record actual student contributions.",
+    "Confirm idea-form registration, rehearse discussion and confirm submission status with course staff.",
+    "Review the actual demonstration video and add student narration if needed."
+  ],
+  "note": "Human contribution, registration and university upload cannot be certified by this automated audit."
+}

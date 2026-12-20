@@ -1,0 +1,265 @@
+{
+  "answer": "Insufficient evidence in the selected paper(s) to answer this question.",
+  "answer_body": "unanswerable",
+  "answer_type": "Abstention",
+  "sources": {},
+  "raw_answer": "",
+  "generation_error": null,
+  "generation_attempted": false,
+  "abstained": true,
+  "citation_mode": "Abstention",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "1705.09665:c0022",
+      "paper_id": "1705.09665",
+      "paper_title": "Community Identity and User Engagement in a Multi-Community Landscape",
+      "section": "Applying the typology to Reddit",
+      "paragraph_ids": [
+        "1705.09665:s6:p7",
+        "1705.09665:s6:p8"
+      ],
+      "paragraph_texts": {
+        "1705.09665:s6:p7": "Typology output on Reddit. The distribution of INLINEFORM0 and INLINEFORM1 across Reddit communities is shown in Figure FIGREF3 .B, along with examples of communities at the extremes of our typology. We find that interpretable groupings of communities emerge at various points within our axes. For instance, highly distinctive and dynamic communities tend to focus on rapidly-updating interests like sports teams and games, while generic and consistent communities tend to be large “link-sharing” hubs where users generally post content with no clear dominating themes. More examples of communities at the extremes of our typology are shown in Table TABREF9 .",
+        "1705.09665:s6:p8": "We note that these groupings capture abstract properties of a community's content that go beyond its topic. For instance, our typology relates topically contrasting communities such as yugioh (which is about a popular trading card game) and Seahawks through the shared trait that their content is particularly distinctive. Additionally, the axes can clarify differences between topically similar communities: while startrek and thewalkingdead both focus on TV shows, startrek is less dynamic than the median community, while thewalkingdead is among the most dynamic communities, as the show was still airing during the years considered."
+      },
+      "page_number": null,
+      "token_count": 130,
+      "text": "in Table TABREF9 .\n\nWe note that these groupings capture abstract properties of a community's content that go beyond its topic. For instance, our typology relates topically contrasting communities such as yugioh (which is about a popular trading card game) and Seahawks through the shared trait that their content is particularly distinctive. Additionally, the axes can clarify differences between topically similar communities: while startrek and thewalkingdead both focus on TV shows, startrek is less dynamic than the median community, while thewalkingdead is among the most dynamic communities, as the show was still airing during the years considered.",
+      "score": 0.029030910609857977,
+      "dense_score": 0.11578600108623505,
+      "bm25_score": 5.242357726677076,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1705.09665:c0017",
+      "paper_id": "1705.09665",
+      "paper_title": "Community Identity and User Engagement in a Multi-Community Landscape",
+      "section": "Applying the typology to Reddit",
+      "paragraph_ids": [
+        "1705.09665:s6:p0",
+        "1705.09665:s6:p1",
+        "1705.09665:s6:p2",
+        "1705.09665:s6:p3"
+      ],
+      "paragraph_texts": {
+        "1705.09665:s6:p0": "We now explain how our typology can be applied to the particular setting of Reddit, and describe the overall behaviour of our linguistic axes in this context.",
+        "1705.09665:s6:p1": "Dataset description. Reddit is a popular website where users form and participate in discussion-based communities called subreddits. Within these communities, users post content—such as images, URLs, or questions—which often spark vibrant lengthy discussions in thread-based comment sections.",
+        "1705.09665:s6:p2": "The website contains many highly active subreddits with thousands of active subscribers. These communities span an extremely rich variety of topical interests, as represented by the examples described earlier. They also vary along a rich multitude of structural dimensions, such as the number of users, the amount of conversation and social interaction, and the social norms determining which types of content become popular. The diversity and scope of Reddit's multicommunity ecosystem make it an ideal landscape in which to closely examine the relation between varying community identities and social dynamics.",
+        "1705.09665:s6:p3": "Our full dataset consists of all subreddits on Reddit from January 2013 to December 2014, for which there are at least 500 words in the vocabulary used to estimate our measures, in at least 4 months of the subreddit's history. We compute our measures over the comments written by users in a community in time windows of months, for each sufficiently active month, and manually remove communities where the bulk of the contributions are in a foreign language. This results in 283 communities ( INLINEFORM0 ), for a total of 4,872 community-months ( INLINEFORM1 )."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We now explain how our typology can be applied to the particular setting of Reddit, and describe the overall behaviour of our linguistic axes in this context.\n\nDataset description. Reddit is a popular website where users form and participate in discussion-based communities called subreddits. Within these communities, users post content—such as images, URLs, or questions—which often spark vibrant lengthy discussions in thread-based comment sections.\n\nThe website contains many highly active subreddits with thousands of active subscribers. These communities span an extremely rich variety of topical interests, as represented by the examples described earlier. They also vary along a rich multitude of structural dimensions, such as the number of users, the amount of conversation and social interaction, and the social norms determining which types of content become popular. The diversity and scope of Reddit's multicommunity ecosystem make it an ideal landscape in which to closely examine the relation between varying community identities and social dynamics.\n\nOur full dataset consists of all subreddits on Reddit from January 2013 to December 2014, for which there",
+      "score": 0.027346637102734665,
+      "dense_score": 0.06302611529827118,
+      "bm25_score": 5.167815576322722,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1705.09665:c0027",
+      "paper_id": "1705.09665",
+      "paper_title": "Community Identity and User Engagement in a Multi-Community Landscape",
+      "section": "Community-type and monthly retention",
+      "paragraph_ids": [
+        "1705.09665:s8:p2"
+      ],
+      "paragraph_texts": {
+        "1705.09665:s8:p2": "Importantly, we find that in the task of predicting community-level user retention our identity-based typology holds additional predictive value on top of strong baseline features based on community-size (# contributing users) and activity levels (mean # contributions per user), which are commonly used for churn prediction BIBREF7 . We compared out-of-sample predictive performance via leave-one-community-out cross validation using random forest regressors with ensembles of size 100, and otherwise default hyperparameters BIBREF26 . A model predicting average monthly retention based on a community's average distinctiveness and dynamicity achieves an average mean squared error ( INLINEFORM0 ) of INLINEFORM1 and INLINEFORM2 , while an analogous model predicting based on a community's size and average activity level (both log-transformed) achieves INLINEFORM4 and INLINEFORM5 . The difference between the two models is not statistically significant ( INLINEFORM6 , Wilcoxon signed-rank test). However, combining features from both models results in a large and statistically significant improvement over each independent model ( INLINEFORM7 , INLINEFORM8 , INLINEFORM9 Bonferroni-corrected pairwise Wilcoxon tests). These results indicate that our typology can explain variance in community-level retention rates, and provides information beyond what is present in standard activity-based features."
+      },
+      "page_number": null,
+      "token_count": 131,
+      "text": "analogous model predicting based on a community's size and average activity level (both log-transformed) achieves INLINEFORM4 and INLINEFORM5 . The difference between the two models is not statistically significant ( INLINEFORM6 , Wilcoxon signed-rank test). However, combining features from both models results in a large and statistically significant improvement over each independent model ( INLINEFORM7 , INLINEFORM8 , INLINEFORM9 Bonferroni-corrected pairwise Wilcoxon tests). These results indicate that our typology can explain variance in community-level retention rates, and provides information beyond what is present in standard activity-based features.",
+      "score": 0.026860955056179775,
+      "dense_score": 0.007086494937539101,
+      "bm25_score": 6.417335864189867,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1705.09665:c0025",
+      "paper_id": "1705.09665",
+      "paper_title": "Community Identity and User Engagement in a Multi-Community Landscape",
+      "section": "Community-type and monthly retention",
+      "paragraph_ids": [
+        "1705.09665:s8:p0",
+        "1705.09665:s8:p1",
+        "1705.09665:s8:p2"
+      ],
+      "paragraph_texts": {
+        "1705.09665:s8:p0": "We find that dynamic communities, such as Seahawks or starcraft, have substantially higher rates of monthly user retention than more stable communities (Spearman's INLINEFORM0 = 0.70, INLINEFORM1 0.001, computed with community points averaged over months; Figure FIGREF11 .A, left). Similarly, more distinctive communities, like Cooking and Naruto, exhibit moderately higher monthly retention rates than more generic communities (Spearman's INLINEFORM2 = 0.33, INLINEFORM3 0.001; Figure FIGREF11 .A, right).",
+        "1705.09665:s8:p1": "Monthly retention is formally defined as the proportion of users who contribute in month INLINEFORM0 and then return to contribute again in month INLINEFORM1 . Each monthly datapoint is treated as unique and the trends in Figure FIGREF11 show 95% bootstrapped confidence intervals, cluster-resampled at the level of subreddit BIBREF25 , to account for differences in the number of months each subreddit contributes to the data.",
+        "1705.09665:s8:p2": "Importantly, we find that in the task of predicting community-level user retention our identity-based typology holds additional predictive value on top of strong baseline features based on community-size (# contributing users) and activity levels (mean # contributions per user), which are commonly used for churn prediction BIBREF7 . We compared out-of-sample predictive performance via leave-one-community-out cross validation using random forest regressors with ensembles of size 100, and otherwise default hyperparameters BIBREF26 . A model predicting average monthly retention based on a community's average distinctiveness and dynamicity achieves an average mean squared error ( INLINEFORM0 ) of INLINEFORM1 and INLINEFORM2 , while an analogous model predicting based on a community's size and average activity level (both log-transformed) achieves INLINEFORM4 and INLINEFORM5 . The difference between the two models is not statistically significant ( INLINEFORM6 , Wilcoxon signed-rank test). However, combining features from both models results in a large and statistically significant improvement over each independent model ( INLINEFORM7 , INLINEFORM8 , INLINEFORM9 Bonferroni-corrected pairwise Wilcoxon tests). These results indicate that our typology can explain variance in community-level retention rates, and provides information beyond what is present in standard activity-based features."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "We find that dynamic communities, such as Seahawks or starcraft, have substantially higher rates of monthly user retention than more stable communities (Spearman's INLINEFORM0 = 0.70, INLINEFORM1 0.001, computed with community points averaged over months; Figure FIGREF11 .A, left). Similarly, more distinctive communities, like Cooking and Naruto, exhibit moderately higher monthly retention rates than more generic communities (Spearman's INLINEFORM2 = 0.33, INLINEFORM3 0.001; Figure FIGREF11 .A, right).\n\nMonthly retention is formally defined as the proportion of users who contribute in month INLINEFORM0 and then return to contribute again in month INLINEFORM1 . Each monthly datapoint is treated as unique and the trends in Figure FIGREF11 show 95% bootstrapped confidence intervals, cluster-resampled at the level of subreddit BIBREF25 , to account for differences in the number of months each subreddit contributes to the data.\n\nImportantly, we find that in the task of predicting community-",
+      "score": 0.02684684684684685,
+      "dense_score": 0.03509800508618355,
+      "bm25_score": 5.268772505762882,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "1705.09665:c0034",
+      "paper_id": "1705.09665",
+      "paper_title": "Community Identity and User Engagement in a Multi-Community Landscape",
+      "section": "Community identity and acculturation",
+      "paragraph_ids": [
+        "1705.09665:s10:p7",
+        "1705.09665:s10:p8"
+      ],
+      "paragraph_texts": {
+        "1705.09665:s10:p7": "Figure FIGREF13 .A shows that the acculturation gap varies substantially with how distinctive and dynamic a community is. Highly distinctive communities have far higher acculturation gaps, while dynamicity exhibits a non-linear relationship: relatively stable communities have a higher linguistic `entry barrier', as do very dynamic ones. Thus, in communities like IAmA (a general Q&A forum) that are very generic, with content that is highly, but not extremely dynamic, outsiders are at no disadvantage in matching the community's language. In contrast, the acculturation gap is large in stable, distinctive communities like Cooking that have consistent community-specific language. The gap is also large in extremely dynamic communities like Seahawks, which perhaps require more attention or interest on the part of active users to keep up-to-date with recent trends in content.",
+        "1705.09665:s10:p8": "These results show that phenomena like the acculturation gap, which were previously observed in individual communities BIBREF28 , BIBREF5 , cannot be easily generalized to a larger, heterogeneous set of communities. At the same time, we see that structuring the space of possible communities enables us to observe systematic patterns in how such phenomena vary."
+      },
+      "page_number": null,
+      "token_count": 166,
+      "text": ") that are very generic, with content that is highly, but not extremely dynamic, outsiders are at no disadvantage in matching the community's language. In contrast, the acculturation gap is large in stable, distinctive communities like Cooking that have consistent community-specific language. The gap is also large in extremely dynamic communities like Seahawks, which perhaps require more attention or interest on the part of active users to keep up-to-date with recent trends in content.\n\nThese results show that phenomena like the acculturation gap, which were previously observed in individual communities BIBREF28 , BIBREF5 , cannot be easily generalized to a larger, heterogeneous set of communities. At the same time, we see that structuring the space of possible communities enables us to observe systematic patterns in how such phenomena vary.",
+      "score": 0.026785714285714288,
+      "dense_score": 0.024433042854070663,
+      "bm25_score": 5.446094296066031,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 1,
+  "spans": 0,
+  "stop": "budget exhausted",
+  "plan": {
+    "task": "qa",
+    "question": "What is the title of the telescope catalogue?",
+    "jobs": [
+      {
+        "paper_id": "1705.09665",
+        "dimension": "question",
+        "query": "What is the title of the telescope catalogue?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What is the title of the telescope catalogue?",
+      "output": {
+        "task": "qa",
+        "question": "What is the title of the telescope catalogue?",
+        "jobs": [
+          {
+            "paper_id": "1705.09665",
+            "dimension": "question",
+            "query": "What is the title of the telescope catalogue?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "What is the title of the telescope catalogue?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "1705.09665",
+        "section": null
+      },
+      "output": [
+        "1705.09665:c0022",
+        "1705.09665:c0017",
+        "1705.09665:c0027",
+        "1705.09665:c0025",
+        "1705.09665:c0034"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "1705.09665",
+        "dimension": "question",
+        "query": "What is the title of the telescope catalogue?",
+        "section": null
+      },
+      "output": {
+        "sufficient": false,
+        "rejected_ids": [
+          "1705.09665:c0022",
+          "1705.09665:c0017",
+          "1705.09665:c0027",
+          "1705.09665:c0025",
+          "1705.09665:c0034"
+        ],
+        "reason": "question: no eligible sentence after relevance and field checks",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": []
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": []
+      },
+      "output": {
+        "raw_answer": "",
+        "fallback": false,
+        "citation_mode": "Abstention"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": false,
+        "cited_ids": [],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "1705.09665",
+      "dimension": "question",
+      "found": false
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 0.019,
+  "verification_enabled": true,
+  "trace_id": "c0e17e18e9a1",
+  "timestamp_utc": "2026-12-20T16:18:43.442480+00:00"
+}

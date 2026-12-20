@@ -1,0 +1,14 @@
+{
+  "python": "3.11.18 (main, Dec 15 2026, 20:43:22) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "cpu": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+  "ram_gb": 15.7,
+  "physical_cpu_cores": 4,
+  "logical_cpu_cores": 8,
+  "disk_free_gb": 644.44,
+  "torch": "2.16.0+cpu",
+  "cuda_available": false,
+  "nvidia_hardware": [
+    "NVIDIA GeForce MX330, 2048 MiB, 582.66"
+  ]
+}

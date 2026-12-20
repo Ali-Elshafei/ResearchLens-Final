@@ -1,0 +1,453 @@
+{
+  "answer": "We use a pre-trained language model and fine-tune it with the labeled dataset of concepts. [E1]\n\nThe idea is to perform multi-class classification using BERT's pre-trained cased language model. [E2]\n\nThe model gives an F1-score of $0.89$ for the concept recognition task. [E2]",
+  "answer_body": "We use a pre-trained language model and fine-tune it with the labeled dataset of concepts.\nThe idea is to perform multi-class classification using BERT's pre-trained cased language model.\nThe model gives an F1-score of $0.89$ for the concept recognition task.",
+  "answer_type": "Extractive answer",
+  "sources": {
+    "E1": {
+      "chunk_id": "2003.11687:c0000",
+      "paper_id": "2003.11687",
+      "paper_title": "Common-Knowledge Concept Recognition for SEVA",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "2003.11687:s0:p0"
+      ],
+      "paragraph_texts": {
+        "2003.11687:s0:p0": "We build a common-knowledge concept recognition system for a Systems Engineer's Virtual Assistant (SEVA) which can be used for downstream tasks such as relation extraction, knowledge graph construction, and question-answering. The problem is formulated as a token classification task similar to named entity extraction. With the help of a domain expert and text processing methods, we construct a dataset annotated at the word-level by carefully defining a labelling scheme to train a sequence model to recognize systems engineering concepts. We use a pre-trained language model and fine-tune it with the labeled dataset of concepts. In addition, we also create some essential datasets for information such as abbreviations and definitions from the systems engineering domain. Finally, we construct a simple knowledge graph using these extracted concepts along with some hyponym relations."
+      },
+      "page_number": null,
+      "token_count": 167,
+      "text": "We use a pre-trained language model and fine-tune it with the labeled dataset of concepts.",
+      "score": 0.027651515151515153,
+      "dense_score": 0.08392997831106186,
+      "bm25_score": 4.7284320189857505,
+      "method": "hybrid",
+      "quotes": [
+        "We use a pre-trained language model and fine-tune it with the labeled dataset of concepts."
+      ]
+    },
+    "E2": {
+      "chunk_id": "2003.11687:c0013",
+      "paper_id": "2003.11687",
+      "paper_title": "Common-Knowledge Concept Recognition for SEVA",
+      "section": "CONCEPT RECOGNITION ::: Fine tuning with BERT",
+      "paragraph_ids": [
+        "2003.11687:s8:p1"
+      ],
+      "paragraph_texts": {
+        "2003.11687:s8:p0": "Any language model can be used for the purpose of customizing an NER problem to CR. We choose to go with BERT BIBREF16 because of its general-purpose nature and usage of contextualized word embeddings.",
+        "2003.11687:s8:p1": "In the hand-labelled dataset, each word gets a label. The idea is to perform multi-class classification using BERT's pre-trained cased language model. We use pytorch transformers and hugging face as per the tutorial by BIBREF17 which uses $BertForTokenClassification$. The text is embedded as tokens and masks with a maximum token length. This embedded tokens are provided as the input to the pre-trained BERT model for a full fine-tuning. The model gives an F1-score of $0.89$ for the concept recognition task. An 80-20 data split is used for training and evaluation. Detailed performance of the CR is shown in Table 2 and 3. Additionally, we also implemented CR using spaCy BIBREF18 which also produced similar results."
+      },
+      "page_number": null,
+      "token_count": 216,
+      "text": "The idea is to perform multi-class classification using BERT's pre-trained cased language model.\nThe model gives an F1-score of $0.89$ for the concept recognition task.",
+      "score": 0.032018442622950824,
+      "dense_score": 0.2635995149612427,
+      "bm25_score": 7.0781994211344,
+      "method": "hybrid",
+      "quotes": [
+        "The idea is to perform multi-class classification using BERT's pre-trained cased language model.",
+        "The model gives an F1-score of $0.89$ for the concept recognition task."
+      ]
+    }
+  },
+  "raw_answer": "",
+  "generation_error": null,
+  "generation_attempted": false,
+  "abstained": false,
+  "citation_mode": "Extractive answer",
+  "claim_support_verified": false,
+  "citation_validation": {
+    "valid": true,
+    "cited_ids": [
+      "E1",
+      "E2"
+    ],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "raw_citation_validation": {
+    "valid": false,
+    "cited_ids": [],
+    "invalid_ids": [],
+    "check": "identifier membership, not semantic entailment"
+  },
+  "fallback": false,
+  "context": [
+    {
+      "chunk_id": "2003.11687:c0013",
+      "paper_id": "2003.11687",
+      "paper_title": "Common-Knowledge Concept Recognition for SEVA",
+      "section": "CONCEPT RECOGNITION ::: Fine tuning with BERT",
+      "paragraph_ids": [
+        "2003.11687:s8:p0",
+        "2003.11687:s8:p1"
+      ],
+      "paragraph_texts": {
+        "2003.11687:s8:p0": "Any language model can be used for the purpose of customizing an NER problem to CR. We choose to go with BERT BIBREF16 because of its general-purpose nature and usage of contextualized word embeddings.",
+        "2003.11687:s8:p1": "In the hand-labelled dataset, each word gets a label. The idea is to perform multi-class classification using BERT's pre-trained cased language model. We use pytorch transformers and hugging face as per the tutorial by BIBREF17 which uses $BertForTokenClassification$. The text is embedded as tokens and masks with a maximum token length. This embedded tokens are provided as the input to the pre-trained BERT model for a full fine-tuning. The model gives an F1-score of $0.89$ for the concept recognition task. An 80-20 data split is used for training and evaluation. Detailed performance of the CR is shown in Table 2 and 3. Additionally, we also implemented CR using spaCy BIBREF18 which also produced similar results."
+      },
+      "page_number": null,
+      "token_count": 216,
+      "text": "Any language model can be used for the purpose of customizing an NER problem to CR. We choose to go with BERT BIBREF16 because of its general-purpose nature and usage of contextualized word embeddings.\n\nIn the hand-labelled dataset, each word gets a label. The idea is to perform multi-class classification using BERT's pre-trained cased language model. We use pytorch transformers and hugging face as per the tutorial by BIBREF17 which uses $BertForTokenClassification$. The text is embedded as tokens and masks with a maximum token length. This embedded tokens are provided as the input to the pre-trained BERT model for a full fine-tuning. The model gives an F1-score of $0.89$ for the concept recognition task. An 80-20 data split is used for training and evaluation. Detailed performance of the CR is shown in Table 2 and 3. Additionally, we also implemented CR using spaCy BIBREF18 which also produced similar results.",
+      "score": 0.032018442622950824,
+      "dense_score": 0.2635995149612427,
+      "bm25_score": 7.0781994211344,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.11687:c0024",
+      "paper_id": "2003.11687",
+      "paper_title": "Common-Knowledge Concept Recognition for SEVA",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2003.11687:caption4"
+      ],
+      "paragraph_texts": {
+        "2003.11687:caption4": "Table 3: Overall Performance of CR; For fairness, we also provide the accuracy when the most common ‘O’-tag is excluded from the analysis."
+      },
+      "page_number": null,
+      "token_count": 31,
+      "text": "Table 3: Overall Performance of CR; For fairness, we also provide the accuracy when the most common ‘O’-tag is excluded from the analysis.",
+      "score": 0.03125763125763126,
+      "dense_score": 0.29936131834983826,
+      "bm25_score": 4.792801428895382,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.11687:c0003",
+      "paper_id": "2003.11687",
+      "paper_title": "Common-Knowledge Concept Recognition for SEVA",
+      "section": "BACKGROUND AND MOTIVATION",
+      "paragraph_ids": [
+        "2003.11687:s2:p0",
+        "2003.11687:s2:p1"
+      ],
+      "paragraph_texts": {
+        "2003.11687:s2:p0": "Creating commonsense AI still remains an important and challenging task in AI research today. Some of the inspiring works are the CYC project BIBREF5 that tries to serve as a foundational knowledge to all systems with millions of everyday life commonsense assertions, Mosaic Commonsense Knowledge Graphs and Reasoning BIBREF6 that addresses aspects like social situations, mental states, and causal relationships, and Aristo System BIBREF7 that focuses on basic science knowledge. In NASA's context, systems engineering combines several engineering disciplines requiring extreme coordination and is prone to human errors. This, in combination with the lack of efficient knowledge transfer of generic lessons-learned makes most technology-based missions risk-averse. Thus, a comprehensive commonsense engine can significantly enhance the productivity of any mission by letting the experts focus on what they do best.",
+        "2003.11687:s2:p1": "Concept Recognition (CR) is a task identical to the traditional Named Entity Recognition (NER) problem. A typical NER task seeks to identify entities like name of a person such as `Shakespeare', a geographical location such as `London', or name of an organisation such as `NASA' from unstructured text. A supervised NER dataset consists of the above mentioned entities annotated at the word-token level using labelling schemes such as BIO which provides beginning (B), continuation or inside (I), and outside (O) representation for each word of an entity. BIBREF8 is the current top-performing NER model for CoNLL-2003 shared task BIBREF9. Off-the-shelf named entity extractors do not suffice in the SE common-knowledge scenario because the entities we want to extract are domain-specific concepts such as `system architecture' or `functional requirements' rather than physical entities such as `Shakespeare' or `London'. This requires defining new labels and fine-tuning."
+      },
+      "page_number": null,
+      "token_count": 220,
+      "text": "Creating commonsense AI still remains an important and challenging task in AI research today. Some of the inspiring works are the CYC project BIBREF5 that tries to serve as a foundational knowledge to all systems with millions of everyday life commonsense assertions, Mosaic Commonsense Knowledge Graphs and Reasoning BIBREF6 that addresses aspects like social situations, mental states, and causal relationships, and Aristo System BIBREF7 that focuses on basic science knowledge. In NASA's context, systems engineering combines several engineering disciplines requiring extreme coordination and is prone to human errors. This, in combination with the lack of efficient knowledge transfer of generic lessons-learned makes most technology-based missions risk-averse. Thus, a comprehensive commonsense engine can significantly enhance the productivity of any mission by letting the experts focus on what they do best.\n\nConcept Recognition (CR) is a task identical to the traditional Named Entity Recognition (NER) problem. A typical NER task seeks to identify entities like name of a person such as `Shakespeare', a geographical location such as `London', or name of",
+      "score": 0.0304147465437788,
+      "dense_score": 0.15144817531108856,
+      "bm25_score": 6.513001879843212,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.11687:c0021",
+      "paper_id": "2003.11687",
+      "paper_title": "Common-Knowledge Concept Recognition for SEVA",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2003.11687:caption1"
+      ],
+      "paragraph_texts": {
+        "2003.11687:caption1": "Table 2: Performance of different labels"
+      },
+      "page_number": null,
+      "token_count": 7,
+      "text": "Table 2: Performance of different labels",
+      "score": 0.02938045560996381,
+      "dense_score": 0.32980987429618835,
+      "bm25_score": 3.1065090903847286,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.11687:c0000",
+      "paper_id": "2003.11687",
+      "paper_title": "Common-Knowledge Concept Recognition for SEVA",
+      "section": "Abstract",
+      "paragraph_ids": [
+        "2003.11687:s0:p0"
+      ],
+      "paragraph_texts": {
+        "2003.11687:s0:p0": "We build a common-knowledge concept recognition system for a Systems Engineer's Virtual Assistant (SEVA) which can be used for downstream tasks such as relation extraction, knowledge graph construction, and question-answering. The problem is formulated as a token classification task similar to named entity extraction. With the help of a domain expert and text processing methods, we construct a dataset annotated at the word-level by carefully defining a labelling scheme to train a sequence model to recognize systems engineering concepts. We use a pre-trained language model and fine-tune it with the labeled dataset of concepts. In addition, we also create some essential datasets for information such as abbreviations and definitions from the systems engineering domain. Finally, we construct a simple knowledge graph using these extracted concepts along with some hyponym relations."
+      },
+      "page_number": null,
+      "token_count": 167,
+      "text": "We build a common-knowledge concept recognition system for a Systems Engineer's Virtual Assistant (SEVA) which can be used for downstream tasks such as relation extraction, knowledge graph construction, and question-answering. The problem is formulated as a token classification task similar to named entity extraction. With the help of a domain expert and text processing methods, we construct a dataset annotated at the word-level by carefully defining a labelling scheme to train a sequence model to recognize systems engineering concepts. We use a pre-trained language model and fine-tune it with the labeled dataset of concepts. In addition, we also create some essential datasets for information such as abbreviations and definitions from the systems engineering domain. Finally, we construct a simple knowledge graph using these extracted concepts along with some hyponym relations.",
+      "score": 0.027651515151515153,
+      "dense_score": 0.08392997831106186,
+      "bm25_score": 4.7284320189857505,
+      "method": "hybrid"
+    },
+    {
+      "chunk_id": "2003.11687:c0023",
+      "paper_id": "2003.11687",
+      "paper_title": "Common-Knowledge Concept Recognition for SEVA",
+      "section": "Figure/table caption",
+      "paragraph_ids": [
+        "2003.11687:caption3"
+      ],
+      "paragraph_texts": {
+        "2003.11687:caption3": "Figure 2: A Snippet of the concept-labelled dataset"
+      },
+      "page_number": null,
+      "token_count": 14,
+      "text": "Figure 2: A Snippet of the concept-labelled dataset",
+      "score": 0.02928692699490662,
+      "dense_score": 0.30574989318847656,
+      "bm25_score": 3.1955453296253022,
+      "method": "hybrid"
+    }
+  ],
+  "search_calls": 3,
+  "spans": 3,
+  "stop": "complete",
+  "plan": {
+    "task": "qa",
+    "question": "What is the performance of fine tuned model on this dataset?",
+    "jobs": [
+      {
+        "paper_id": "2003.11687",
+        "dimension": "dataset",
+        "query": "What is the performance of fine tuned model on this dataset?",
+        "section": null
+      },
+      {
+        "paper_id": "2003.11687",
+        "dimension": "model",
+        "query": "What is the performance of fine tuned model on this dataset?",
+        "section": null
+      },
+      {
+        "paper_id": "2003.11687",
+        "dimension": "reported_results",
+        "query": "What is the performance of fine tuned model on this dataset?",
+        "section": null
+      }
+    ],
+    "steps": [
+      "plan",
+      "retrieve",
+      "verify",
+      "retry_if_missing",
+      "synthesize",
+      "validate_citations"
+    ],
+    "planner_type": "deterministic task router with evidence-dependent tool decisions"
+  },
+  "trace": [
+    {
+      "state": "plan",
+      "tool": "planner",
+      "input": "What is the performance of fine tuned model on this dataset?",
+      "output": {
+        "task": "qa",
+        "question": "What is the performance of fine tuned model on this dataset?",
+        "jobs": [
+          {
+            "paper_id": "2003.11687",
+            "dimension": "dataset",
+            "query": "What is the performance of fine tuned model on this dataset?",
+            "section": null
+          },
+          {
+            "paper_id": "2003.11687",
+            "dimension": "model",
+            "query": "What is the performance of fine tuned model on this dataset?",
+            "section": null
+          },
+          {
+            "paper_id": "2003.11687",
+            "dimension": "reported_results",
+            "query": "What is the performance of fine tuned model on this dataset?",
+            "section": null
+          }
+        ],
+        "steps": [
+          "plan",
+          "retrieve",
+          "verify",
+          "retry_if_missing",
+          "synthesize",
+          "validate_citations"
+        ],
+        "planner_type": "deterministic task router with evidence-dependent tool decisions"
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "What is the performance of fine tuned model on this dataset?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "2003.11687",
+        "section": null
+      },
+      "output": [
+        "2003.11687:c0013",
+        "2003.11687:c0024",
+        "2003.11687:c0003",
+        "2003.11687:c0021",
+        "2003.11687:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2003.11687",
+        "dimension": "dataset",
+        "query": "What is the performance of fine tuned model on this dataset?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "2003.11687:c0024",
+          "2003.11687:c0003",
+          "2003.11687:c0021"
+        ],
+        "reason": "dataset: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "We use a pre-trained language model and fine-tune it with the labeled dataset of concepts."
+        ]
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": false,
+        "query": "What is the performance of fine tuned model on this dataset?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "2003.11687",
+        "section": null
+      },
+      "output": [
+        "2003.11687:c0013",
+        "2003.11687:c0024",
+        "2003.11687:c0003",
+        "2003.11687:c0021",
+        "2003.11687:c0023"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2003.11687",
+        "dimension": "model",
+        "query": "What is the performance of fine tuned model on this dataset?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "2003.11687:c0024",
+          "2003.11687:c0003",
+          "2003.11687:c0021",
+          "2003.11687:c0023"
+        ],
+        "reason": "model: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "The idea is to perform multi-class classification using BERT's pre-trained cased language model."
+        ]
+      }
+    },
+    {
+      "state": "retrieve",
+      "tool": "research_retrieval",
+      "input": {
+        "include_abstract": true,
+        "query": "What is the performance of fine tuned model on this dataset?",
+        "method": "hybrid",
+        "top_k": 5,
+        "paper_id": "2003.11687",
+        "section": null
+      },
+      "output": [
+        "2003.11687:c0013",
+        "2003.11687:c0024",
+        "2003.11687:c0003",
+        "2003.11687:c0021",
+        "2003.11687:c0000"
+      ]
+    },
+    {
+      "state": "verify",
+      "tool": "evidence_verification",
+      "input": {
+        "paper_id": "2003.11687",
+        "dimension": "reported_results",
+        "query": "What is the performance of fine tuned model on this dataset?",
+        "section": null
+      },
+      "output": {
+        "sufficient": true,
+        "rejected_ids": [
+          "2003.11687:c0024",
+          "2003.11687:c0003",
+          "2003.11687:c0021",
+          "2003.11687:c0000"
+        ],
+        "reason": "reported_results: ranked source sentence",
+        "threshold": 0.25,
+        "verification": true,
+        "selected": [
+          "The model gives an F1-score of $0.89$ for the concept recognition task."
+        ]
+      }
+    },
+    {
+      "state": "synthesize",
+      "tool": "answer_generation",
+      "input": {
+        "chunk_ids": [
+          "2003.11687:c0000",
+          "2003.11687:c0013",
+          "2003.11687:c0013"
+        ]
+      },
+      "output": {
+        "raw_answer": "",
+        "fallback": false,
+        "citation_mode": "Extractive answer"
+      }
+    },
+    {
+      "state": "validate_citations",
+      "tool": "citation_validator",
+      "output": {
+        "valid": true,
+        "cited_ids": [
+          "E1",
+          "E2"
+        ],
+        "invalid_ids": [],
+        "check": "identifier membership, not semantic entailment"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "paper_id": "2003.11687",
+      "dimension": "dataset",
+      "found": true
+    },
+    {
+      "paper_id": "2003.11687",
+      "dimension": "model",
+      "found": true
+    },
+    {
+      "paper_id": "2003.11687",
+      "dimension": "reported_results",
+      "found": true
+    }
+  ],
+  "retry_count": 0,
+  "elapsed_seconds": 0.061,
+  "verification_enabled": true,
+  "trace_id": "4d0cf81275de",
+  "timestamp_utc": "2026-12-20T15:53:31.708027+00:00"
+}
